@@ -1,0 +1,212 @@
+{
+  "name": "GAG Recipes - Vollständiger Grow a Garden Leitfaden",
+  "short_name": "GAG Recipes DE",
+  "description": "Umfassender deutscher Strategieleitfaden für alle Grow a Garden (GAG) Kochrezepte mit traditionellen deutschen Spezialitäten wie Bratwurst und Apfelstrudel",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1a1a1a",
+  "theme_color": "#2980b9",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "assets/images/favicon-de.svg",
+      "sizes": "32x32",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/images/apple-touch-icon-de.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/images/icon-72.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/images/icon-96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/images/icon-128.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/images/icon-144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/images/icon-152.png",
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/images/icon-384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/images/logo-de.svg",
+      "sizes": "200x80",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "categories": ["games", "food", "utilities", "lifestyle", "cooking"],
+  "lang": "de",
+  "dir": "ltr",
+  "scope": "/",
+  "prefer_related_applications": false,
+  "edge_side_panel": {
+    "preferred_width": 400
+  },
+  "shortcuts": [
+    {
+      "name": "Rezept-Rechner",
+      "short_name": "Rechner",
+      "description": "Automatische Wertberechnung für GAG-Rezepte",
+      "url": "/rezept-rechner.html",
+      "icons": [
+        {
+          "src": "assets/images/shortcut-calculator.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Deutsche Spezialitäten",
+      "short_name": "Deutsch",
+      "description": "Bratwurst, Apfelstrudel und mehr",
+      "url": "/rezepte.html#deutsche-spezialitaeten",
+      "icons": [
+        {
+          "src": "assets/images/shortcut-german.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Zutatenliste",
+      "short_name": "Zutaten",
+      "description": "177+ Zutaten mit deutschen Namen",
+      "url": "/zutaten.html",
+      "icons": [
+        {
+          "src": "assets/images/shortcut-ingredients.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Strategieleitfaden",
+      "short_name": "Guide",
+      "description": "Fortgeschrittene deutsche Strategien",
+      "url": "/guide.html",
+      "icons": [
+        {
+          "src": "assets/images/shortcut-guide.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "assets/images/screenshot-desktop-de.jpg",
+      "sizes": "1920x1080",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "GAG Recipes Deutschland - Desktop Ansicht mit deutschem Interface"
+    },
+    {
+      "src": "assets/images/screenshot-tablet-de.jpg",
+      "sizes": "768x1024",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "GAG Recipes Deutschland - Tablet Ansicht mit Rezept-Rechner"
+    },
+    {
+      "src": "assets/images/screenshot-mobile-de.jpg",
+      "sizes": "390x844",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "GAG Recipes Deutschland - Mobile Ansicht mit deutschen Spezialrezepten"
+    }
+  ],
+  "protocol_handlers": [
+    {
+      "protocol": "web+gag",
+      "url": "/recipe?id=%s"
+    }
+  ],
+  "file_handlers": [
+    {
+      "action": "/import-recipe",
+      "accept": {
+        "application/json": [".json"],
+        "text/plain": [".txt"]
+      }
+    }
+  ],
+  "share_target": {
+    "action": "/share-recipe",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url",
+      "files": [
+        {
+          "name": "recipe_image",
+          "accept": ["image/*"]
+        }
+      ]
+    }
+  },
+  "related_applications": [
+    {
+      "platform": "play",
+      "url": "https://play.google.com/store/apps/details?id=com.gagrecipes.deutschland",
+      "id": "com.gagrecipes.deutschland"
+    },
+    {
+      "platform": "itunes",
+      "url": "https://apps.apple.com/de/app/gag-recipes-deutschland/id123456789",
+      "id": "123456789"
+    }
+  ],
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "handle_links": "preferred",
+  "launch_handler": {
+    "client_mode": "focus-existing"
+  },
+  "note": "Deutsche Lokalisierung mit kulturellen Anpassungen für GAG-Spieler in Deutschland, Österreich und der Schweiz. Optimiert für DSGVO-Konformität und deutsche Benutzererwartungen."
+}
