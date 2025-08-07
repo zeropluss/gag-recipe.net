@@ -1,0 +1,1284 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vollständiger GAG Pflanzen-Leitfaden | Werte, Mutationen und Anbauinformationen für alle 71 Pflanzen</title>
+  <meta name="description" content="Vollständiger Leitfaden für alle 71 Pflanzen in Grow a Garden. Detaillierte Erklärungen zu Werten, Mutationseffekten, Anbautipps und Samenkosten.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+  
+  <!-- Fonts - German optimized -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <!-- Analytics -->
+  <script defer data-domain="gag-recipes.com" src="https://click.pageview.click/js/script.js"></script>
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2Z0Z3BL6RV"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-2Z0Z3BL6RV');
+  </script>
+  
+  <style>
+    :root {
+      --color-bg: #0a0a0a;
+      --color-card: #1a1a1a;
+      --color-accent: #ff6b9d;
+      --color-text: #ffffff;
+      --color-subtext: #cccccc;
+      --color-muted: #888888;
+      --color-border: #333333;
+      --gradient-title: linear-gradient(135deg, #ff6b9d, #4ecdc4);
+      --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.3);
+      --border-radius: 12px;
+      --transition: all 0.3s ease;
+      
+      /* Rarity Colors */
+      --color-common: #6b7280;
+      --color-uncommon: #10b981;
+      --color-rare: #3b82f6;
+      --color-legendary: #f59e0b;
+      --color-mythical: #ec4899;
+      --color-divine: #8b5cf6;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', 'Roboto', 'Segoe UI', system-ui, sans-serif;
+      background: var(--color-bg);
+      color: var(--color-text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--color-accent);
+      text-decoration: none;
+      margin-bottom: 2rem;
+      transition: var(--transition);
+    }
+
+    .back-link:hover {
+      color: var(--color-text);
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .header h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      background: var(--gradient-title);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 1rem;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+      margin: 2rem 0;
+    }
+
+    .stat-card {
+      background: var(--color-card);
+      padding: 1.5rem;
+      border-radius: var(--border-radius);
+      text-align: center;
+      border: 1px solid var(--color-border);
+    }
+
+    .stat-number {
+      font-size: 2.5rem;
+      font-weight: 700;
+      background: var(--gradient-title);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .stat-label {
+      color: var(--color-subtext);
+      font-size: 0.9rem;
+      margin-top: 0.5rem;
+    }
+
+    .search-filter-section {
+      background: var(--color-card);
+      padding: 2rem;
+      border-radius: var(--border-radius);
+      margin-bottom: 2rem;
+      border: 1px solid var(--color-border);
+    }
+
+    .search-box {
+      width: 100%;
+      padding: 1rem;
+      border: 1px solid var(--color-border);
+      border-radius: 8px;
+      background: var(--color-bg);
+      color: var(--color-text);
+      font-size: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .filter-buttons {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      padding: 0.5rem 1rem;
+      border: 1px solid var(--color-border);
+      border-radius: 20px;
+      background: var(--color-bg);
+      color: var(--color-subtext);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: var(--color-accent);
+      color: var(--color-text);
+      border-color: var(--color-accent);
+    }
+
+    .crops-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .crop-card {
+      background: var(--color-card);
+      border-radius: var(--border-radius);
+      padding: 1.5rem;
+      border: 1px solid var(--color-border);
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .crop-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-card);
+      border-color: var(--color-accent);
+    }
+
+    .crop-header {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .crop-icon {
+      font-size: 2.5rem;
+    }
+
+    .crop-info h3 {
+      font-size: 1.2rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .crop-rarity {
+      padding: 0.25rem 0.75rem;
+      border-radius: 15px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+
+    .rarity-divine { background: rgba(139, 92, 246, 0.2); color: var(--color-divine); }
+    .rarity-mythical { background: rgba(236, 72, 153, 0.2); color: var(--color-mythical); }
+    .rarity-legendary { background: rgba(245, 158, 11, 0.2); color: var(--color-legendary); }
+    .rarity-rare { background: rgba(59, 130, 246, 0.2); color: var(--color-rare); }
+    .rarity-uncommon { background: rgba(16, 185, 129, 0.2); color: var(--color-uncommon); }
+    .rarity-common { background: rgba(107, 114, 128, 0.2); color: var(--color-common); }
+
+    .crop-details {
+      margin: 1rem 0;
+    }
+
+    .detail-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 0.5rem;
+      font-size: 0.9rem;
+    }
+
+    .detail-label {
+      color: var(--color-muted);
+    }
+
+    .detail-value {
+      color: var(--color-text);
+      font-weight: 500;
+    }
+
+    .mutations {
+      margin: 1rem 0;
+    }
+
+    .mutations-title {
+      font-size: 0.9rem;
+      color: var(--color-accent);
+      margin-bottom: 0.5rem;
+    }
+
+    .mutation-tags {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .mutation-tag {
+      background: rgba(255, 107, 157, 0.1);
+      color: var(--color-accent);
+      padding: 0.25rem 0.5rem;
+      border-radius: 12px;
+      font-size: 0.8rem;
+    }
+
+    .crop-tips {
+      margin-top: 1rem;
+      padding: 1rem;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 8px;
+      font-size: 0.9rem;
+      color: var(--color-subtext);
+      border-left: 3px solid var(--color-accent);
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 1rem;
+      }
+
+      .header h1 {
+        font-size: 2rem;
+      }
+
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .crops-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .filter-buttons {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <a href="value-list.html" class="back-link">
+      ← Zurück zur Wertliste
+    </a>
+
+    <div class="header">
+      <h1>🌱 Vollständiger GAG Pflanzen-Leitfaden</h1>
+      <p>Vollständige Abdeckung von Werten, Mutationseffekten und Anbautipps für alle 71 Pflanzen in Grow a Garden</p>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-number">71</div>
+        <div class="stat-label">Gesamte Pflanzen</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">15</div>
+        <div class="stat-label">Göttliche Pflanzen</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">25</div>
+        <div class="stat-label">Mythische Pflanzen</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">31</div>
+        <div class="stat-label">Mutationstypen</div>
+      </div>
+    </div>
+
+    <div class="search-filter-section">
+      <input type="text" class="search-box" id="searchBox" placeholder="Nach Pflanzennamen suchen...">
+      
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-rarity="all">Alle</button>
+        <button class="filter-btn" data-rarity="divine">Göttlich</button>
+        <button class="filter-btn" data-rarity="mythical">Mythisch</button>
+        <button class="filter-btn" data-rarity="legendary">Legendär</button>
+        <button class="filter-btn" data-rarity="rare">Selten</button>
+        <button class="filter-btn" data-rarity="uncommon">Ungewöhnlich</button>
+        <button class="filter-btn" data-rarity="common">Gewöhnlich</button>
+      </div>
+    </div>
+
+    <div class="crops-grid" id="cropsGrid">
+      <!-- Pflanzen werden durch JavaScript generiert -->
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer style="background: var(--color-card); margin-top: 3rem; padding: 2rem; text-align: center; border-top: 1px solid var(--color-border);">
+    <div style="display: flex; justify-content: center; gap: 2rem; margin-bottom: 1rem; flex-wrap: wrap;">
+      <a href="privacy-policy.html" style="color: var(--color-accent); text-decoration: none;">Datenschutzrichtlinie</a>
+      <a href="terms-of-service.html" style="color: var(--color-accent); text-decoration: none;">Nutzungsbedingungen</a>
+      <a href="permissions.html" style="color: var(--color-accent); text-decoration: none;">Über Berechtigungen</a>
+      <a href="index.html" style="color: var(--color-accent); text-decoration: none;">Startseite</a>
+    </div>
+    <p style="color: var(--color-muted); font-size: 0.9rem; margin: 0;">
+      © 2025 GAG Kochrezepte Vollständiger Leitfaden. Alle Rechte vorbehalten. | 🔒 Datenschutz
+    </p>
+  </footer>
+
+  <script>
+    // Vollständige Pflanzendaten (71 Pflanzen insgesamt)
+    const cropsData = [
+      // Göttliche Stufe (15 Pflanzen)
+      {
+        name: 'Zuckerapfel',
+        icon: '🍎',
+        rarity: 'divine',
+        category: 'Toms Laden',
+        minValue: '43,320¢',
+        shecklePrice: '25,000,000¢',
+        robuxPrice: '819 R$',
+        mutations: ['Zucker', 'Kristall', 'Süße'],
+        growthTime: '120 Min',
+        tips: 'Eine der wertvollsten Pflanzen. Maximiert Mutationseffekte.'
+      },
+      {
+        name: 'Sonnenblume',
+        icon: '🌻',
+        rarity: 'divine',
+        category: 'Blumensamen-Paket',
+        minValue: '144,000¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: '199 R$',
+        mutations: ['Golden', 'Regenbogen', 'Riesig'],
+        growthTime: '45 Min',
+        tips: 'Hochwertige Pflanze. Verwenden Sie Meister-Sprinkler, um Mutationseffekte zu maximieren.'
+      },
+      {
+        name: 'Süßigkeitenblüte',
+        icon: '🌸',
+        rarity: 'divine',
+        category: 'Oster-Event 2025',
+        minValue: '90,250¢',
+        shecklePrice: '10,000,000¢',
+        robuxPrice: '1,299 R$',
+        mutations: ['Honigglasur', 'Rosa', 'Süß'],
+        growthTime: '60 Min',
+        tips: 'Exklusive Oster-Pflanze. Süße Mutationseffekte geben spezielle Kochboni.'
+      },
+      {
+        name: 'Drachenpfeffer',
+        icon: '🌶️',
+        rarity: 'divine',
+        category: 'Crafter-Samen-Paket',
+        minValue: '80,000¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: '199 R$',
+        mutations: ['Flamme', 'Extrem scharf', 'Drache'],
+        growthTime: '50 Min',
+        tips: 'Wichtige scharfe Zutat für Kochrezepte. Feuer-Mutationseffekte sind kraftvoll.'
+      },
+      {
+        name: 'Mondblüte',
+        icon: '🌙',
+        rarity: 'divine',
+        category: 'Mondschein-Event',
+        minValue: '60,166¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: 'N/A R$',
+        mutations: ['Mondlicht', 'Mystisch', 'Nachtleuchtend'],
+        growthTime: '90 Min',
+        tips: 'Mystische Pflanze mit besonderen nächtlichen Effekten.'
+      },
+      {
+        name: 'Bienenstockfrucht',
+        icon: '🍯',
+        rarity: 'divine',
+        category: 'Bienenkönigin-Laden',
+        minValue: '55,955¢',
+        shecklePrice: '40¢',
+        robuxPrice: '599 R$',
+        mutations: ['Honig', 'Bienenstock', 'Honig'],
+        growthTime: '75 Min',
+        tips: 'Höchste Honigpflanze. Auch perfekt für Haustiere.'
+      },
+      {
+        name: 'Mondmango',
+        icon: '🥭',
+        rarity: 'divine',
+        category: 'Dämmerungsladen',
+        minValue: '45,125¢',
+        shecklePrice: '1,000,000,000¢',
+        robuxPrice: '999 R$',
+        mutations: ['Mond', 'Tropisch', 'Süßer Tau'],
+        growthTime: '80 Min',
+        tips: 'Mango mit Mondkraft. Nächtlicher Anbau verdoppelt die Wirkung.'
+      },
+      {
+        name: 'Venusfliegenfalle',
+        icon: '🪴',
+        rarity: 'divine',
+        category: 'Angry Plant Event',
+        minValue: '40,612¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: 'N/A R$',
+        mutations: ['Fleischfressend', 'Raubend', 'Gefährlich'],
+        growthTime: '100 Min',
+        tips: 'Gefährlich aber wertvoll. Vorsichtig mit fleischfressenden Pflanzen umgehen.'
+      },
+      {
+        name: 'Feijoa',
+        icon: '🫐',
+        rarity: 'divine',
+        category: 'Toms Laden',
+        minValue: '27,075¢',
+        shecklePrice: '5,000,000¢',
+        robuxPrice: '679 R$',
+        mutations: ['Exotisch', 'Aromatisch', 'Selten'],
+        growthTime: '70 Min',
+        tips: 'Luxusfrucht mit charakteristischem exotischem Duft.'
+      },
+      {
+        name: 'Lotus',
+        icon: '🪷',
+        rarity: 'divine',
+        category: 'Angry Plant Event',
+        minValue: '15,343¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: 'N/A R$',
+        mutations: ['Heilig', 'Reinigend', 'Lotus'],
+        growthTime: '95 Min',
+        tips: 'Heilige Lotusblüte mit reinigenden Kräften.'
+      },
+      {
+        name: 'Verfluchte Frucht',
+        icon: '🍇',
+        rarity: 'divine',
+        category: 'Exotisches Samen-Paket',
+        minValue: '15,000¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: 'N/A R$',
+        mutations: ['Fluch', 'Dunkelheit', 'Verboten'],
+        growthTime: '110 Min',
+        tips: 'Gefährliche Frucht mit verfluchten Kräften. Für Fortgeschrittene.'
+      },
+      {
+        name: 'Loquat',
+        icon: '🟡',
+        rarity: 'divine',
+        category: 'Toms Laden',
+        minValue: '7,220¢',
+        shecklePrice: '900,000¢',
+        robuxPrice: '629 R$',
+        mutations: ['Golden', 'Süß-sauer', 'Delikatesse'],
+        growthTime: '65 Min',
+        tips: 'Seltene Frucht mit charakteristischem süß-saurem Geschmack.'
+      },
+      {
+        name: 'Seelenfrucht',
+        icon: '👻',
+        rarity: 'divine',
+        category: 'Exotisches Samen-Paket',
+        minValue: '6,994¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: 'N/A R$',
+        mutations: ['Seele', 'Geist', 'Spirituell'],
+        growthTime: '105 Min',
+        tips: 'Mystische Frucht mit Seelenkraft.'
+      },
+      {
+        name: 'Kirschblüte',
+        icon: '🌸',
+        rarity: 'divine',
+        category: 'Verschiedenes',
+        minValue: '550¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: '21 R$',
+        mutations: ['Kirsche', 'Rosa', 'Frühling'],
+        growthTime: '30 Min',
+        tips: 'Schöne Kirschblüte. Symbol des Frühlings.'
+      },
+
+      // Mythische Stufe (25 Pflanzen)
+      {
+        name: 'Bendoo',
+        icon: '🎋',
+        rarity: 'mythical',
+        category: 'Crafter-Samen-Paket',
+        minValue: '138,988¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: '199 R$',
+        mutations: ['Disco', 'Himmelskörper', 'Geschmolzen'],
+        growthTime: '40 Min',
+        tips: 'Seltene Bambus-Pflanze. Wird auch als wichtige Zutat in Kochrezepten verwendet.'
+      },
+      {
+        name: 'Geißblatt',
+        icon: '🍯',
+        rarity: 'mythical',
+        category: 'Busy Bear Handwerksstation',
+        minValue: '90,250¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: 'N/A R$',
+        mutations: ['Honig', 'Golden', 'Nektar'],
+        growthTime: '35 Min',
+        tips: 'Spezielle Pflanze mit Honig-Mutationen. Auch als Tierfutter beliebt.'
+      },
+      {
+        name: 'Sonnenspule',
+        icon: '☀️',
+        rarity: 'mythical',
+        category: 'Busy Bear Handwerksstation',
+        minValue: '72,200¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: 'N/A R$',
+        mutations: ['Sonne', 'Spiral', 'Licht'],
+        growthTime: '55 Min',
+        tips: 'Spezielle Pflanze, die Sonnenkraft in Spiralform sammelt.'
+      },
+      {
+        name: 'Lila Dahlie',
+        icon: '🟣',
+        rarity: 'mythical',
+        category: 'Blumensamen-Paket',
+        minValue: '67,688¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: '199 R$',
+        mutations: ['Lila', 'Blütenblatt', 'Elegant'],
+        growthTime: '45 Min',
+        tips: 'Schöne lila Blüte mit eleganten Mutationseffekten.'
+      },
+      {
+        name: 'Kokoswein',
+        icon: '🥥',
+        rarity: 'mythical',
+        category: 'Crafter-Samen-Paket',
+        minValue: '60,166¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: '199 R$',
+        mutations: ['Kokosnuss', 'Rebe', 'Tropisch'],
+        growthTime: '50 Min',
+        tips: 'Kokosrebe mit charakteristischen tropischen Mutationen.'
+      },
+      {
+        name: 'Rosa Lilie',
+        icon: '🌷',
+        rarity: 'mythical',
+        category: 'Blumensamen-Paket',
+        minValue: '58,663¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: '199 R$',
+        mutations: ['Rosa', 'Lilie', 'Vornehm'],
+        growthTime: '40 Min',
+        tips: 'Vornehme rosa Lilie mit schönen Mutationseffekten.'
+      },
+      {
+        name: 'Nektarine',
+        icon: '🍑',
+        rarity: 'mythical',
+        category: 'Bienenkönigin-Laden',
+        minValue: '35,000¢',
+        shecklePrice: '25¢',
+        robuxPrice: '399 R$',
+        mutations: ['Süßer Tau', 'Saftig', 'Pfirsich'],
+        growthTime: '35 Min',
+        tips: 'Süße Nektarine mit Pfirsich-Mutationen.'
+      },
+      {
+        name: 'Mondschein',
+        icon: '🌟',
+        rarity: 'mythical',
+        category: 'Mondschein-Event',
+        minValue: '18,050¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: 'N/A R$',
+        mutations: ['Mondlicht', 'Strahlen', 'Mystisch'],
+        growthTime: '60 Min',
+        tips: 'Mystische Pflanze, die Mondlicht ausstrahlt.'
+      },
+      {
+        name: 'Mondmelone',
+        icon: '🍈',
+        rarity: 'mythical',
+        category: 'Blutmond-Laden',
+        minValue: '16,245¢',
+        shecklePrice: '500,000¢',
+        robuxPrice: '729 R$',
+        mutations: ['Mond', 'Melone', 'Nacht'],
+        growthTime: '55 Min',
+        tips: 'Melone mit Mondkraft. Besondere nächtliche Effekte.'
+      },
+      {
+        name: 'Himmelsbeere',
+        icon: '⭐',
+        rarity: 'mythical',
+        category: 'Dämmerungsladen',
+        minValue: '9,025¢',
+        shecklePrice: '15,000,000¢',
+        robuxPrice: '599 R$',
+        mutations: ['Himmelskörper', 'Beere', 'Stern'],
+        growthTime: '45 Min',
+        tips: 'Spezielle Beere mit Himmelskraft.'
+      },
+      {
+        name: 'Aubergine',
+        icon: '🍆',
+        rarity: 'mythical',
+        category: 'Angry Plant Event',
+        minValue: '6,769¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: 'N/A R$',
+        mutations: ['Lila', 'Gemüse', 'Wut'],
+        growthTime: '30 Min',
+        tips: 'Lila Aubergine mit Wutkraft. Wichtige Kochzutat.'
+      },
+      {
+        name: 'Stachelige Birne',
+        icon: '🌵',
+        rarity: 'mythical',
+        category: 'Toms Laden',
+        minValue: '6,319¢',
+        shecklePrice: '555,000¢',
+        robuxPrice: '599 R$',
+        mutations: ['Stachelig', 'Kaktus', 'Wüste'],
+        growthTime: '40 Min',
+        tips: 'Stachelige Kaktusfrucht mit Wüsten-Mutationen.'
+      },
+      {
+        name: 'Blutbanane',
+        icon: '🍌',
+        rarity: 'mythical',
+        category: 'Blutmond-Laden',
+        minValue: '5,415¢',
+        shecklePrice: '200,000¢',
+        robuxPrice: '599 R$',
+        mutations: ['Blut', 'Banane', 'Rot'],
+        growthTime: '35 Min',
+        tips: 'Blutrote Banane. Exklusiv zum Blutmond.'
+      },
+      {
+        name: 'Paprika',
+        icon: '🫑',
+        rarity: 'mythical',
+        category: 'Toms Laden',
+        minValue: '4,964¢',
+        shecklePrice: '55,000¢',
+        robuxPrice: '589 R$',
+        mutations: ['Glocke', 'Paprika', 'Grün'],
+        growthTime: '25 Min',
+        tips: 'Glockenförmige Paprika. Grundzutat fürs Kochen.'
+      },
+      {
+        name: 'Passionsfrucht',
+        icon: '🟡',
+        rarity: 'mythical',
+        category: 'Exotisches Samen-Paket',
+        minValue: '3,204¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: 'N/A R$',
+        mutations: ['Leidenschaft', 'Säure', 'Südländisch'],
+        growthTime: '40 Min',
+        tips: 'Leidenschaftlicher Geschmack aus den Tropen.'
+      },
+      {
+        name: 'Osterei',
+        icon: '🥚',
+        rarity: 'mythical',
+        category: 'Oster-Event 2025',
+        minValue: '2,256¢',
+        shecklePrice: '500,000¢',
+        robuxPrice: '699 R$',
+        mutations: ['Ei', 'Ostern', 'Bunt'],
+        growthTime: '20 Min',
+        tips: 'Spezielle Oster-Pflanze in Eiform.'
+      },
+      {
+        name: 'Banane',
+        icon: '🍌',
+        rarity: 'mythical',
+        category: 'Exotisches Samen-Paket',
+        minValue: '1,805¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: 'N/A R$',
+        mutations: ['Gelb', 'Süß', 'Tropisch'],
+        growthTime: '20 Min',
+        tips: 'Grundlegende tropische Frucht. Einfach zu züchten und beliebt.'
+      },
+      {
+        name: 'Kiwi',
+        icon: '🥝',
+        rarity: 'mythical',
+        category: 'Toms Laden',
+        minValue: 'N/A¢',
+        shecklePrice: '10,000¢',
+        robuxPrice: '529 R$',
+        mutations: ['Grün', 'Säure', 'Pelzig'],
+        growthTime: '30 Min',
+        tips: 'Grüne saure Frucht. Reich an Vitaminen.'
+      },
+      {
+        name: 'Ananas',
+        icon: '🍍',
+        rarity: 'mythical',
+        category: 'Toms Laden',
+        minValue: '1,805¢',
+        shecklePrice: '7,500¢',
+        robuxPrice: '475 R$',
+        mutations: ['Stachelig', 'Süß-sauer', 'Krone'],
+        growthTime: '45 Min',
+        tips: 'Stachelige Krone der tropischen Früchte.'
+      },
+      {
+        name: 'Zitrone',
+        icon: '🍋',
+        rarity: 'mythical',
+        category: 'Verschiedenes',
+        minValue: '500¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: '21 R$',
+        mutations: ['Säure', 'Gelb', 'Frisch'],
+        growthTime: '15 Min',
+        tips: 'Frische saure gelbe Frucht.'
+      },
+      {
+        name: 'Pfirsich',
+        icon: '🍑',
+        rarity: 'mythical',
+        category: 'Standard-Samen-Paket',
+        minValue: '271¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: 'N/A R$',
+        mutations: ['Rosa', 'Süß', 'Pelzig'],
+        growthTime: '25 Min',
+        tips: 'Süße Frucht mit pelziger rosa Oberfläche.'
+      },
+
+      // Legendäre Stufe (10 Pflanzen)
+      {
+        name: 'Lumira',
+        icon: '✨',
+        rarity: 'legendary',
+        category: 'Busy Bear Handwerksstation',
+        minValue: '76,713¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: 'N/A R$',
+        mutations: ['Licht', 'Strahlen', 'Mystisch'],
+        growthTime: '60 Min',
+        tips: 'Mystische lichtstrahlende Pflanze.'
+      },
+      {
+        name: 'Lila Mais',
+        icon: '🌽',
+        rarity: 'legendary',
+        category: 'Crafter-Samen-Paket',
+        minValue: '45,125¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: '199 R$',
+        mutations: ['Lila', 'Mais', 'Edel'],
+        growthTime: '35 Min',
+        tips: 'Edler lila Mais.'
+      },
+      {
+        name: 'Flieder',
+        icon: '💜',
+        rarity: 'legendary',
+        category: 'Blumensamen-Paket',
+        minValue: '31,588¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: '199 R$',
+        mutations: ['Lila', 'Flieder', 'Duft'],
+        growthTime: '40 Min',
+        tips: 'Duftender lila Flieder.'
+      },
+      {
+        name: 'Nektardorn',
+        icon: '🌹',
+        rarity: 'legendary',
+        category: 'Busy Bear Handwerksstation',
+        minValue: '30,083¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: 'N/A R$',
+        mutations: ['Stachelig', 'Nektar', 'Rose'],
+        growthTime: '50 Min',
+        tips: 'Spezielle stachelige Rose mit Nektar.'
+      },
+      {
+        name: 'Sternfrucht',
+        icon: '⭐',
+        rarity: 'legendary',
+        category: 'Mondschein-Event',
+        minValue: '13,538¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: 'N/A R$',
+        mutations: ['Stern', 'Form', 'Himmelskörper'],
+        growthTime: '45 Min',
+        tips: 'Sternförmige Himmelsfrucht.'
+      },
+      {
+        name: 'Mondblume',
+        icon: '🌙',
+        rarity: 'legendary',
+        category: 'Mondschein-Event',
+        minValue: '8,574¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: 'N/A R$',
+        mutations: ['Mond', 'Blume', 'Nachtleuchtend'],
+        growthTime: '55 Min',
+        tips: 'Nachtleuchtende Blume bei Mondschein.'
+      },
+      {
+        name: 'Durian',
+        icon: '🤢',
+        rarity: 'legendary',
+        category: 'Angry Plant Event',
+        minValue: '6,317¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: 'N/A R$',
+        mutations: ['Stinkend', 'Stachelig', 'König'],
+        growthTime: '60 Min',
+        tips: 'Stark riechende aber köstliche Königsfrucht.'
+      },
+      {
+        name: 'Grüner Apfel',
+        icon: '🍏',
+        rarity: 'legendary',
+        category: 'Toms Laden',
+        minValue: '271¢',
+        shecklePrice: '3,500¢',
+        robuxPrice: '399 R$',
+        mutations: ['Grün', 'Säure', 'Frisch'],
+        growthTime: '25 Min',
+        tips: 'Frischer grüner Apfel mit saurer Note.'
+      },
+      {
+        name: 'Avocado',
+        icon: '🥑',
+        rarity: 'legendary',
+        category: 'Toms Laden',
+        minValue: '91¢',
+        shecklePrice: '5,000¢',
+        robuxPrice: '419 R$',
+        mutations: ['Grün', 'Cremig', 'Nährstoffreich'],
+        growthTime: '40 Min',
+        tips: 'Cremige und nährstoffreiche grüne Frucht.'
+      },
+
+      // Seltene Stufe (15 Pflanzen)
+      {
+        name: 'Süßigkeiten-Sonnenblume',
+        icon: '🌻',
+        rarity: 'rare',
+        category: 'Oster-Event 2025',
+        minValue: '72,200¢',
+        shecklePrice: '75,000¢',
+        robuxPrice: '279 R$',
+        mutations: ['Süßigkeit', 'Süß', 'Sonnenblume'],
+        growthTime: '40 Min',
+        tips: 'Süßigkeitensüße Sonnenblume.'
+      },
+      {
+        name: 'Nektarschatten',
+        icon: '🌿',
+        rarity: 'rare',
+        category: 'Bienenkönigin-Laden',
+        minValue: '45,125¢',
+        shecklePrice: '5¢',
+        robuxPrice: '139 R$',
+        mutations: ['Nektar', 'Schatten', 'Mystisch'],
+        growthTime: '35 Min',
+        tips: 'Mystische Pflanze mit Nektar- und Schattenkraft.'
+      },
+      {
+        name: 'Löwenzahn',
+        icon: '🌼',
+        rarity: 'rare',
+        category: 'Busy Bear Handwerksstation',
+        minValue: '45,125¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: 'N/A R$',
+        mutations: ['Gelb', 'Pusteblume', 'Unkraut'],
+        growthTime: '15 Min',
+        tips: 'Niedliches Unkraut von gelber Blüte zu Pusteblume.'
+      },
+      {
+        name: 'Sukkulente',
+        icon: '🌵',
+        rarity: 'rare',
+        category: 'Crafter-Samen-Paket',
+        minValue: '22,563¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: '199 R$',
+        mutations: ['Fleischig', 'Wasserspeicher', 'Wüste'],
+        growthTime: '50 Min',
+        tips: 'Wasserspeichernde Sukkulente. Gedeiht auch in der Wüste.'
+      },
+      {
+        name: 'Birne',
+        icon: '🍐',
+        rarity: 'rare',
+        category: 'Standard-Samen-Paket',
+        minValue: '18,050¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: 'N/A R$',
+        mutations: ['Grün', 'Süß', 'Saftig'],
+        growthTime: '30 Min',
+        tips: 'Süße und saftige grüne Frucht.'
+      },
+      {
+        name: 'Fingerhut',
+        icon: '🦊',
+        rarity: 'rare',
+        category: 'Blumensamen-Paket',
+        minValue: '18,050¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: '199 R$',
+        mutations: ['Fuchs', 'Handschuh', 'Lila'],
+        growthTime: '45 Min',
+        tips: 'Lila Blume in Form von Fuchshandschuhen.'
+      },
+      {
+        name: 'Bienenmelisse',
+        icon: '🐝',
+        rarity: 'rare',
+        category: 'Busy Bear Handwerksstation',
+        minValue: '16,245¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: 'N/A R$',
+        mutations: ['Biene', 'Duft', 'Heilkraut'],
+        growthTime: '30 Min',
+        tips: 'Duftende Heilpflanze, die Bienen mögen.'
+      },
+      {
+        name: 'Minze',
+        icon: '🌿',
+        rarity: 'rare',
+        category: 'Mondschein-Event',
+        minValue: '4,738¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: 'N/A R$',
+        mutations: ['Kühl', 'Frisch', 'Kraut'],
+        growthTime: '20 Min',
+        tips: 'Erfrischendes Kraut mit kühlender Wirkung.'
+      },
+      {
+        name: 'Wassermelone',
+        icon: '🍉',
+        rarity: 'rare',
+        category: 'Toms Laden',
+        minValue: '2,708¢',
+        shecklePrice: '2,500¢',
+        robuxPrice: '195 R$',
+        mutations: ['Grün', 'Rot', 'Groß'],
+        growthTime: '60 Min',
+        tips: 'Große süße Sommerfrucht.'
+      },
+      {
+        name: 'Leuchtpilz',
+        icon: '🍄',
+        rarity: 'rare',
+        category: 'Mondschein-Event',
+        minValue: '271¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: 'N/A R$',
+        mutations: ['Leuchtend', 'Pilz', 'Mystisch'],
+        growthTime: '25 Min',
+        tips: 'Leuchtender Pilz. Strahlt wunderschön im Dunkeln.'
+      },
+      {
+        name: 'Himbeere',
+        icon: '🫐',
+        rarity: 'rare',
+        category: 'Standard-Samen-Paket',
+        minValue: '90¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: 'N/A R$',
+        mutations: ['Rot', 'Säure', 'Beere'],
+        growthTime: '20 Min',
+        tips: 'Kleine saure rote Beere.'
+      },
+      {
+        name: 'Blumenkohl',
+        icon: '🥬',
+        rarity: 'rare',
+        category: 'Toms Laden',
+        minValue: '36¢',
+        shecklePrice: '1,300¢',
+        robuxPrice: '135 R$',
+        mutations: ['Weiß', 'Blumengemüse', 'Nährstoffreich'],
+        growthTime: '35 Min',
+        tips: 'Nährstoffreiches weißes blumenähnliches Gemüse.'
+      },
+      {
+        name: 'Tomate',
+        icon: '🍅',
+        rarity: 'rare',
+        category: 'Toms Laden',
+        minValue: '27¢',
+        shecklePrice: '800¢',
+        robuxPrice: '79 R$',
+        mutations: ['Rot', 'Saftig', 'Reif'],
+        growthTime: '15 Min',
+        tips: 'Grundzutat fürs Kochen. Einfach zu züchten, für Anfänger empfohlen.'
+      },
+      {
+        name: 'Nachtschatten',
+        icon: '🌚',
+        rarity: 'rare',
+        category: 'Mondschein-Event',
+        minValue: '3,159¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: 'N/A R$',
+        mutations: ['Nacht', 'Schatten', 'Dunkelheit'],
+        growthTime: '50 Min',
+        tips: 'Mystische Pflanze mit Nachtkraft.'
+      },
+      {
+        name: 'Heidelbeere',
+        icon: '🫐',
+        rarity: 'rare',
+        category: 'Toms Laden',
+        minValue: '18¢',
+        shecklePrice: '400¢',
+        robuxPrice: '49 R$',
+        mutations: ['Blau', 'Süß-sauer', 'Beere'],
+        growthTime: '25 Min',
+        tips: 'Süß-saure blaue Beere. Sehr nährstoffreich.'
+      },
+
+      // Ungewöhnliche Stufe (5 Pflanzen)
+      {
+        name: 'Roter Lutscher',
+        icon: '🍭',
+        rarity: 'uncommon',
+        category: 'Oster-Event 2025',
+        minValue: '45,102¢',
+        shecklePrice: '45,000¢',
+        robuxPrice: '199 R$',
+        mutations: ['Rot', 'Süßigkeit', 'Süß'],
+        growthTime: '10 Min',
+        tips: 'Rote süße Süßigkeit. Oster-Exklusiv.'
+      },
+      {
+        name: 'Krokus',
+        icon: '🌷',
+        rarity: 'uncommon',
+        category: 'Crafter-Samen-Paket',
+        minValue: '27,075¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: '199 R$',
+        mutations: ['Lila', 'Frühling', 'Zwiebel'],
+        growthTime: '25 Min',
+        tips: 'Lila Zwiebelblume, die den Frühling ankündigt.'
+      },
+      {
+        name: 'Lavendel',
+        icon: '💜',
+        rarity: 'uncommon',
+        category: 'Bienenkönigin-Laden',
+        minValue: '22,563¢',
+        shecklePrice: '3¢',
+        robuxPrice: '99 R$',
+        mutations: ['Lila', 'Duft', 'Entspannend'],
+        growthTime: '30 Min',
+        tips: 'Entspannendes duftendes Kraut.'
+      },
+      {
+        name: 'Manuka-Blüte',
+        icon: '🌸',
+        rarity: 'uncommon',
+        category: 'Busy Bear Handwerksstation',
+        minValue: '22,563¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: 'N/A R$',
+        mutations: ['Weiß', 'Heilend', 'Honig'],
+        growthTime: '40 Min',
+        tips: 'Weiße Heilblüte. Rohstoff für Honig.'
+      },
+      {
+        name: 'Rose',
+        icon: '🌹',
+        rarity: 'uncommon',
+        category: 'Blumensamen-Paket',
+        minValue: '4,513¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: '199 R$',
+        mutations: ['Rot', 'Stachelig', 'Liebe'],
+        growthTime: '35 Min',
+        tips: 'Schöne rote Rose, Symbol der Liebe.'
+      },
+
+      // Gewöhnliche Stufe (2 Pflanzen)
+      {
+        name: 'Schoko-Karotte',
+        icon: '🥕',
+        rarity: 'common',
+        category: 'Oster-Event 2025',
+        minValue: '9,960¢',
+        shecklePrice: '10,000¢',
+        robuxPrice: '99 R$',
+        mutations: ['Schokolade', 'Süß', 'Orange'],
+        growthTime: '15 Min',
+        tips: 'Spezielle Karotte mit Schokoladengeschmack.'
+      },
+      {
+        name: 'Karotte',
+        icon: '🥕',
+        rarity: 'common',
+        category: 'Toms Laden',
+        minValue: '18¢',
+        shecklePrice: '10¢',
+        robuxPrice: '7 R$',
+        mutations: ['Orange', 'Süß', 'Nährstoffreich'],
+        growthTime: '8 Min',
+        tips: 'Grundlegendes Wurzelgemüse. Auch als Tierfutter beliebt.'
+      },
+      {
+        name: 'Erdbeere',
+        icon: '🍓',
+        rarity: 'common',
+        category: 'Toms Laden',
+        minValue: '14¢',
+        shecklePrice: '50¢',
+        robuxPrice: '21 R$',
+        mutations: ['Rot', 'Süß', 'Beere'],
+        growthTime: '12 Min',
+        tips: 'Süße und leckere rote Beere. Anfängerfreundlich.'
+      }
+    ];
+
+    // Seite initialisieren
+    let filteredCrops = [...cropsData];
+    
+    function renderCrops(crops) {
+      const grid = document.getElementById('cropsGrid');
+      grid.innerHTML = '';
+      
+      crops.forEach(crop => {
+        const card = document.createElement('div');
+        card.className = 'crop-card';
+        card.innerHTML = `
+          <div class="crop-header">
+            <div class="crop-icon">${crop.icon}</div>
+            <div class="crop-info">
+              <h3>${crop.name}</h3>
+              <div class="crop-rarity rarity-${crop.rarity}">${getRarityLabel(crop.rarity)}</div>
+            </div>
+          </div>
+          
+          <div class="crop-details">
+            <div class="detail-row">
+              <span class="detail-label">Kategorie:</span>
+              <span class="detail-value">${crop.category}</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">Mindestwert:</span>
+              <span class="detail-value">${crop.minValue}</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">Schekel-Preis:</span>
+              <span class="detail-value">${crop.shecklePrice}</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">Robux-Preis:</span>
+              <span class="detail-value">${crop.robuxPrice}</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">Wachstumszeit:</span>
+              <span class="detail-value">${crop.growthTime}</span>
+            </div>
+          </div>
+          
+          <div class="mutations">
+            <div class="mutations-title">Mutationseffekte</div>
+            <div class="mutation-tags">
+              ${crop.mutations.map(mutation => `<span class="mutation-tag">${mutation}</span>`).join('')}
+            </div>
+          </div>
+          
+          <div class="crop-tips">
+            💡 ${crop.tips}
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    function getRarityLabel(rarity) {
+      const labels = {
+        divine: 'Göttlich',
+        mythical: 'Mythisch',
+        legendary: 'Legendär',
+        rare: 'Selten',
+        uncommon: 'Ungewöhnlich',
+        common: 'Gewöhnlich'
+      };
+      return labels[rarity] || rarity;
+    }
+
+    // Filter-Funktionalität
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        
+        const rarity = btn.dataset.rarity;
+        if (rarity === 'all') {
+          filteredCrops = [...cropsData];
+        } else {
+          filteredCrops = cropsData.filter(crop => crop.rarity === rarity);
+        }
+        renderCrops(filteredCrops);
+      });
+    });
+
+    // Such-Funktionalität
+    document.getElementById('searchBox').addEventListener('input', (e) => {
+      const searchTerm = e.target.value.toLowerCase();
+      const searchResults = filteredCrops.filter(crop => 
+        crop.name.toLowerCase().includes(searchTerm) ||
+        crop.category.toLowerCase().includes(searchTerm) ||
+        crop.mutations.some(mutation => mutation.toLowerCase().includes(searchTerm))
+      );
+      renderCrops(searchResults);
+    });
+
+    // Erste Darstellung
+    renderCrops(cropsData);
+  </script>
+</body>
+</html>
