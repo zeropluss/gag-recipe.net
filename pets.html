@@ -1,0 +1,1133 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GAG Haustiere Vollständiger Leitfaden | Alle 70 Haustiere mit Werten, Eigenschaften und Stufen</title>
+  <meta name="description" content="Vollständiger Leitfaden für alle 70 Grow a Garden Haustiere. Werte, Eigenschaften und Stufensystem zur Optimierung Ihrer Spielstrategie. Täglich aktualisiert!">
+  
+  <!-- Favicon und Manifest -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+  <link rel="manifest" href="/manifest.json">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <!-- Analytics (DSGVO-konform) -->
+  <script defer data-domain="gag-recipe.net" src="https://click.pageview.click/js/script.js"></script>
+  
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZVG4Q4X0SH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-ZVG4Q4X0SH', {
+      'country': 'DE',
+      'language': 'de',
+      'currency': 'EUR',
+      'anonymize_ip': true,
+      'cookie_flags': 'SameSite=Strict;Secure'
+    });
+  </script>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="keywords" content="GAG Haustiere, Grow a Garden deutsch, Haustier-Leitfaden, Spielstrategie, deutsche Gaming">
+  <meta property="og:title" content="GAG Haustiere - Vollständiger deutscher Leitfaden">
+  <meta property="og:description" content="Alle 70 GAG Haustiere mit deutschen Namen, Eigenschaften und Optimierungsstrategien.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gag-recipe.net/haustiere.html">
+  <meta property="og:locale" content="de_DE">
+  
+  <style>
+    :root {
+      --color-bg: #1a1a1a;
+      --color-card: #2a2a2a;
+      --color-accent: #2980b9;
+      --color-text: #ffffff;
+      --color-subtext: #cccccc;
+      --color-muted: #888888;
+      --color-border: #444444;
+      --gradient-title: linear-gradient(135deg, #2980b9, #16a085);
+      --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.3);
+      --border-radius: 12px;
+      --transition: all 0.3s ease;
+      
+      /* Deutsche Stufenfarben */
+      --color-common: #6b7280;
+      --color-uncommon: #16a085;
+      --color-rare: #3498db;
+      --color-legendary: #f39c12;
+      --color-mythical: #e74c3c;
+      --color-divine: #9b59b6;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', 'Roboto', sans-serif;
+      background: var(--color-bg);
+      color: var(--color-text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .header h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      background: var(--gradient-title);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 1rem;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--color-accent);
+      text-decoration: none;
+      margin-bottom: 2rem;
+      font-weight: 500;
+      transition: var(--transition);
+    }
+
+    .back-link:hover {
+      color: var(--color-text);
+      transform: translateX(-2px);
+    }
+
+    .stats-summary {
+      background: var(--color-card);
+      padding: 2rem;
+      border-radius: var(--border-radius);
+      margin-bottom: 2rem;
+      text-align: center;
+      box-shadow: var(--shadow-card);
+      border: 1px solid var(--color-border);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 2rem;
+      margin-top: 1rem;
+    }
+
+    .stat-item {
+      text-align: center;
+    }
+
+    .stat-number {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--color-accent);
+      display: block;
+    }
+
+    .stat-label {
+      color: var(--color-subtext);
+      font-size: 0.9rem;
+    }
+
+    .search-filter {
+      background: var(--color-card);
+      padding: 2rem;
+      border-radius: var(--border-radius);
+      margin-bottom: 2rem;
+      box-shadow: var(--shadow-card);
+      border: 1px solid var(--color-border);
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 1rem;
+      background: var(--color-bg);
+      border: 1px solid var(--color-border);
+      border-radius: 8px;
+      color: var(--color-text);
+      font-size: 1rem;
+      margin-bottom: 1rem;
+      transition: var(--transition);
+    }
+
+    .search-input:focus {
+      outline: none;
+      border-color: var(--color-accent);
+      box-shadow: 0 0 0 3px rgba(41, 128, 185, 0.1);
+    }
+
+    .search-input::placeholder {
+      color: var(--color-muted);
+    }
+
+    .filter-row {
+      display: flex;
+      gap: 2rem;
+      margin-bottom: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .filter-group {
+      flex: 1;
+      min-width: 200px;
+    }
+
+    .filter-label {
+      color: var(--color-text);
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+
+    .filter-buttons {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      background: var(--color-bg);
+      border: 1px solid var(--color-border);
+      padding: 0.5rem 1rem;
+      border-radius: 20px;
+      color: var(--color-text);
+      cursor: pointer;
+      transition: var(--transition);
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: var(--color-accent);
+      border-color: var(--color-accent);
+      transform: translateY(-1px);
+    }
+
+    .pets-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+      gap: 2rem;
+    }
+
+    .pet-card {
+      background: var(--color-card);
+      border-radius: var(--border-radius);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-card);
+      border: 1px solid var(--color-border);
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .pet-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 30px rgba(41, 128, 185, 0.2);
+      border-color: var(--color-accent);
+    }
+
+    .pet-header {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .pet-icon {
+      font-size: 2.5rem;
+    }
+
+    .pet-name {
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: var(--color-text);
+    }
+
+    .tier-badge {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      padding: 0.25rem 0.75rem;
+      border-radius: 15px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .tier-badge.divine { background: rgba(155, 89, 182, 0.2); color: var(--color-divine); }
+    .tier-badge.mythical { background: rgba(231, 76, 60, 0.2); color: var(--color-mythical); }
+    .tier-badge.legendary { background: rgba(243, 156, 18, 0.2); color: var(--color-legendary); }
+    .tier-badge.rare { background: rgba(52, 152, 219, 0.2); color: var(--color-rare); }
+    .tier-badge.uncommon { background: rgba(22, 160, 133, 0.2); color: var(--color-uncommon); }
+    .tier-badge.common { background: rgba(107, 114, 128, 0.2); color: var(--color-common); }
+
+    .pet-trait {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 1rem;
+      border-radius: 8px;
+      margin: 1rem 0;
+      border-left: 3px solid var(--color-accent);
+    }
+
+    .trait-title {
+      color: var(--color-accent);
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      font-size: 0.9rem;
+    }
+
+    .trait-description {
+      color: var(--color-subtext);
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    .pet-details {
+      display: grid;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+
+    .detail-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .detail-label {
+      color: var(--color-subtext);
+      font-size: 0.9rem;
+    }
+
+    .detail-value {
+      color: var(--color-text);
+      font-weight: 600;
+    }
+
+    .obtainable-yes {
+      color: #27ae60;
+    }
+
+    .obtainable-no {
+      color: #e74c3c;
+    }
+
+    .result-count {
+      text-align: center;
+      color: var(--color-subtext);
+      margin-bottom: 2rem;
+      font-size: 1.1rem;
+      font-weight: 500;
+    }
+
+    .no-results {
+      grid-column: 1 / -1;
+      text-align: center;
+      color: var(--color-subtext);
+      padding: 3rem;
+      background: var(--color-card);
+      border-radius: var(--border-radius);
+      border: 1px solid var(--color-border);
+    }
+
+    .no-results h3 {
+      color: var(--color-text);
+      margin-bottom: 1rem;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 1rem;
+      }
+
+      .header h1 {
+        font-size: 2rem;
+      }
+
+      .pets-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .filter-row {
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .filter-buttons {
+        gap: 0.5rem;
+      }
+
+      .filter-btn {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.85rem;
+      }
+
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <a href="index.html" class="back-link">
+      ← Zurück zur Startseite
+    </a>
+
+    <div class="header">
+      <h1>🐾 GAG Haustiere Vollständiger Leitfaden</h1>
+      <p>Vollständige Liste aller Haustiere mit Werten, Eigenschaften und Stufensystem. Entdecken Sie alle Haustiere zur Optimierung Ihrer Spielstrategie. Täglich aktualisiert!</p>
+    </div>
+
+    <div class="stats-summary">
+      <h2 style="color: var(--color-accent); margin-bottom: 1rem;">Haustier-Statistik Zusammenfassung</h2>
+      <div class="stats-grid">
+        <div class="stat-item">
+          <span class="stat-number">70</span>
+          <div class="stat-label">Gesamte Haustiere</div>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">4</span>
+          <div class="stat-label">Kategorien</div>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">6</span>
+          <div class="stat-label">Stufen</div>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">55</span>
+          <div class="stat-label">Verfügbar</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="search-filter">
+      <input type="text" class="search-input" placeholder="Nach Haustiername, Eigenschaften oder Stufe suchen..." id="searchInput">
+      
+      <div class="filter-row">
+        <div class="filter-group">
+          <label class="filter-label">Kategorie</label>
+          <div class="filter-buttons">
+            <button class="filter-btn active" data-category="all">Alle Kategorien</button>
+            <button class="filter-btn" data-category="bird">Vögel</button>
+            <button class="filter-btn" data-category="mammal">Säugetiere</button>
+            <button class="filter-btn" data-category="insect">Insekten</button>
+            <button class="filter-btn" data-category="aquatic">Wassertiere</button>
+          </div>
+        </div>
+        
+        <div class="filter-group">
+          <label class="filter-label">Stufe</label>
+          <div class="filter-buttons">
+            <button class="filter-btn active" data-tier="all">Alle Stufen</button>
+            <button class="filter-btn" data-tier="divine">Göttlich</button>
+            <button class="filter-btn" data-tier="mythical">Mystisch</button>
+            <button class="filter-btn" data-tier="legendary">Legendär</button>
+            <button class="filter-btn" data-tier="rare">Selten</button>
+            <button class="filter-btn" data-tier="uncommon">Ungewöhnlich</button>
+            <button class="filter-btn" data-tier="common">Gewöhnlich</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="filter-row">
+        <div class="filter-group">
+          <label class="filter-label">Verfügbarkeit</label>
+          <div class="filter-buttons">
+            <button class="filter-btn active" data-obtainable="all">Alle</button>
+            <button class="filter-btn" data-obtainable="yes">Verfügbar</button>
+            <button class="filter-btn" data-obtainable="no">Nicht verfügbar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="result-count" id="resultCount">70 Haustiere verfügbar</div>
+
+    <div class="pets-grid" id="petsGrid">
+      <!-- Haustiere werden hier dynamisch geladen -->
+    </div>
+  </div>
+
+  <script>
+    // Deutsche Haustier-Daten basierend auf der ursprünglichen Seite
+    const petsData = [
+      {
+        name: 'Blut-Eule',
+        icon: '🦉',
+        tier: 'divine',
+        category: 'bird',
+        trait: 'Erhöht passiv die Erfahrungsgewinnung aller aktiven Haustiere um 0,50 XP pro Sekunde oder mehr.',
+        obtainable: false
+      },
+      {
+        name: 'Libelle',
+        icon: '🦋',
+        tier: 'divine',
+        category: 'insect',
+        trait: 'Verwandelt etwa alle 5 Minuten eine zufällige Pflanze in Gold.',
+        obtainable: true
+      },
+      {
+        name: 'Bienenkönigin',
+        icon: '🐝',
+        tier: 'divine',
+        category: 'insect',
+        trait: 'Bestäubt alle 25 Minuten Früchte und erfrischt vollständig die Fähigkeits-Abklingzeit des Haustiers mit der längsten verbleibenden Abklingzeit.',
+        obtainable: true
+      },
+      {
+        name: 'Disco-Biene',
+        icon: '🕺',
+        tier: 'divine',
+        category: 'insect',
+        trait: 'Hat etwa alle 15 Minuten eine 12%ige Chance, die "Disco"-Mutation auf nahegelegene Früchte anzuwenden.',
+        obtainable: true
+      },
+      {
+        name: 'Waschbär',
+        icon: '🦝',
+        tier: 'divine',
+        category: 'mammal',
+        trait: 'Besucht alle 15 Minuten die Parzellen anderer Spieler, um zufällige Pflanzen zu duplizieren und sie dem Besitzer zu bringen.',
+        obtainable: true
+      },
+      {
+        name: 'Nacht-Eule',
+        icon: '🦉',
+        tier: 'divine',
+        category: 'bird',
+        trait: 'Erhöht passiv die Erfahrungsgewinnung aller aktiven Haustiere um 0,20 XP pro Sekunde oder mehr.',
+        obtainable: true
+      },
+      {
+        name: 'Blut-Kiwi',
+        icon: '🥝',
+        tier: 'mythical',
+        category: 'bird',
+        trait: 'Reduziert jede Minute die Brutzeit des Eis mit der längsten Dauer um 45 Sekunden und verbessert die Brutgeschwindigkeit um 20%.',
+        obtainable: false
+      },
+      {
+        name: 'Braune Maus',
+        icon: '🐭',
+        tier: 'mythical',
+        category: 'mammal',
+        trait: 'Erhält alle 8 Minuten 750 eigene Erfahrungspunkte und erhöht die Sprunghöhe des Spielers um 10%.',
+        obtainable: true
+      },
+      {
+        name: 'Raupe',
+        icon: '🐛',
+        tier: 'mythical',
+        category: 'insect',
+        trait: 'Lässt alle aus Samen gezogenen Blattpflanzen 1,65-mal schneller wachsen.',
+        obtainable: true
+      },
+      {
+        name: 'Zombie-Huhn',
+        icon: '🐔',
+        tier: 'mythical',
+        category: 'bird',
+        trait: 'Hat alle 30 Minuten eine 20%ige Chance, die "Zombifiziert"-Mutation auf Früchte anzuwenden und erhöht passiv die Brutgeschwindigkeit von Eiern um 10%.',
+        obtainable: false
+      },
+      {
+        name: 'Gekochte Eule',
+        icon: '🦉',
+        tier: 'mythical',
+        category: 'bird',
+        trait: 'Hat alle 15 Minuten eine 15,35%ige Chance, "Verbrannt"- oder "Gekocht"-Mutationen anzuwenden und verbessert die XP-Gewinnung aller aktiven Haustiere um 0,17/s.',
+        obtainable: false
+      },
+      {
+        name: 'Glühwürmchen',
+        icon: '✨',
+        tier: 'mythical',
+        category: 'insect',
+        trait: 'Hat etwa alle 80 Sekunden eine 3%ige Chance, die "Schock"-Mutation auf nahegelegene Pflanzen anzuwenden.',
+        obtainable: false
+      },
+      {
+        name: 'Riesen-Ameise',
+        icon: '🐜',
+        tier: 'mythical',
+        category: 'insect',
+        trait: 'Bietet etwa eine 10%ige Chance, dass geerntete Pflanzen dupliziert werden, mit geringerer Chance bei seltenen Gegenständen.',
+        obtainable: true
+      },
+      {
+        name: 'Goldene Biene',
+        icon: '🐝',
+        tier: 'mythical',
+        category: 'insect',
+        trait: 'Bestäubt gelegentlich Früchte und bietet eine Chance, dass geerntete Früchte golden werden.',
+        obtainable: false
+      },
+      {
+        name: 'Graue Maus',
+        icon: '🐭',
+        tier: 'mythical',
+        category: 'mammal',
+        trait: 'Erhält alle 10 Minuten 500 eigene Erfahrungspunkte und erhöht die Bewegungsgeschwindigkeit des Spielers um 10%.',
+        obtainable: true
+      },
+      {
+        name: 'Eule',
+        icon: '🦉',
+        tier: 'mythical',
+        category: 'bird',
+        trait: 'Verbessert passiv die Erfahrungsgewinnung aller anderen aktiven Haustiere um etwa 0,20 XP/Sekunde.',
+        obtainable: false
+      },
+      {
+        name: 'Gottesanbeterin',
+        icon: '🦂',
+        tier: 'mythical',
+        category: 'insect',
+        trait: 'Betet alle 80 Sekunden für etwa 10 Sekunden und gibt Pflanzen in einem 10-Stud-Radius etwa 1,5-mal höhere Mutationschancen.',
+        obtainable: true
+      },
+      {
+        name: 'Rotfuchs',
+        icon: '🦊',
+        tier: 'mythical',
+        category: 'mammal',
+        trait: 'Versucht alle 8 Minuten, Samen aus den Gärten anderer Spieler zu duplizieren und gibt sie dem Besitzer.',
+        obtainable: true
+      },
+      {
+        name: 'Rote Riesen-Ameise',
+        icon: '🐜',
+        tier: 'mythical',
+        category: 'insect',
+        trait: 'Gibt eine 5%ige Chance, geerntete Pflanzen zu duplizieren, mit zusätzlichen 5% Chance für Frucht-Typ-Pflanzen.',
+        obtainable: true
+      },
+      {
+        name: 'Schnecke',
+        icon: '🐌',
+        tier: 'mythical',
+        category: 'insect',
+        trait: 'Bietet eine zusätzliche 5%ige Chance, dass geerntete Pflanzen Samen fallen lassen, mit geringerer Chance bei seltenen Pflanzen.',
+        obtainable: true
+      },
+      {
+        name: 'Eichhörnchen',
+        icon: '🐿️',
+        tier: 'mythical',
+        category: 'mammal',
+        trait: 'Gibt eine 2,5%ige Chance, Samen nach dem Pflanzen zu behalten, mit verringerter Chance bei seltenen Pflanzen.',
+        obtainable: true
+      },
+      {
+        name: 'Bären-Biene',
+        icon: '🐻',
+        tier: 'mythical',
+        category: 'insect',
+        trait: 'Wendet alle 25 Minuten die "Honig-Glasur"-Mutation auf nahegelegene Früchte an und fügt einen 5-fachen Wert-Multiplikator hinzu.',
+        obtainable: true
+      },
+      {
+        name: 'Schmetterling',
+        icon: '🦋',
+        tier: 'mythical',
+        category: 'insect',
+        trait: 'Verwandelt alle 30 Minuten nicht-favorisierte Früchte mit 5 oder mehr Mutationen in "Regenbogen"-Früchte.',
+        obtainable: true
+      },
+      {
+        name: 'Echo-Frosch',
+        icon: '🐸',
+        tier: 'mythical',
+        category: 'aquatic',
+        trait: 'Lässt etwa alle 10 Minuten eine zufällige nahegelegene Pflanze um 24 Stunden wachsen.',
+        obtainable: true
+      },
+      {
+        name: 'Pack-Biene',
+        icon: '🐝',
+        tier: 'mythical',
+        category: 'insect',
+        trait: 'Erhöht die Rucksack-Inventargröße des Spielers um 25, mit steigendem Bonus wenn das Haustier altert.',
+        obtainable: true
+      },
+      {
+        name: 'Blut-Igel',
+        icon: '🦔',
+        tier: 'legendary',
+        category: 'mammal',
+        trait: 'Gibt allen stacheligen Früchten etwa 2-fachen Größenbonus und 1,17-fachen Varianten-Chance-Bonus.',
+        obtainable: false
+      },
+      {
+        name: 'Kuh',
+        icon: '🐄',
+        tier: 'legendary',
+        category: 'mammal',
+        trait: 'Lässt alle Pflanzen in einem 8-Stud-Radius 1,12-mal schneller wachsen.',
+        obtainable: false
+      },
+      {
+        name: 'Tarantel-Wespe',
+        icon: '🕷️',
+        tier: 'legendary',
+        category: 'insect',
+        trait: 'Bestäubt alle 25 Minuten Früchte und rückt alle 5 Minuten die Fähigkeits-Abklingzeit eines zufälligen Haustiers um 80 Sekunden vor.',
+        obtainable: true
+      },
+      {
+        name: 'Schildkröte',
+        icon: '🐢',
+        tier: 'legendary',
+        category: 'aquatic',
+        trait: 'Erhöht passiv die Dauer aller aktiven Sprinkler um etwa 20%.',
+        obtainable: true
+      },
+      {
+        name: 'Blüten-Biene',
+        icon: '🐝',
+        tier: 'legendary',
+        category: 'insect',
+        trait: 'Bestäubt alle 25 Minuten Früchte und bietet etwa 1% Chance, dass geerntete Blumen-Typ-Pflanzen bestehen bleiben.',
+        obtainable: true
+      },
+      {
+        name: 'Motte',
+        icon: '🦋',
+        tier: 'legendary',
+        category: 'insect',
+        trait: 'Singt alle 13 Minuten einem zufälligen Haustier und stellt 100% Hunger wieder her.',
+        obtainable: true
+      },
+      {
+        name: 'Mond-Katze',
+        icon: '🐱',
+        tier: 'legendary',
+        category: 'mammal',
+        trait: 'Schläft jede Minute 20 Sekunden und verbessert die Größe nahegelegener neuer Früchte um das 1,5-fache, bietet 6% Chance, dass geerntete Mond-Typ-Früchte bestehen bleiben.',
+        obtainable: true
+      },
+      {
+        name: 'Frosch',
+        icon: '🐸',
+        tier: 'legendary',
+        category: 'aquatic',
+        trait: 'Lässt etwa alle 20 Minuten eine zufällige nahegelegene Pflanze um 24 Stunden wachsen.',
+        obtainable: true
+      },
+      {
+        name: 'Maulwurf',
+        icon: '🐹',
+        tier: 'legendary',
+        category: 'mammal',
+        trait: 'Gräbt etwa alle 80 Sekunden nach Schätzen und findet Schekel und verschiedene Ausrüstungsgegenstände.',
+        obtainable: true
+      },
+      {
+        name: 'Panda',
+        icon: '🐼',
+        tier: 'legendary',
+        category: 'mammal',
+        trait: 'Frisst alle 3 Minuten Bambus-Pflanzen aus dem Garten und verkauft sie automatisch für etwa das 1,5-fache ihres Wertes.',
+        obtainable: false
+      },
+      {
+        name: 'Eisbär',
+        icon: '🐻‍❄️',
+        tier: 'legendary',
+        category: 'mammal',
+        trait: 'Hat etwa alle 90 Sekunden eine 10%ige Chance, "Gekühlt"- oder "Gefroren"-Mutationen auf nahegelegene Pflanzen anzuwenden.',
+        obtainable: false
+      },
+      {
+        name: 'Otter',
+        icon: '🦦',
+        tier: 'legendary',
+        category: 'aquatic',
+        trait: 'Gießt alle 30 Sekunden nahegelegene Pflanzen, um ihr Wachstum zu beschleunigen.',
+        obtainable: false
+      },
+      {
+        name: 'Silber-Affe',
+        icon: '🐒',
+        tier: 'legendary',
+        category: 'mammal',
+        trait: 'Bietet 8% Chance, Pflanzen beim Verkauf ins Inventar zurückzuerstatten, mit geringerer Chance bei seltenen Pflanzen.',
+        obtainable: false
+      },
+      {
+        name: 'Affe',
+        icon: '🐵',
+        tier: 'rare',
+        category: 'mammal',
+        trait: 'Gibt etwa 2,5% Chance, Früchte beim Verkauf ins Inventar zurückzuerstatten, mit geringerer Chance bei seltenen Früchten.',
+        obtainable: true
+      },
+      {
+        name: 'Orange Katze',
+        icon: '🐱',
+        tier: 'rare',
+        category: 'mammal',
+        trait: 'Schläft alle 90 Sekunden für 15 Sekunden und lässt neue Früchte in einem 15-Stud-Radius 1,5-mal größer wachsen.',
+        obtainable: true
+      },
+      {
+        name: 'Schwein',
+        icon: '🐷',
+        tier: 'rare',
+        category: 'mammal',
+        trait: 'Strahlt alle 118 Sekunden eine 15-sekündige Aura aus, die Pflanzen in 15 Studs 2-fache Chance gibt, mutierte Früchte zu züchten.',
+        obtainable: true
+      },
+      {
+        name: 'Hahn',
+        icon: '🐓',
+        tier: 'rare',
+        category: 'bird',
+        trait: 'Erhöht passiv die Brutgeschwindigkeit aller Eier um etwa 20%.',
+        obtainable: true
+      },
+      {
+        name: 'Gefleckter Hirsch',
+        icon: '🦌',
+        tier: 'rare',
+        category: 'mammal',
+        trait: 'Bietet 5% Chance, dass Beeren-Pflanzen nach der Ernte bestehen bleiben, anstatt zu verschwinden.',
+        obtainable: true
+      },
+      {
+        name: 'Flamingo',
+        icon: '🦩',
+        tier: 'rare',
+        category: 'bird',
+        trait: 'Keine Eigenschaftsinformation verfügbar',
+        obtainable: true
+      },
+      {
+        name: 'Tukan',
+        icon: '🦜',
+        tier: 'rare',
+        category: 'bird',
+        trait: 'Keine Eigenschaftsinformation verfügbar',
+        obtainable: true
+      },
+      {
+        name: 'Meeresschildkröte',
+        icon: '🐢',
+        tier: 'rare',
+        category: 'aquatic',
+        trait: 'Keine Eigenschaftsinformation verfügbar',
+        obtainable: true
+      },
+      {
+        name: 'Orang-Utan',
+        icon: '🦧',
+        tier: 'rare',
+        category: 'mammal',
+        trait: 'Keine Eigenschaftsinformation verfügbar',
+        obtainable: true
+      },
+      {
+        name: 'Robbe',
+        icon: '🦭',
+        tier: 'rare',
+        category: 'aquatic',
+        trait: 'Keine Eigenschaftsinformation verfügbar',
+        obtainable: true
+      },
+      {
+        name: 'Honigbiene',
+        icon: '🐝',
+        tier: 'rare',
+        category: 'insect',
+        trait: 'Wendet etwa alle 20 Minuten die "Bestäubt"-Mutation auf nahegelegene Früchte an.',
+        obtainable: true
+      },
+      {
+        name: 'Wespe',
+        icon: '🐝',
+        tier: 'rare',
+        category: 'insect',
+        trait: 'Bestäubt alle 30 Minuten Früchte und sticht alle 10 Minuten ein zufälliges Haustier, um dessen Fähigkeits-Abklingzeit um 60 Sekunden voranzutreiben.',
+        obtainable: true
+      },
+      {
+        name: 'Igel',
+        icon: '🦔',
+        tier: 'rare',
+        category: 'mammal',
+        trait: 'Gibt stacheligen Früchten wie Kaktus, Durian und Ananas gelegentlich etwa 1,5-fachen Größenbonus.',
+        obtainable: true
+      },
+      {
+        name: 'Kiwi',
+        icon: '🥝',
+        tier: 'rare',
+        category: 'bird',
+        trait: 'Reduziert jede Minute die verbleibende Brutzeit des Eis mit der längsten Zeit um 25 Sekunden.',
+        obtainable: true
+      },
+      {
+        name: 'Biene',
+        icon: '🐝',
+        tier: 'uncommon',
+        category: 'insect',
+        trait: 'Fliegt etwa alle 25 Minuten zu nahegelegenen Früchten und wendet die "Bestäubt"-Mutation an.',
+        obtainable: true
+      },
+      {
+        name: 'Schwarzer Hase',
+        icon: '🐰',
+        tier: 'uncommon',
+        category: 'mammal',
+        trait: 'Findet und frisst alle 40 Sekunden Karotten oder Schokoladen-Karotten aus dem Garten und verkauft sie automatisch für das 1,5-fache ihres Wertes.',
+        obtainable: true
+      },
+      {
+        name: 'Katze',
+        icon: '🐱',
+        tier: 'uncommon',
+        category: 'mammal',
+        trait: 'Schläft alle 80 Sekunden für 10 Sekunden und lässt neue Früchte in einem 10-Stud-Radius 1,25-mal größer wachsen.',
+        obtainable: true
+      },
+      {
+        name: 'Huhn',
+        icon: '🐔',
+        tier: 'uncommon',
+        category: 'bird',
+        trait: 'Erhöht passiv die Brutgeschwindigkeit aller Eier um etwa 10%.',
+        obtainable: true
+      },
+      {
+        name: 'Hirsch',
+        icon: '🦌',
+        tier: 'uncommon',
+        category: 'mammal',
+        trait: 'Bietet 3% Chance, dass geerntete Beeren-Pflanzen automatisch neu gepflanzt werden.',
+        obtainable: true
+      },
+      {
+        name: 'Seestern',
+        icon: '⭐',
+        tier: 'common',
+        category: 'aquatic',
+        trait: 'Keine Eigenschaftsinformation verfügbar',
+        obtainable: true
+      },
+      {
+        name: 'Krebs',
+        icon: '🦀',
+        tier: 'common',
+        category: 'aquatic',
+        trait: 'Keine Eigenschaftsinformation verfügbar',
+        obtainable: true
+      },
+      {
+        name: 'Möwe',
+        icon: '🕊️',
+        tier: 'common',
+        category: 'bird',
+        trait: 'Keine Eigenschaftsinformation verfügbar',
+        obtainable: true
+      },
+      {
+        name: 'Hase',
+        icon: '🐰',
+        tier: 'common',
+        category: 'mammal',
+        trait: 'Frisst alle 40 Sekunden Karotten oder Schokoladen-Karotten aus dem Garten und verkauft sie automatisch für das 1,5-fache ihres Wertes.',
+        obtainable: true
+      },
+      {
+        name: 'Hund',
+        icon: '🐕',
+        tier: 'common',
+        category: 'mammal',
+        trait: 'Hat alle 60 Sekunden eine 5%ige Chance, einen zufälligen Samen aus dem Samenladen auszugraben.',
+        obtainable: true
+      },
+      {
+        name: 'Golden Retriever',
+        icon: '🐕',
+        tier: 'common',
+        category: 'mammal',
+        trait: 'Hat alle 60 Sekunden eine 10%ige Chance, einen zufälligen Samen aus dem Samenladen auszugraben.',
+        obtainable: true
+      }
+    ];
+
+    class PetsApp {
+      constructor() {
+        this.pets = petsData;
+        this.filteredPets = [...this.pets];
+        this.currentFilters = {
+          search: '',
+          category: 'all',
+          tier: 'all',
+          obtainable: 'all'
+        };
+        this.init();
+      }
+
+      init() {
+        this.renderPets();
+        this.bindEvents();
+        this.updateResultCount();
+      }
+
+      bindEvents() {
+        // Suchfunktionalität
+        const searchInput = document.getElementById('searchInput');
+        searchInput.addEventListener('input', (e) => {
+          this.currentFilters.search = e.target.value;
+          this.applyFilters();
+        });
+
+        // Filter-Buttons
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+          btn.addEventListener('click', (e) => {
+            const filterType = e.target.dataset.category ? 'category' : 
+                              e.target.dataset.tier ? 'tier' : 'obtainable';
+            const filterValue = e.target.dataset.category || e.target.dataset.tier || e.target.dataset.obtainable;
+            
+            this.currentFilters[filterType] = filterValue;
+            
+            // Aktiven Button in der gleichen Gruppe aktualisieren
+            const group = e.target.closest('.filter-group');
+            group.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+            e.target.classList.add('active');
+            
+            this.applyFilters();
+          });
+        });
+      }
+
+      applyFilters() {
+        this.filteredPets = this.pets.filter(pet => {
+          const matchesSearch = this.currentFilters.search === '' || 
+            pet.name.toLowerCase().includes(this.currentFilters.search.toLowerCase()) ||
+            pet.trait.toLowerCase().includes(this.currentFilters.search.toLowerCase()) ||
+            this.getTierLabel(pet.tier).toLowerCase().includes(this.currentFilters.search.toLowerCase());
+
+          const matchesCategory = this.currentFilters.category === 'all' || 
+            pet.category === this.currentFilters.category;
+
+          const matchesTier = this.currentFilters.tier === 'all' || 
+            pet.tier === this.currentFilters.tier;
+
+          const matchesObtainable = this.currentFilters.obtainable === 'all' || 
+            (this.currentFilters.obtainable === 'yes' && pet.obtainable) ||
+            (this.currentFilters.obtainable === 'no' && !pet.obtainable);
+
+          return matchesSearch && matchesCategory && matchesTier && matchesObtainable;
+        });
+
+        this.renderPets();
+        this.updateResultCount();
+      }
+
+      updateResultCount() {
+        const count = document.getElementById('resultCount');
+        count.textContent = `${this.filteredPets.length} Haustiere verfügbar`;
+      }
+
+      renderPets() {
+        const grid = document.getElementById('petsGrid');
+        
+        if (this.filteredPets.length === 0) {
+          grid.innerHTML = `
+            <div class="no-results">
+              <h3>Keine passenden Haustiere gefunden</h3>
+              <p>Bitte ändern Sie Ihre Suchkriterien und versuchen Sie es erneut.</p>
+            </div>
+          `;
+          return;
+        }
+
+        grid.innerHTML = this.filteredPets.map(pet => this.createPetCard(pet)).join('');
+      }
+
+      createPetCard(pet) {
+        return `
+          <div class="pet-card">
+            <div class="tier-badge ${pet.tier}">${this.getTierLabel(pet.tier)}</div>
+            
+            <div class="pet-header">
+              <span class="pet-icon">${pet.icon}</span>
+              <h3 class="pet-name">${pet.name}</h3>
+            </div>
+
+            <div class="pet-trait">
+              <div class="trait-title">Eigenschaft:</div>
+              <div class="trait-description">${pet.trait}</div>
+            </div>
+
+            <div class="pet-details">
+              <div class="detail-row">
+                <span class="detail-label">Verfügbar:</span>
+                <span class="detail-value ${pet.obtainable ? 'obtainable-yes' : 'obtainable-no'}">
+                  ${pet.obtainable ? 'Ja' : 'Nein'}
+                </span>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      getTierLabel(tier) {
+        const labels = {
+          divine: 'Göttlich',
+          mythical: 'Mystisch',
+          legendary: 'Legendär',
+          rare: 'Selten',
+          uncommon: 'Ungewöhnlich',
+          common: 'Gewöhnlich'
+        };
+        return labels[tier] || tier;
+      }
+    }
+
+    // App initialisieren
+    document.addEventListener('DOMContentLoaded', () => {
+      new PetsApp();
+    });
+  </script>
+
+  <!-- Footer -->
+  <footer style="background: var(--color-card); margin-top: 3rem; padding: 2rem; text-align: center; border-top: 1px solid var(--color-border);">
+    <div style="display: flex; justify-content: center; gap: 2rem; margin-bottom: 1rem; flex-wrap: wrap;">
+      <a href="datenschutz.html" style="color: var(--color-accent); text-decoration: none;">Datenschutzerklärung</a>
+      <a href="nutzungsbedingungen.html" style="color: var(--color-accent); text-decoration: none;">Nutzungsbedingungen</a>
+      <a href="berechtigungen.html" style="color: var(--color-accent); text-decoration: none;">Berechtigungen</a>
+      <a href="index.html" style="color: var(--color-accent); text-decoration: none;">Startseite</a>
+    </div>
+    <p style="color: var(--color-muted); font-size: 0.9rem; margin: 0;">
+      © 2025 GAG Recipes Deutschland. Alle Rechte vorbehalten. | 🔒 DSGVO-konform
+    </p>
+  </footer>
+</body>
+</html>
