@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GAG Pflanzen-Leitfaden | Werte, Mutationen und Anbauinformationen für alle 71 Pflanzen</title>
+  <meta name="description" content="Vollständiger Leitfaden für alle 71 Pflanzen in Grow a Garden. Detaillierte Erklärungen zu Werten, Mutationseffekten, Anbautipps und Samenkosten.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+  
+  <!-- Fonts - German optimized -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <!-- Analytics -->
+  <script defer data-domain="gag-recipes.com" src="https://click.pageview.click/js/script.js"></script>
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2Z0Z3BL6RV"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-2Z0Z3BL6RV');
+  </script>
+  
+  <!-- CSS -->
+  <style>
+    :root {
+      --color-bg: #0a0a0a;
+      --color-card: #1a1a1a;
+      --color-accent: #ff6b9d;
+      --color-text: #ffffff;
+      --color-subtext: #cccccc;
+      --color-muted: #888888;
+      --color-border: #333333;
+      --gradient-title: linear-gradient(135deg, #ff6b9d, #4ecdc4);
+      --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.3);
+      --border-radius: 12px;
+      --transition: all 0.3s ease;
+      
+      /* Rarity Colors */
+      --color-common: #6b7280;
+      --color-uncommon: #10b981;
+      --color-rare: #3b82f6;
+      --color-legendary: #f59e0b;
+      --color-mythical: #ec4899;
+      --color-divine: #8b5cf6;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', 'Roboto', 'Segoe UI', system-ui, sans-serif;
+      background: var(--color-bg);
+      color: var(--color-text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .header h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      background: var(--gradient-title);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 1rem;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--color-accent);
+      text-decoration: none;
+      margin-bottom: 2rem;
+      transition: var(--transition);
+    }
+
+    .back-link:hover {
+      color: var(--color-text);
+    }
+
+    .search-filter {
+      background: var(--color-card);
+      padding: 2rem;
+      border-radius: var(--border-radius);
+      margin-bottom: 2rem;
+      box-shadow: var(--shadow-card);
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 1rem;
+      background: var(--color-bg);
+      border: 1px solid var(--color-border);
+      border-radius: 8px;
+      color: var(--color-text);
+      font-size: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .search-input:focus {
+      outline: none;
+      border-color: var(--color-accent);
+    }
+
+    .filter-buttons {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      background: var(--color-bg);
+      border: 1px solid var(--color-border);
+      padding: 0.5rem 1rem;
+      border-radius: 20px;
+      color: var(--color-text);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: var(--color-accent);
+      border-color: var(--color-accent);
+    }
+
+    .crops-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 2rem;
+    }
+
+    .crop-card {
+      background: var(--color-card);
+      border-radius: var(--border-radius);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-card);
+      border: 1px solid var(--color-border);
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .crop-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 30px rgba(255, 107, 157, 0.2);
+    }
+
+    .crop-header {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .crop-icon {
+      font-size: 2rem;
+    }
+
+    .crop-name {
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: var(--color-text);
+    }
+
+    .rarity-badge {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      padding: 0.25rem 0.75rem;
+      border-radius: 15px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .rarity-badge.divine { background: rgba(139, 92, 246, 0.2); color: var(--color-divine); }
+    .rarity-badge.mythical { background: rgba(236, 72, 153, 0.2); color: var(--color-mythical); }
+    .rarity-badge.legendary { background: rgba(245, 158, 11, 0.2); color: var(--color-legendary); }
+    .rarity-badge.rare { background: rgba(59, 130, 246, 0.2); color: var(--color-rare); }
+    .rarity-badge.uncommon { background: rgba(16, 185, 129, 0.2); color: var(--color-uncommon); }
+    .rarity-badge.common { background: rgba(107, 114, 128, 0.2); color: var(--color-common); }
+
+    .crop-details {
+      display: grid;
+      gap: 0.5rem;
+    }
+
+    .detail-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .detail-label {
+      color: var(--color-subtext);
+      font-size: 0.9rem;
+    }
+
+    .detail-value {
+      color: var(--color-text);
+      font-weight: 600;
+    }
+
+    .price-value {
+      color: var(--color-accent);
+      font-weight: 700;
+    }
+
+    .mutations-section {
+      margin-top: 1rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--color-border);
+    }
+
+    .mutations-title {
+      color: var(--color-accent);
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    .mutation-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .mutation-tag {
+      background: rgba(255, 107, 157, 0.1);
+      padding: 0.25rem 0.5rem;
+      border-radius: 10px;
+      font-size: 0.75rem;
+      color: var(--color-accent);
+    }
+
+    .growing-tips {
+      background: rgba(76, 175, 80, 0.1);
+      border-left: 3px solid #4caf50;
+      padding: 1rem;
+      margin-top: 1rem;
+      border-radius: 0 8px 8px 0;
+    }
+
+    .tips-title {
+      color: #4caf50;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      font-size: 0.9rem;
+    }
+
+    .tips-text {
+      color: var(--color-subtext);
+      font-size: 0.85rem;
+    }
+
+    .stats-summary {
+      background: var(--color-card);
+      padding: 2rem;
+      border-radius: var(--border-radius);
+      margin-bottom: 2rem;
+      text-align: center;
+      box-shadow: var(--shadow-card);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 2rem;
+      margin-top: 1rem;
+    }
+
+    .stat-item {
+      text-align: center;
+    }
+
+    .stat-number {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--color-accent);
+      display: block;
+    }
+
+    .stat-label {
+      color: var(--color-subtext);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 1rem;
+      }
+
+      .crops-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .filter-buttons {
+        gap: 0.5rem;
+      }
+
+      .filter-btn {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.9rem;
+      }
+
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <a href="value-list.html" class="back-link">
+      ← Zurück zur Wertliste
+    </a>
+
+    <div class="header">
+      <h1>🌱 GAG Pflanzen Vollständiger Leitfaden</h1>
+      <p>Vollständige Abdeckung aller 71 Pflanzen in Grow a Garden mit Werten, Mutationseffekten und Anbautipps</p>
+    </div>
+
+    <div class="stats-summary">
+      <h2 style="color: var(--color-accent); margin-bottom: 1rem;">Pflanzen-Statistik-Zusammenfassung</h2>
+      <div class="stats-grid">
+        <div class="stat-item">
+          <span class="stat-number">71</span>
+          <div class="stat-label">Gesamte Pflanzen</div>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">15</span>
+          <div class="stat-label">Göttliche Pflanzen</div>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">25</span>
+          <div class="stat-label">Mythische Pflanzen</div>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">31</span>
+          <div class="stat-label">Mutationstypen</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="search-filter">
+      <input type="text" class="search-input" placeholder="Nach Pflanzennamen suchen..." id="searchInput">
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-rarity="all">Alle</button>
+        <button class="filter-btn" data-rarity="divine">Göttlich</button>
+        <button class="filter-btn" data-rarity="mythical">Mythisch</button>
+        <button class="filter-btn" data-rarity="legendary">Legendär</button>
+        <button class="filter-btn" data-rarity="rare">Selten</button>
+        <button class="filter-btn" data-rarity="uncommon">Ungewöhnlich</button>
+        <button class="filter-btn" data-rarity="common">Gewöhnlich</button>
+      </div>
+    </div>
+
+    <div class="crops-grid" id="cropsGrid">
+      <!-- Sample crops will be generated by JavaScript -->
+    </div>
+  </div>
+
+  <script>
+    // Sample crop data based on the original site
+    const cropsData = [
+      {
+        name: 'Sonnenblume',
+        icon: '🌻',
+        rarity: 'divine',
+        category: 'Blumensamen-Paket',
+        minValue: '144,000¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: '199 R$',
+        mutations: ['Golden', 'Regenbogen', 'Riesig'],
+        growthTime: '45Min',
+        tips: 'Hochwertige Pflanze. Verwenden Sie Meister-Sprinkler, um Mutationseffekte zu maximieren.'
+      },
+      {
+        name: 'Bendoo',
+        icon: '🎋',
+        rarity: 'mythical',
+        category: 'Crafter-Samen-Paket',
+        minValue: '138,988¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: '199 R$',
+        mutations: ['Disco', 'Himmelskörper', 'Geschmolzen'],
+        growthTime: '40Min',
+        tips: 'Seltene Bambus-Pflanze. Wird auch als wichtige Zutat in Kochrezepten verwendet.'
+      },
+      {
+        name: 'Süßigkeitenblüte',
+        icon: '🌸',
+        rarity: 'divine',
+        category: 'Oster-Event 2025',
+        minValue: '90,250¢',
+        shecklePrice: '10,000,000¢',
+        robuxPrice: '1,299 R$',
+        mutations: ['Honigglasur', 'Rosa', 'Süß'],
+        growthTime: '60Min',
+        tips: 'Oster-limitierte Pflanze. Süße Mutationseffekte geben Kochrezepten spezielle Boni.'
+      },
+      {
+        name: 'Geißblatt',
+        icon: '🍯',
+        rarity: 'mythical',
+        category: 'Busy Bear Handwerksstation',
+        minValue: '90,250¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: 'N/A R$',
+        mutations: ['Honig', 'Golden', 'Nektar'],
+        growthTime: '35Min',
+        tips: 'Spezielle Pflanze mit Honig-Mutationen. Auch als Tierfutter beliebt.'
+      },
+      {
+        name: 'Drachenpfeffer',
+        icon: '🌶️',
+        rarity: 'divine',
+        category: 'Crafter-Samen-Paket',
+        minValue: '80,000¢',
+        shecklePrice: 'N/A¢',
+        robuxPrice: '199 R$',
+        mutations: ['Flamme', 'Extrem scharf', 'Drache'],
+        growthTime: '50Min',
+        tips: 'Wichtige scharfe Zutat für Kochrezepte. Feuer-Mutationseffekte sind besonders stark.'
+      },
+      {
+        name: 'Tomate',
+        icon: '🍅',
+        rarity: 'common',
+        category: 'Grundgemüse',
+        minValue: '150¢',
+        shecklePrice: '50¢',
+        robuxPrice: 'N/A R$',
+        mutations: ['Rot', 'Riesig', 'Saftig'],
+        growthTime: '5Min',
+        tips: 'Grundzutat für Kochrezepte. Wichtige Pflanze, die in vielen Rezepten verwendet wird.'
+      },
+      {
+        name: 'Mais',
+        icon: '🌽',
+        rarity: 'common',
+        category: 'Grundgemüse',
+        minValue: '200¢',
+        shecklePrice: '75¢',
+        robuxPrice: 'N/A R$',
+        mutations: ['Golden', 'Süß', 'Violett'],
+        growthTime: '7Min',
+        tips: 'Unverzichtbare Zutat, die in fast allen Kochrezepten verwendet wird. Massenanbau empfohlen.'
+      },
+      {
+        name: 'Paprika',
+        icon: '🫑',
+        rarity: 'common',
+        category: 'Grundgemüse',
+        minValue: '180¢',
+        shecklePrice: '60¢',
+        robuxPrice: 'N/A R$',
+        mutations: ['Grün', 'Rot', 'Würzig'],
+        growthTime: '6Min',
+        tips: 'Benötigt für beliebte Rezepte wie Burger und Pizza. Wird zu einer stabilen Einnahmequelle.'
+      },
+      {
+        name: 'Knochenblüte',
+        icon: '💀',
+        rarity: 'mythical',
+        category: 'Spezielle Pflanzen',
+        minValue: '25,000¢',
+        shecklePrice: '500,000¢',
+        robuxPrice: '89 R$',
+        mutations: ['Knochen', 'Geist', 'Dunkel'],
+        growthTime: '120Min',
+        tips: 'Unverzichtbar für prismatische Kochrezepte. Äußerst selten und wertvoll.'
+      },
+      {
+        name: 'Bohnenstange',
+        icon: '🌱',
+        rarity: 'legendary',
+        category: 'Spezielle Pflanzen',
+        minValue: '15,000¢',
+        shecklePrice: '250,000¢',
+        robuxPrice: '49 R$',
+        mutations: ['Riesig', 'Magisch', 'Wachstum'],
+        growthTime: '90Min',
+        tips: 'Verwendet in hochwertigen Kochrezepten. Wachstums-Mutationseffekte geben anderen Pflanzen Boni.'
+      },
+      {
+        name: 'Zuckerapfel',
+        icon: '🍎',
+        rarity: 'rare',
+        category: 'Obst',
+        minValue: '5,000¢',
+        shecklePrice: '50,000¢',
+        robuxPrice: '19 R$',
+        mutations: ['Süß', 'Golden', 'Saftig'],
+        growthTime: '30Min',
+        tips: 'Wichtig für Dessert-Kochrezepte. Süße Mutationseffekte verbessern den Wert der Gerichte.'
+      },
+      {
+        name: 'Banane',
+        icon: '🍌',
+        rarity: 'uncommon',
+        category: 'Obst',
+        minValue: '800¢',
+        shecklePrice: '200¢',
+        robuxPrice: 'N/A R$',
+        mutations: ['Gelb', 'Blut', 'Süß'],
+        growthTime: '15Min',
+        tips: 'Verwendet in Eis- und Kuchenrezepten. Blut-Bananen-Mutation ist besonders wertvoll.'
+      }
+    ];
+
+    class CropsApp {
+      constructor() {
+        this.crops = cropsData;
+        this.filteredCrops = [...this.crops];
+        this.init();
+      }
+
+      init() {
+        this.renderCrops();
+        this.bindEvents();
+      }
+
+      bindEvents() {
+        // Search functionality
+        const searchInput = document.getElementById('searchInput');
+        searchInput.addEventListener('input', (e) => {
+          this.filterBySearch(e.target.value);
+        });
+
+        // Filter buttons
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+          btn.addEventListener('click', (e) => {
+            this.setRarityFilter(e.target.dataset.rarity);
+            
+            // Update active button
+            document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+            e.target.classList.add('active');
+          });
+        });
+      }
+
+      filterBySearch(searchTerm) {
+        const term = searchTerm.toLowerCase();
+        this.filteredCrops = this.crops.filter(crop => 
+          crop.name.toLowerCase().includes(term) ||
+          crop.category.toLowerCase().includes(term)
+        );
+        this.renderCrops();
+      }
+
+      setRarityFilter(rarity) {
+        if (rarity === 'all') {
+          this.filteredCrops = [...this.crops];
+        } else {
+          this.filteredCrops = this.crops.filter(crop => crop.rarity === rarity);
+        }
+        this.renderCrops();
+      }
+
+      renderCrops() {
+        const grid = document.getElementById('cropsGrid');
+        
+        if (this.filteredCrops.length === 0) {
+          grid.innerHTML = `
+            <div style="grid-column: 1 / -1; text-align: center; color: var(--color-subtext); padding: 3rem;">
+              <h3>Keine passenden Pflanzen gefunden</h3>
+              <p>Bitte ändern Sie die Suchkriterien und versuchen Sie es erneut.</p>
+            </div>
+          `;
+          return;
+        }
+
+        grid.innerHTML = this.filteredCrops.map(crop => this.createCropCard(crop)).join('');
+      }
+
+      createCropCard(crop) {
+        return `
+          <div class="crop-card">
+            <div class="rarity-badge ${crop.rarity}">${this.getRarityLabel(crop.rarity)}</div>
+            
+            <div class="crop-header">
+              <span class="crop-icon">${crop.icon}</span>
+              <h3 class="crop-name">${crop.name}</h3>
+            </div>
+
+            <div class="crop-details">
+              <div class="detail-row">
+                <span class="detail-label">Kategorie:</span>
+                <span class="detail-value">${crop.category}</span>
+              </div>
+              <div class="detail-row">
+                <span class="detail-label">Mindestwert:</span>
+                <span class="price-value">${crop.minValue}</span>
+              </div>
+              <div class="detail-row">
+                <span class="detail-label">Schekel-Preis:</span>
+                <span class="detail-value">${crop.shecklePrice}</span>
+              </div>
+              <div class="detail-row">
+                <span class="detail-label">Robux-Preis:</span>
+                <span class="detail-value">${crop.robuxPrice}</span>
+              </div>
+              <div class="detail-row">
+                <span class="detail-label">Wachstumszeit:</span>
+                <span class="detail-value">${crop.growthTime}</span>
+              </div>
+            </div>
+
+            <div class="mutations-section">
+              <div class="mutations-title">Mutationseffekte</div>
+              <div class="mutation-tags">
+                ${crop.mutations.map(mutation => `<span class="mutation-tag">${mutation}</span>`).join('')}
+              </div>
+            </div>
+
+            <div class="growing-tips">
+              <div class="tips-title">💡 Anbautipps</div>
+              <div class="tips-text">${crop.tips}</div>
+            </div>
+          </div>
+        `;
+      }
+
+      getRarityLabel(rarity) {
+        const labels = {
+          divine: 'Göttlich',
+          mythical: 'Mythisch',
+          legendary: 'Legendär',
+          rare: 'Selten',
+          uncommon: 'Ungewöhnlich',
+          common: 'Gewöhnlich'
+        };
+        return labels[rarity] || rarity;
+      }
+    }
+
+    // Initialize the app
+    document.addEventListener('DOMContentLoaded', () => {
+      new CropsApp();
+    });
+  </script>
+
+  <!-- Footer -->
+  <footer style="background: var(--color-card); margin-top: 3rem; padding: 2rem; text-align: center; border-top: 1px solid var(--color-border);">
+    <div style="display: flex; justify-content: center; gap: 2rem; margin-bottom: 1rem; flex-wrap: wrap;">
+      <a href="privacy-policy.html" style="color: var(--color-accent); text-decoration: none;">Datenschutzrichtlinie</a>
+      <a href="terms-of-service.html" style="color: var(--color-accent); text-decoration: none;">Nutzungsbedingungen</a>
+      <a href="permissions.html" style="color: var(--color-accent); text-decoration: none;">Berechtigungen</a>
+      <a href="index.html" style="color: var(--color-accent); text-decoration: none;">Startseite</a>
+    </div>
+    <p style="color: var(--color-muted); font-size: 0.9rem; margin: 0;">
+      © 2025 GAG Kochrezepte Vollständiger Leitfaden. Alle Rechte vorbehalten. | 🔒 Datenschutz
+    </p>
+  </footer>
+</body>
+</html>
