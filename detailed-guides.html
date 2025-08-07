@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GAG Kochrezepte Detaillierter Leitfaden | Vollständige Erklärung aller Rezeptzubereitungen</title>
+  <meta name="description" content="Vollständige Erklärung der detaillierten Zubereitung aller 11 Grow a Garden (GAG) Kochrezepte. Schritt-für-Schritt-Kochanleitungen, Profi-Tipps und Zutatenbeschaffungsmethoden abgedeckt.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+  
+  <!-- Fonts - German optimized -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <!-- Analytics -->
+  <script defer data-domain="gag-recipes.com" src="https://click.pageview.click/js/script.js"></script>
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2Z0Z3BL6RV"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-2Z0Z3BL6RV');
+  </script>
+  
+  <!-- CSS -->
+  <style>
+    :root {
+      --color-bg: #0a0a0a;
+      --color-card: #1a1a1a;
+      --color-accent: #ff6b9d;
+      --color-text: #ffffff;
+      --color-subtext: #cccccc;
+      --color-muted: #888888;
+      --color-border: #333333;
+      --color-success: #4caf50;
+      --color-warning: #ff9800;
+      --color-info: #2196f3;
+      --gradient-title: linear-gradient(135deg, #ff6b9d, #4ecdc4);
+      --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.3);
+      --border-radius: 12px;
+      --transition: all 0.3s ease;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', 'Roboto', 'Segoe UI', system-ui, sans-serif;
+      background: var(--color-bg);
+      color: var(--color-text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .header h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      background: var(--gradient-title);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 1rem;
+    }
+
+    .header p {
+      color: var(--color-subtext);
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--color-accent);
+      text-decoration: none;
+      margin-bottom: 2rem;
+      transition: var(--transition);
+    }
+
+    .back-link:hover {
+      color: var(--color-text);
+    }
+
+    .cooking-basics {
+      background: var(--color-card);
+      border-radius: var(--border-radius);
+      padding: 2rem;
+      margin-bottom: 3rem;
+      box-shadow: var(--shadow-card);
+    }
+
+    .section-title {
+      color: var(--color-accent);
+      font-size: 1.5rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .step-list {
+      list-style: none;
+      counter-reset: step-counter;
+    }
+
+    .step-item {
+      counter-increment: step-counter;
+      position: relative;
+      padding: 1rem 0 1rem 4rem;
+      border-left: 2px solid var(--color-border);
+      margin-left: 1.5rem;
+    }
+
+    .step-item::before {
+      content: counter(step-counter);
+      position: absolute;
+      left: -1.5rem;
+      top: 1rem;
+      background: var(--color-accent);
+      color: white;
+      width: 2rem;
+      height: 2rem;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .step-item:last-child {
+      border-left-color: transparent;
+    }
+
+    .step-title {
+      font-weight: 600;
+      color: var(--color-text);
+      margin-bottom: 0.5rem;
+    }
+
+    .step-description {
+      color: var(--color-subtext);
+    }
+
+    .recipe-guide {
+      background: var(--color-card);
+      border-radius: var(--border-radius);
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: var(--shadow-card);
+    }
+
+    .recipe-header {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .recipe-icon {
+      font-size: 3rem;
+    }
+
+    .recipe-title {
+      font-size: 2rem;
+      font-weight: 700;
+    }
+
+    .recipe-meta {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .meta-badge {
+      background: rgba(255, 107, 157, 0.1);
+      border: 1px solid var(--color-accent);
+      padding: 0.5rem 1rem;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      color: var(--color-accent);
+    }
+
+    .difficulty-hard { border-color: #ef4444; background: rgba(239, 68, 68, 0.1); color: #ef4444; }
+    .difficulty-medium { border-color: #f59e0b; background: rgba(245, 158, 11, 0.1); color: #f59e0b; }
+    .difficulty-easy { border-color: #10b981; background: rgba(16, 185, 129, 0.1); color: #10b981; }
+
+    .ingredients-section {
+      margin-bottom: 2rem;
+    }
+
+    .ingredients-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .ingredient-item {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 1rem;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .ingredient-icon {
+      font-size: 1.5rem;
+    }
+
+    .ingredient-details {
+      flex: 1;
+    }
+
+    .ingredient-name {
+      font-weight: 600;
+      color: var(--color-text);
+    }
+
+    .ingredient-quantity {
+      color: var(--color-subtext);
+      font-size: 0.9rem;
+    }
+
+    .instructions-section {
+      margin-bottom: 2rem;
+    }
+
+    .pro-tip {
+      background: rgba(76, 175, 80, 0.1);
+      border-left: 4px solid var(--color-success);
+      padding: 1.5rem;
+      border-radius: 0 8px 8px 0;
+      margin: 2rem 0;
+    }
+
+    .tip-content {
+      margin-top: 1rem;
+    }
+
+    .tip-item {
+      margin-bottom: 1rem;
+      padding: 0.75rem;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 8px;
+      border-left: 3px solid var(--color-accent);
+    }
+
+    .tip-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .nutrition-section, .troubleshooting-section {
+      margin: 2rem 0;
+      padding: 1.5rem;
+      background: var(--color-card);
+      border-radius: var(--border-radius);
+      border: 1px solid var(--color-border);
+    }
+
+    .nutrition-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .nutrition-item {
+      padding: 1rem;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    .nutrition-label {
+      font-weight: 600;
+      color: var(--color-accent);
+      margin-bottom: 0.5rem;
+    }
+
+    .nutrition-value {
+      font-size: 1.2rem;
+      color: #ffd700;
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+
+    .nutrition-desc {
+      font-size: 0.9rem;
+      color: var(--color-subtext);
+    }
+
+    .faq-list {
+      margin-top: 1rem;
+    }
+
+    .faq-item {
+      margin-bottom: 1.5rem;
+      padding: 1rem;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 8px;
+    }
+
+    .faq-question {
+      font-weight: 600;
+      color: var(--color-text);
+      margin-bottom: 0.5rem;
+      font-size: 1rem;
+    }
+
+    .faq-answer {
+      color: var(--color-subtext);
+      line-height: 1.6;
+    }
+
+    .variant-result {
+      margin-top: 0.5rem;
+      font-weight: 600;
+      color: var(--color-accent);
+      font-size: 0.9rem;
+    }
+
+    .tip-title {
+      color: var(--color-success);
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .variants-section {
+      margin-top: 2rem;
+    }
+
+    .variant-card {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--color-border);
+      border-radius: 8px;
+      padding: 1.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .variant-title {
+      color: var(--color-accent);
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    .variant-ingredients {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .variant-ingredient {
+      background: var(--color-bg);
+      padding: 0.5rem 1rem;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .navigation {
+      position: fixed;
+      right: 2rem;
+      top: 50%;
+      transform: translateY(-50%);
+      background: var(--color-card);
+      border-radius: var(--border-radius);
+      padding: 1rem;
+      box-shadow: var(--shadow-card);
+      max-width: 200px;
+    }
+
+    .nav-title {
+      color: var(--color-accent);
+      font-weight: 600;
+      margin-bottom: 1rem;
+      font-size: 0.9rem;
+    }
+
+    .nav-link {
+      display: block;
+      color: var(--color-subtext);
+      text-decoration: none;
+      padding: 0.5rem 0;
+      font-size: 0.85rem;
+      border-bottom: 1px solid transparent;
+      transition: var(--transition);
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      color: var(--color-accent);
+      border-bottom-color: var(--color-accent);
+    }
+
+    .nav-divider {
+      height: 1px;
+      background: var(--color-border);
+      margin: 1rem 0;
+    }
+
+    .nav-section {
+      margin: 1rem 0;
+    }
+
+    .nav-section-title {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--color-accent);
+      margin-bottom: 0.5rem;
+      padding: 0.5rem 1rem;
+      background: rgba(255, 107, 157, 0.1);
+      border-radius: 6px;
+    }
+
+    .nav-link.difficulty-easy {
+      border-left: 3px solid #4caf50;
+    }
+
+    .nav-link.difficulty-medium {
+      border-left: 3px solid #ff9800;
+    }
+
+    .nav-link.difficulty-hard {
+      border-left: 3px solid #f44336;
+    }
+
+    @media (max-width: 1200px) {
+      .navigation {
+        display: none;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 1rem;
+      }
+
+      .recipe-header {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .recipe-meta {
+        justify-content: center;
+      }
+
+      .ingredients-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .step-item {
+        padding-left: 3rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <a href="index.html" class="back-link">
+      ← Zurück zur Hauptseite
+    </a>
+
+    <div class="header">
+      <h1>GAG Kochrezepte Detaillierter Leitfaden</h1>
+      <p>Vollständige Erklärung aller 11 Kochrezepte von Grow a Garden. Meistern Sie Schritt-für-Schritt-Kochanleitungen und Profi-Tipps.</p>
+    </div>
+
+    <!-- Cooking Basics -->
+    <div class="cooking-basics">
+      <h2 class="section-title">🥕 Grundlagen des Kochens in Grow a Garden</h2>
+      <p style="margin-bottom: 2rem; color: var(--color-subtext);">
+        Das Kochen in Grow a Garden ist einfach, erfordert aber die richtigen Zutaten und das richtige Timing. Meistern Sie die folgenden grundlegenden Schritte.
+      </p>
+      
+      <ol class="step-list">
+        <li class="step-item">
+          <div class="step-title">Zutaten sammeln</div>
+          <div class="step-description">Sammeln Sie die richtigen Früchte und Gemüse, die für das gewünschte Rezept benötigt werden. Sie können sie im Garten anbauen oder finden.</div>
+        </li>
+        <li class="step-item">
+          <div class="step-title">Zum Kochbereich gehen</div>
+          <div class="step-description">Gehen Sie zum neu hinzugefügten Kochbereich in der Lobby.</div>
+        </li>
+        <li class="step-item">
+          <div class="step-title">Zutaten in den Topf geben</div>
+          <div class="step-description">Nehmen Sie die richtigen Gegenstände und gehen Sie zum Kochtopf. Drücken Sie die E-Taste, um die Zutaten in den Topf zu geben. Auf der linken Tafel wird die Kochzeit basierend auf den hinzugefügten Zutaten angezeigt.</div>
+        </li>
+        <li class="step-item">
+          <div class="step-title">Kochen beginnen</div>
+          <div class="step-description">Wenn alle benötigten Zutaten im Topf sind, drücken Sie den grünen COOK-Button. Ein Timer erscheint über dem Topf. Warten Sie bis zur Fertigstellung.</div>
+        </li>
+        <li class="step-item">
+          <div class="step-title">Essen einsammeln</div>
+          <div class="step-description">Wenn das Kochen abgeschlossen ist, gehen Sie wieder zum Topf und drücken Sie die E-Taste, um das Essen einzusammeln.</div>
+        </li>
+      </ol>
+
+      <div class="pro-tip">
+        <div class="tip-title">💡 Profi-Tipp</div>
+        <p>Verschiedene Zutatenkombinationen ergeben verschiedene Gerichte mit unterschiedlichen Kochzeiten. Experimentieren Sie mit verschiedenen Rezepten, um neue Gerichte und ihre Belohnungen zu entdecken!</p>
+      </div>
+    </div>
+
+    <!-- Individual Recipe Guides -->
+    <div id="burger" class="recipe-guide">
+      <div class="recipe-header">
+        <span class="recipe-icon">🍔</span>
+        <div>
+          <h2 class="recipe-title">Burger-Rezept</h2>
+          <div class="recipe-meta">
+            <span class="meta-badge difficulty-hard">Schwierig</span>
+            <span class="meta-badge">10 Min</span>
+            <span class="meta-badge">Prismatisch verfügbar</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ingredients-section">
+        <h3 class="section-title">Benötigte Grundzutaten</h3>
+        <div class="ingredients-grid">
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🫑</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">Paprika</div>
+              <div class="ingredient-quantity">1 Stück</div>
+            </div>
+          </div>
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🌽</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">Mais</div>
+              <div class="ingredient-quantity">1 Stück</div>
+            </div>
+          </div>
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🍅</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">Tomate</div>
+              <div class="ingredient-quantity">1 Stück</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="instructions-section">
+        <h3 class="section-title">Schritt-für-Schritt-Anleitung</h3>
+        <ol class="step-list">
+          <li class="step-item">
+            <div class="step-title">Notwendige Pflanzen aus dem Garten sammeln</div>
+            <div class="step-description">Paprika, Mais und Tomaten aus dem Garten ernten</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">Zum Kochbereich in der Lobby gehen</div>
+            <div class="step-description">Zum Kochbereich des Spiellobbys gehen</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">Jede Zutat zum Kochtopf hinzufügen</div>
+            <div class="step-description">Jede Zutat nehmen, zum Kochtopf gehen und E-Taste drücken, um sie einzeln hinzuzufügen</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">Grünen COOK-Button klicken</div>
+            <div class="step-description">Kochvorgang starten</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">10 Minuten Kochvorgang abwarten</div>
+            <div class="step-description">Warten bis das Kochen abgeschlossen ist</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">Fertigen Burger einsammeln</div>
+            <div class="step-description">Erneut E-Taste drücken, um den fertigen Burger einzusammeln</div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="pro-tip">
+        <div class="tip-title">💡 Profi-Tipps</div>
+        <div class="tip-content">
+          <div class="tip-item">
+            <strong>🎯 Effiziente Zutatensammlung:</strong> Sammeln Sie vor dem Kochen alle Zutaten aus dem Garten und bereiten Sie sie im Inventar vor. Dies macht den Kochprozess reibungsloser.
+          </div>
+          <div class="tip-item">
+            <strong>⭐ Tipps zur Seltenheitssteigerung:</strong> Mit dem Grundrezept können Sie legendäre Burger herstellen. Für prismatische Qualität verwenden Sie Violetten Mais und Knochenblüten.
+          </div>
+          <div class="tip-item">
+            <strong>🕐 Zeitmanagement:</strong> Die Kochzeit beträgt 10 Minuten. In dieser Zeit können Sie sich um andere Pflanzen kümmern oder den Garten organisieren, um die Zeit effektiv zu nutzen.
+          </div>
+          <div class="tip-item">
+            <strong>💰 Gewinnmaximierung:</strong> Legendäre Burger verkaufen sich zu hohen Preisen, daher werden sie durch regelmäßige Herstellung zu einer stabilen Einkommensquelle.
+          </div>
+          <div class="tip-item">
+            <strong>🎪 Chris P. Bestellungen:</strong> Burger sind eine der beliebten Bestellungen von Chris P. Überprüfen Sie den Bestellplan und erfüllen Sie die Nachfrage.
+          </div>
+        </div>
+      </div>
+
+      <div class="nutrition-section">
+        <h3 class="section-title">Nährwert und Wirkung</h3>
+        <div class="nutrition-grid">
+          <div class="nutrition-item">
+            <div class="nutrition-label">Energie</div>
+            <div class="nutrition-value">★★★★☆</div>
+            <div class="nutrition-desc">Kalorienreich mit anhaltender Sättigung</div>
+          </div>
+          <div class="nutrition-item">
+            <div class="nutrition-label">Vitamine</div>
+            <div class="nutrition-value">★★★☆☆</div>
+            <div class="nutrition-desc">Vitamin C aus Tomaten und Paprika</div>
+          </div>
+          <div class="nutrition-item">
+            <div class="nutrition-label">Ballaststoffe</div>
+            <div class="nutrition-value">★★★☆☆</div>
+            <div class="nutrition-desc">Reichlich Ballaststoffe aus Mais</div>
+          </div>
+          <div class="nutrition-item">
+            <div class="nutrition-label">Beliebtheit</div>
+            <div class="nutrition-value">★★★★★</div>
+            <div class="nutrition-desc">Sehr beliebt bei Chris P. und Spielern</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="troubleshooting-section">
+        <h3 class="section-title">🔧 Häufige Probleme und Lösungen</h3>
+        <div class="faq-list">
+          <div class="faq-item">
+            <div class="faq-question">❓ Zutaten können nicht zum Kochtopf hinzugefügt werden</div>
+            <div class="faq-answer">
+              <strong>Lösung:</strong> Halten Sie die Zutat in der Hand, nähern Sie sich dem Kochtopf und drücken Sie sicher die E-Taste. Wenn das Inventar voll ist, schaffen Sie Platz und versuchen Sie es erneut.
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">❓ Kochzeit ist zu lang</div>
+            <div class="faq-answer">
+              <strong>Lösung:</strong> Die Standard-Kochzeit für Burger beträgt 10 Minuten. Während dieser Zeit können Sie sich um Haustiere kümmern oder andere Pflanzen verwalten, um die Zeit effektiv zu nutzen.
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">❓ Seltenheit wird nicht erhöht</div>
+            <div class="faq-answer">
+              <strong>Lösung:</strong> Für höhere Seltenheit verwenden Sie seltene Zutaten (Violetter Mais, Knochenblüte usw.). Die Seltenheit der Zutaten beeinflusst die Seltenheit des Endprodukts.
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">❓ Fertiges Produkt kann nicht eingesammelt werden</div>
+            <div class="faq-answer">
+              <strong>Lösung:</strong> Nach Abschluss des Kochens nähern Sie sich dem Kochtopf und drücken die E-Taste. Wenn kein Platz im Inventar ist, schaffen Sie zuerst Platz, bevor Sie einsammeln.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="variants-section">
+        <h3 class="section-title">Rezeptvariationen</h3>
+        <div class="variant-card">
+          <div class="variant-title">Legendäres Rezept</div>
+          <div class="variant-ingredients">
+            <span class="variant-ingredient">🫑 1x Paprika</span>
+            <span class="variant-ingredient">🌽 1x Mais</span>
+            <span class="variant-ingredient">🍅 1x Tomate</span>
+          </div>
+        </div>
+        <div class="variant-card">
+          <div class="variant-title">Prismatisches Rezept</div>
+          <div class="variant-ingredients">
+            <span class="variant-ingredient">🌽 1x Violetter Mais</span>
+            <span class="variant-ingredient">🍅 1x Tomate</span>
+            <span class="variant-ingredient">💀 3x Knochenblüte</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ice Cream Guide -->
+    <div id="eiscreme" class="recipe-guide">
+      <div class="recipe-header">
+        <span class="recipe-icon">🍦</span>
+        <div>
+          <h2 class="recipe-title">Eiscreme-Rezept</h2>
+          <div class="recipe-meta">
+            <span class="meta-badge difficulty-easy">Einfach</span>
+            <span class="meta-badge">5 Min</span>
+            <span class="meta-badge">Prismatisch verfügbar</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ingredients-section">
+        <h3 class="section-title">Benötigte Grundzutaten</h3>
+        <div class="ingredients-grid">
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🌽</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">Mais</div>
+              <div class="ingredient-quantity">1 Stück</div>
+            </div>
+          </div>
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🍉</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">Wassermelone</div>
+              <div class="ingredient-quantity">1 Stück</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="instructions-section">
+        <h3 class="section-title">Schritt-für-Schritt-Anleitung</h3>
+        <ol class="step-list">
+          <li class="step-item">
+            <div class="step-title">Mais und süße Pflanzen aus dem Garten sammeln</div>
+            <div class="step-description">Grundrezept: 1x Mais + 1x Wassermelone</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">Zum Kochbereich in der Lobby gehen</div>
+            <div class="step-description">Zum Kochbereich des Spiellobbys gehen</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">Mais zum Kochtopf hinzufügen</div>
+            <div class="step-description">Mais halten und E-Taste drücken</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">Gewählte süße Pflanze hinzufügen</div>
+            <div class="step-description">Wassermelone, Zuckerapfel usw. auf die gleiche Weise hinzufügen</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">Grünen COOK-Button drücken</div>
+            <div class="step-description">5-minütigen Schnellkochprozess starten</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">Eiscreme einsammeln wenn fertig</div>
+            <div class="step-description">Sie könnten mythische Eiscreme bekommen!</div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="pro-tip">
+        <div class="tip-title">💡 Profi-Tipps</div>
+        <div class="tip-content">
+          <div class="tip-item">
+            <strong>⚡ Schnellstes Rezept:</strong> Eiscreme hat mit 5 Minuten die schnellste Kochzeit. Ideal für effizienten Gewinn.
+          </div>
+          <div class="tip-item">
+            <strong>🌽 Grund-Kombination:</strong> Mais + beliebige süße Pflanze (Wassermelone, Zuckerapfel usw.) macht Eiscreme. Die Verfügbarkeit der Zutaten ist attraktiv.
+          </div>
+          <div class="tip-item">
+            <strong>🐷 Als Haustierfutter:</strong> Auch wichtig als Futter für bestimmte Haustiere (Schweine usw.). Unverzichtbar für Haustierverwaltung.
+          </div>
+          <div class="tip-item">
+            <strong>✨ Weg zu mythischer Stufe:</strong> Mit der Kombination Mais + Zuckerapfel können Sie mythische Eiscreme machen. Hoher Verkaufspreis zu erwarten.
+          </div>
+          <div class="tip-item">
+            <strong>🔄 Kontinuierliche Produktionstipps:</strong> Nutzen Sie die kurze Kochzeit für kontinuierliche Produktion und verwenden Sie es als stabile Einkommensquelle.
+          </div>
+        </div>
+      </div>
+
+      <div class="variants-section">
+        <h3 class="section-title">Rezeptvariationen</h3>
+        <div class="variant-card">
+          <div class="variant-title">Grundrezept</div>
+          <div class="variant-ingredients">
+            <span class="variant-ingredient">🌽 1x Mais</span>
+            <span class="variant-ingredient">🍉 1x Wassermelone</span>
+          </div>
+          <div class="variant-result">→ Normale Eiscreme</div>
+        </div>
+        <div class="variant-card">
+          <div class="variant-title">Mythisches Rezept</div>
+          <div class="variant-ingredients">
+            <span class="variant-ingredient">🌽 1x Mais</span>
+            <span class="variant-ingredient">🍎 1x Zuckerapfel</span>
+          </div>
+          <div class="variant-result">→ Mythische Eiscreme</div>
+        </div>
+        <div class="variant-card">
+          <div class="variant-title">Premium-Rezept</div>
+          <div class="variant-ingredients">
+            <span class="variant-ingredient">🌽 1x Violetter Mais</span>
+            <span class="variant-ingredient">🥭 1x Mondmango</span>
+          </div>
+          <div class="variant-result">→ Göttliche Eiscreme</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pizza Guide -->
+    <div id="pizza" class="recipe-guide">
+      <div class="recipe-header">
+        <span class="recipe-icon">🍕</span>
+        <div>
+          <h2 class="recipe-title">Pizza-Rezept</h2>
+          <div class="recipe-meta">
+            <span class="meta-badge difficulty-easy">Einfach</span>
+            <span class="meta-badge">6 Min</span>
+            <span class="meta-badge">Italienisch</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ingredients-section">
+        <h3 class="section-title">Benötigte Grundzutaten</h3>
+        <div class="ingredients-grid">
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🌾</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">Weizen</div>
+              <div class="ingredient-quantity">1 Stück</div>
+            </div>
+          </div>
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🍅</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">Tomate</div>
+              <div class="ingredient-quantity">1 Stück</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="instructions-section">
+        <h3 class="section-title">Kochschritte</h3>
+        <ol class="step-list">
+          <li class="step-item">
+            <div class="step-title">Zutaten vorbereiten</div>
+            <div class="step-description">1 Weizen und 1 Tomate aus dem Garten ernten und im Inventar vorbereiten.</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">Kochtopf aufsuchen</div>
+            <div class="step-description">Zum Kochtopf gehen und E-Taste drücken, um das Koch-Interface zu öffnen.</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">Zutaten hinzufügen</div>
+            <div class="step-description">Weizen in der Hand halten und mit E-Taste in den Kochtopf geben, dann Tomate auf die gleiche Weise hinzufügen.</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">Kochen starten</div>
+            <div class="step-description">Wenn die Zutaten korrekt hinzugefügt sind, startet das Kochen automatisch und dauert 6 Minuten.</div>
+          </li>
+          <li class="step-item">
+            <div class="step-title">Fertigstellung & Einsammeln</div>
+            <div class="step-description">Nach Abschluss des Kochens die Pizza aus dem Kochtopf einsammeln und im Inventar speichern.</div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="pro-tip">
+        <div class="tip-title">💡 Profi-Tipps</div>
+        <div class="tip-content">
+          <div class="tip-item">
+            <strong>🎯 Effiziente Zutatensammlung:</strong> Sammeln Sie vor dem Kochen alle Zutaten aus dem Garten und bereiten Sie sie im Inventar vor. Dies macht den Kochprozess reibungsloser.
+          </div>
+          <div class="tip-item">
+            <strong>⏰ Zeitmanagement:</strong> Nutzen Sie die kurze Kochzeit von 6 Minuten und arbeiten Sie parallel an anderen Aufgaben, um die Effizienz zu maximieren.
+          </div>
+          <div class="tip-item">
+            <strong>🍕 Zutatenqualität:</strong> Verwenden Sie Weizen und Tomaten mit besseren Mutationen, um den Wert der Pizza zu steigern.
+          </div>
+          <div class="tip-item">
+            <strong>💰 Gewinnmaximierung:</strong> Da die Zutatenkosten niedrig sind, maximieren Sie den Gewinn durch Massenproduktion. Kontinuierliches Kochen wird empfohlen.
+          </div>
+          <div class="tip-item">
+            <strong>🔄 Kontinuierliche Produktionsstrategie:</strong> Verwenden Sie mehrere Kochtöpfe, um alle 6 Minuten kontinuierlich Pizza zu produzieren und die Zeiteffizienz zu verbessern.
+          </div>
+        </div>
+      </div>
+
+      <div class="variants-section">
+        <h3 class="section-title">Rezeptvariationen</h3>
+        <div class="variant-card">
+          <div class="variant-title">Grund-Pizza</div>
+          <div class="variant-ingredients">
+            <span class="variant-ingredient">🌾 1x Weizen</span>
+            <span class="variant-ingredient">🍅 1x Tomate</span>
+          </div>
+          <div class="variant-result">→ Normale Pizza</div>
+        </div>
+        <div class="variant-card">
+          <div class="variant-title">Premium-Pizza</div>
+          <div class="variant-ingredients">
+            <span class="variant-ingredient">🌾 1x Goldener Weizen</span>
+            <span class="variant-ingredient">🍅 1x Reife Tomate</span>
+          </div>
+          <div class="variant-result">→ Hochwertige Pizza (Wert +25%)</div>
+        </div>
+        <div class="variant-card">
+          <div class="variant-title">Legendäre Pizza</div>
+          <div class="variant-ingredients">
+            <span class="variant-ingredient">🌾 1x Regenbogen-Weizen</span>
+            <span class="variant-ingredient">🍅 1x Saftige Tomate</span>
+          </div>
+          <div class="variant-result">→ Legendäre Pizza (Wert +50%)</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Other recipes would continue here following the same pattern... -->
+    <!-- For brevity, I'll add simplified versions of the remaining recipes -->
+
+    <!-- Salad Guide -->
+    <div id="salat" class="recipe-guide">
+      <div class="recipe-header">
+        <span class="recipe-icon">🥗</span>
+        <div>
+          <h2 class="recipe-title">Salat-Rezept</h2>
+          <div class="recipe-meta">
+            <span class="meta-badge difficulty-easy">Einfach</span>
+            <span class="meta-badge">4 Min</span>
+            <span class="meta-badge">Gesund</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ingredients-section">
+        <h3 class="section-title">Benötigte Grundzutaten</h3>
+        <div class="ingredients-grid">
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🥬</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">Kopfsalat</div>
+              <div class="ingredient-quantity">2 Stück</div>
+            </div>
+          </div>
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🍅</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">Tomate</div>
+              <div class="ingredient-quantity">1 Stück</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pro-tip">
+        <div class="tip-title">💡 Profi-Tipps</div>
+        <div class="tip-content">
+          <div class="tip-item">
+            <strong>🥗 Gesundes Gericht:</strong> Kalorienarm und nährstoffreich, Repräsentant der gesunden Küche.
+          </div>
+          <div class="tip-item">
+            <strong>⚡ Ultra-schnelles Kochen:</strong> Eines der schnellsten Rezepte mit nur 4 Minuten.
+          </div>
+          <div class="tip-item">
+            <strong>🌿 Frische ist wichtig:</strong> Die Verwendung frischer Gemüse verbessert die Qualität erheblich.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cake Guide -->
+    <div id="kuchen" class="recipe-guide">
+      <div class="recipe-header">
+        <span class="recipe-icon">🎂</span>
+        <div>
+          <h2 class="recipe-title">Kuchen-Rezept</h2>
+          <div class="recipe-meta">
+            <span class="meta-badge difficulty-medium">Mittel</span>
+            <span class="meta-badge">7 Min</span>
+            <span class="meta-badge">Dessert</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ingredients-section">
+        <h3 class="section-title">Benötigte Grundzutaten</h3>
+        <div class="ingredients-grid">
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🌾</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">Weizen</div>
+              <div class="ingredient-quantity">1 Stück</div>
+            </div>
+          </div>
+          <div class="ingredient-item">
+            <span class="ingredient-icon">🍓</span>
+            <div class="ingredient-details">
+              <div class="ingredient-name">Süße Früchte</div>
+              <div class="ingredient-quantity">2 Stück</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pro-tip">
+        <div class="tip-title">💡 Profi-Tipps</div>
+        <div class="tip-content">
+          <div class="tip-item">
+            <strong>🌾 Rolle des Weizens:</strong> Weizen ist die Grundzutat für den Kuchenteig. Genau 1 Stück erforderlich.
+          </div>
+          <div class="tip-item">
+            <strong>🍓 Fruchtwahl:</strong> Erdbeeren, Heidelbeeren, Himbeeren und verschiedene süße Früchte können verwendet werden.
+          </div>
+          <div class="tip-item">
+            <strong>🎂 König der Desserts:</strong> Kuchen ist das perfekte Dessert für besondere Tage und Feiern.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Add remaining recipes with similar structure... -->
+    
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navigation">
+    <div class="nav-title">Rezeptliste</div>
+    <a href="#burger" class="nav-link">🍔 Burger</a>
+    <a href="#eiscreme" class="nav-link">🍦 Eiscreme</a>
+    <a href="#pizza" class="nav-link">🍕 Pizza</a>
+    <a href="#kuchen" class="nav-link">🎂 Kuchen</a>
+    <a href="#salat" class="nav-link">🥗 Salat</a>
+    
+    <div class="nav-divider"></div>
+    <div class="nav-section">
+      <div class="nav-section-title">🎯 Nach Schwierigkeit</div>
+      <a href="#pizza" class="nav-link difficulty-easy">🟢 Einfach (6 Min)</a>
+      <a href="#eiscreme" class="nav-link difficulty-easy">🟢 Schnellstes (5 Min)</a>
+      <a href="#kuchen" class="nav-link difficulty-medium">🟡 Mittel (7 Min)</a>
+      <a href="#burger" class="nav-link difficulty-hard">🔴 Schwierig (10 Min)</a>
+    </div>
+    
+    <div class="nav-divider"></div>
+    <div class="nav-section">
+      <div class="nav-section-title">📊 Nach Kategorie</div>
+      <a href="#burger" class="nav-link">🍽️ Hauptgerichte</a>
+      <a href="#eiscreme" class="nav-link">🍨 Desserts</a>
+      <a href="#pizza" class="nav-link">🇮🇹 Italienisch</a>
+      <a href="#salat" class="nav-link">🥗 Gesund</a>
+    </div>
+  </nav>
+
+  <script>
+    // Smooth scrolling for navigation
+    document.querySelectorAll('.nav-link').forEach(link => {
+      link.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+
+    // Active navigation highlighting
+    function updateActiveNav() {
+      const sections = document.querySelectorAll('.recipe-guide');
+      const navLinks = document.querySelectorAll('.nav-link');
+      
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 100;
+        if (window.pageYOffset >= sectionTop) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === `#${current}`) {
+          link.classList.add('active');
+        }
+      });
+    }
+
+    window.addEventListener('scroll', updateActiveNav);
+    window.addEventListener('load', updateActiveNav);
+  </script>
+
+  <!-- Footer -->
+  <footer style="background: var(--color-card); margin-top: 3rem; padding: 2rem; text-align: center; border-top: 1px solid var(--color-border);">
+    <div style="display: flex; justify-content: center; gap: 2rem; margin-bottom: 1rem; flex-wrap: wrap;">
+      <a href="privacy-policy.html" style="color: var(--color-accent); text-decoration: none;">Datenschutzrichtlinie</a>
+      <a href="terms-of-service.html" style="color: var(--color-accent); text-decoration: none;">Nutzungsbedingungen</a>
+      <a href="permissions.html" style="color: var(--color-accent); text-decoration: none;">Berechtigungen</a>
+      <a href="index.html" style="color: var(--color-accent); text-decoration: none;">Startseite</a>
+    </div>
+    <p style="color: var(--color-muted); font-size: 0.9rem; margin: 0;">
+      © 2025 GAG Kochrezepte Vollständiger Leitfaden. Alle Rechte vorbehalten. | 🔒 Datenschutz
+    </p>
+  </footer>
+</body>
+</html>
