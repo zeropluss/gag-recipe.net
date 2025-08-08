@@ -10,14 +10,31 @@
   <meta name="keywords" content="Datenschutzerklärung, DSGVO, Datenschutz, Datensammlung, GAG Recipes Deutschland">
   
   <!-- Favicon und Manifest -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="logo.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon.svg">
   <link rel="manifest" href="/manifest.json">
   
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZVG4Q4X0SH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-ZVG4Q4X0SH');
+  </script>
+
+  <!-- Plausible Analytics -->
+  <script defer data-domain="gag-recipe.net" src="https://click.pageview.click/js/script.js"></script>
   
   <!-- Analytics (DSGVO-konform) -->
   <script defer data-domain="gag-recipe.net" src="https://click.pageview.click/js/script.js"></script>
@@ -41,24 +58,25 @@
   <meta property="og:title" content="Datenschutzerklärung | GAG Recipes Deutschland">
   <meta property="og:description" content="DSGVO-konforme Datenschutzerklärung mit transparenten Informationen über unsere Datenverarbeitung.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://gag-recipe.net/datenschutz.html">
+  <meta property="og:url" content="https://gag-recipe.net/privacy-policy.html">
   <meta property="og:locale" content="de_DE">
   
   <style>
     :root {
-      --color-bg: #1a1a1a;
-      --color-card: #2a2a2a;
-      --color-accent: #2980b9;
-      --color-text: #ffffff;
-      --color-subtext: #cccccc;
-      --color-muted: #888888;
-      --color-border: #444444;
+      --color-bg: #f8f9fa;
+      --color-card: #ffffff;
+      --color-accent: #c45a3a;
+      --color-accent-light: #d9a144;
+      --color-text: #262a2e;
+      --color-subtext: #6f7378;
+      --color-muted: #8a8e93;
+      --color-border: #d4cfc7;
       --color-success: #27ae60;
       --color-warning: #f39c12;
-      --color-danger: #e74c3c;
       --color-info: #3498db;
-      --gradient-title: linear-gradient(135deg, #2980b9, #16a085);
-      --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.3);
+      --color-danger: #e74c3c;
+      --gradient-title: linear-gradient(135deg, #c45a3a, #2e5e3a);
+      --shadow-card: 0 4px 20px rgba(196, 90, 58, 0.15);
       --border-radius: 12px;
       --transition: all 0.3s ease;
     }
@@ -73,37 +91,62 @@
       font-family: 'Inter', 'Roboto', sans-serif;
       background: var(--color-bg);
       color: var(--color-text);
-      line-height: 1.6;
-    }
-
-    .container {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 2rem;
+      line-height: 1.7;
     }
 
     .header {
-      text-align: center;
-      margin-bottom: 3rem;
+      background: var(--color-card);
+      padding: 2rem 0;
+      box-shadow: var(--shadow-card);
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      background: var(--gradient-title);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      text-decoration: none;
     }
 
     .back-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
       color: var(--color-accent);
       text-decoration: none;
-      margin-bottom: 2rem;
       font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
       transition: var(--transition);
     }
 
     .back-link:hover {
-      color: var(--color-text);
-      transform: translateX(-2px);
+      color: var(--color-accent-light);
+      transform: translateX(-3px);
     }
 
-    h1 {
+    .main-container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 3rem 2rem;
+    }
+
+    .page-header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .page-title {
       font-size: 2.5rem;
       font-weight: 700;
       background: var(--gradient-title);
@@ -113,131 +156,95 @@
       margin-bottom: 1rem;
     }
 
-    .last-updated {
-      color: var(--color-muted);
-      font-size: 0.9rem;
-      margin-bottom: 2rem;
-      padding: 0.5rem 1rem;
-      background: rgba(41, 128, 185, 0.1);
-      border-radius: 6px;
-      display: inline-block;
+    .page-subtitle {
+      font-size: 1.2rem;
+      color: var(--color-subtext);
+      max-width: 700px;
+      margin: 0 auto;
     }
 
-    .content {
+    .last-updated {
       background: var(--color-card);
-      padding: 2.5rem;
+      padding: 1rem 1.5rem;
+      border-radius: var(--border-radius);
+      border-left: 4px solid var(--color-info);
+      margin-bottom: 2rem;
+      font-size: 0.95rem;
+      color: var(--color-subtext);
+    }
+
+    .dsgvo-commitment {
+      background: linear-gradient(135deg, rgba(39, 174, 96, 0.1), rgba(52, 152, 219, 0.1));
+      border: 2px solid var(--color-success);
+      border-radius: var(--border-radius);
+      padding: 2rem;
+      margin-bottom: 2rem;
+      text-align: center;
+    }
+
+    .dsgvo-commitment p {
+      font-size: 1.1rem;
+      font-weight: 500;
+      color: var(--color-text);
+      margin: 0;
+    }
+
+    .content-section {
+      background: var(--color-card);
+      padding: 2rem;
       border-radius: var(--border-radius);
       box-shadow: var(--shadow-card);
       margin-bottom: 2rem;
-      border: 1px solid var(--color-border);
     }
 
-    h2 {
+    .section-title {
+      font-size: 1.6rem;
+      font-weight: 600;
       color: var(--color-accent);
-      font-size: 1.8rem;
-      margin: 2rem 0 1rem 0;
+      margin-bottom: 1.5rem;
       padding-bottom: 0.5rem;
-      border-bottom: 2px solid var(--color-accent);
+      border-bottom: 2px solid var(--color-border);
       display: flex;
       align-items: center;
       gap: 0.5rem;
     }
 
-    h2:first-child {
-      margin-top: 0;
-    }
-
-    h3 {
-      color: var(--color-text);
+    .section-content h3 {
       font-size: 1.3rem;
-      margin: 1.5rem 0 0.75rem 0;
       font-weight: 600;
+      color: var(--color-text);
+      margin: 1.5rem 0 1rem 0;
     }
 
-    h4 {
-      color: var(--color-accent);
+    .section-content h4 {
       font-size: 1.1rem;
-      margin: 1rem 0 0.5rem 0;
       font-weight: 600;
+      color: var(--color-accent);
+      margin: 1rem 0 0.5rem 0;
     }
 
-    p {
+    .section-content p {
       margin-bottom: 1rem;
-      color: var(--color-subtext);
+      color: var(--color-text);
     }
 
-    ul, ol {
-      margin: 1rem 0 1rem 2rem;
-      color: var(--color-subtext);
+    .section-content ul, .section-content ol {
+      margin-left: 2rem;
+      margin-bottom: 1rem;
     }
 
-    li {
+    .section-content li {
       margin-bottom: 0.5rem;
-    }
-
-    .highlight-box {
-      background: rgba(39, 174, 96, 0.1);
-      border-left: 4px solid var(--color-success);
-      padding: 1.5rem;
-      margin: 1.5rem 0;
-      border-radius: 0 8px 8px 0;
-    }
-
-    .warning-box {
-      background: rgba(243, 156, 18, 0.1);
-      border-left: 4px solid var(--color-warning);
-      padding: 1.5rem;
-      margin: 1.5rem 0;
-      border-radius: 0 8px 8px 0;
-    }
-
-    .info-box {
-      background: rgba(52, 152, 219, 0.1);
-      border-left: 4px solid var(--color-info);
-      padding: 1.5rem;
-      margin: 1.5rem 0;
-      border-radius: 0 8px 8px 0;
-    }
-
-    .danger-box {
-      background: rgba(231, 76, 60, 0.1);
-      border-left: 4px solid var(--color-danger);
-      padding: 1.5rem;
-      margin: 1.5rem 0;
-      border-radius: 0 8px 8px 0;
-    }
-
-    .contact-info {
-      background: rgba(52, 152, 219, 0.1);
-      border: 1px solid var(--color-info);
-      padding: 2rem;
-      border-radius: var(--border-radius);
-      margin: 2rem 0;
-      text-align: center;
-    }
-
-    .contact-info h3 {
-      color: var(--color-info);
-      margin-top: 0;
-      margin-bottom: 1rem;
-    }
-
-    .dsgvo-commitment {
-      background: linear-gradient(135deg, rgba(41, 128, 185, 0.1), rgba(22, 160, 133, 0.1));
-      border: 2px solid var(--color-info);
-      padding: 2rem;
-      border-radius: var(--border-radius);
-      margin: 2rem 0;
-      text-align: center;
+      color: var(--color-text);
     }
 
     .data-table {
       width: 100%;
       border-collapse: collapse;
-      margin: 1rem 0;
-      background: rgba(255, 255, 255, 0.02);
-      border-radius: 8px;
+      margin: 1.5rem 0;
+      border-radius: var(--border-radius);
       overflow: hidden;
+      box-shadow: var(--shadow-card);
     }
 
     .data-table th,
@@ -248,107 +255,144 @@
     }
 
     .data-table th {
-      background: rgba(41, 128, 185, 0.2);
-      color: var(--color-text);
+      background: var(--color-accent);
+      color: white;
       font-weight: 600;
     }
 
     .data-table td {
-      color: var(--color-subtext);
+      color: var(--color-text);
+      background: var(--color-card);
+    }
+
+    .data-table tr:nth-child(even) td {
+      background: var(--color-bg);
+    }
+
+    .highlight-box {
+      background: linear-gradient(135deg, rgba(39, 174, 96, 0.1), rgba(39, 174, 96, 0.05));
+      border: 1px solid var(--color-success);
+      border-radius: var(--border-radius);
+      padding: 1.5rem;
+      margin: 1.5rem 0;
+    }
+
+    .warning-box {
+      background: linear-gradient(135deg, rgba(243, 156, 18, 0.1), rgba(243, 156, 18, 0.05));
+      border: 1px solid var(--color-warning);
+      border-radius: var(--border-radius);
+      padding: 1.5rem;
+      margin: 1.5rem 0;
+    }
+
+    .info-box {
+      background: linear-gradient(135deg, rgba(52, 152, 219, 0.1), rgba(52, 152, 219, 0.05));
+      border: 1px solid var(--color-info);
+      border-radius: var(--border-radius);
+      padding: 1.5rem;
+      margin: 1.5rem 0;
     }
 
     .rights-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 1rem;
-      margin: 1.5rem 0;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+      margin: 2rem 0;
     }
 
     .rights-item {
-      background: rgba(39, 174, 96, 0.1);
+      background: var(--color-bg);
       padding: 1.5rem;
-      border-radius: 8px;
-      border: 1px solid rgba(39, 174, 96, 0.3);
+      border-radius: var(--border-radius);
+      border: 1px solid var(--color-border);
+      transition: var(--transition);
+    }
+
+    .rights-item:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-card);
     }
 
     .rights-item h4 {
       color: var(--color-success);
       margin-top: 0;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
     }
 
-    .analytics-comparison {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 2rem;
-      margin: 2rem 0;
-    }
-
-    .analytics-card {
-      background: rgba(255, 255, 255, 0.03);
-      padding: 1.5rem;
+    .contact-section {
+      background: var(--color-card);
+      padding: 2rem;
       border-radius: var(--border-radius);
-      border: 1px solid var(--color-border);
+      box-shadow: var(--shadow-card);
+      text-align: center;
     }
 
-    .analytics-card.privacy-friendly {
-      border-color: var(--color-success);
-      background: rgba(39, 174, 96, 0.05);
+    .contact-section h3 {
+      color: var(--color-accent);
+      margin-bottom: 1rem;
     }
 
-    .analytics-card.traditional {
-      border-color: var(--color-warning);
-      background: rgba(243, 156, 18, 0.05);
+    .contact-details {
+      color: var(--color-subtext);
+      line-height: 1.8;
     }
 
     .footer {
-      text-align: center;
-      padding: 3rem 0;
+      background: var(--color-card);
+      padding: 2rem 0;
       border-top: 1px solid var(--color-border);
       margin-top: 3rem;
+    }
+
+    .footer-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      text-align: center;
     }
 
     .footer-links {
       display: flex;
       justify-content: center;
       gap: 2rem;
-      margin-bottom: 1.5rem;
+      margin-bottom: 1rem;
       flex-wrap: wrap;
     }
 
-    .footer-links a {
-      color: var(--color-accent);
+    .footer-link {
+      color: var(--color-subtext);
       text-decoration: none;
       font-weight: 500;
       transition: var(--transition);
     }
 
-    .footer-links a:hover {
-      color: var(--color-text);
+    .footer-link:hover {
+      color: var(--color-accent);
+    }
+
+    .copyright {
+      color: var(--color-muted);
+      font-size: 0.9rem;
     }
 
     @media (max-width: 768px) {
-      .container {
-        padding: 1rem;
+      .main-container {
+        padding: 2rem 1rem;
       }
 
-      h1 {
+      .page-title {
         font-size: 2rem;
       }
 
-      h2 {
-        font-size: 1.5rem;
-      }
-
-      .content {
+      .content-section {
         padding: 1.5rem;
       }
 
-      .analytics-comparison {
-        grid-template-columns: 1fr;
-      }
-
-      .rights-grid {
-        grid-template-columns: 1fr;
+      .nav-container {
+        padding: 0 1rem;
       }
 
       .footer-links {
@@ -364,28 +408,61 @@
       .data-table td {
         padding: 0.75rem;
       }
+
+      .rights-grid {
+        grid-template-columns: 1fr;
+      }
     }
   </style>
 </head>
 
 <body>
-  <div class="container">
-    <a href="index.html" class="back-link">
-      ← Zurück zur Startseite
-    </a>
+  <!-- Header -->
+  <header class="header">
+    <nav class="nav-container">
+      <a href="index.html" class="logo">GAG Recipes</a>
+      <a href="index.html" class="back-link">← Zurück zur Startseite</a>
+    </nav>
+  </header>
 
-    <div class="header">
-      <h1>🔒 Datenschutzerklärung</h1>
-      <div class="last-updated">Letzte Aktualisierung: 16. Januar 2025</div>
+  <!-- Main Content -->
+  <main class="main-container">
+    <div class="page-header">
+      <h1 class="page-title">🔒 Datenschutzerklärung</h1>
+      <p class="page-subtitle">
+        Transparente Informationen über unsere Datenverarbeitung nach DSGVO-Standards
+      </p>
     </div>
 
-    <div class="content">
+    <div class="last-updated">
+      <strong>Letzte Aktualisierung:</strong> 7. Januar 2025<br>
+      <strong>Gültig ab:</strong> 7. Januar 2025
+    </div>
+
       <div class="dsgvo-commitment">
         <p><strong>🛡️ Unser DSGVO-Engagement:</strong> GAG Recipes Deutschland verpflichtet sich zur vollständigen Einhaltung der Datenschutz-Grundverordnung (EU-DSGVO) und respektiert Ihr Recht auf Privatsphäre. Diese Datenschutzerklärung erläutert transparent, wie wir Informationen auf unserer Website sammeln und verwenden.</p>
       </div>
 
-      <h2>📊 Welche Informationen sammeln wir?</h2>
-      
+    <!-- 1. Verantwortlicher -->
+    <section class="content-section">
+      <h2 class="section-title">🏢 Verantwortlicher</h2>
+      <div class="section-content">
+        <p><strong>Verantwortlich für die Datenverarbeitung:</strong></p>
+        <p>
+          GAG Recipes Deutschland<br>
+          E-Mail: privacy@gag-recipe.net<br>
+          Website: gag-recipe.net
+        </p>
+        
+        <h4>Datenschutzbeauftragter:</h4>
+        <p>Bei Fragen zum Datenschutz wenden Sie sich bitte an: datenschutz@gag-recipe.net</p>
+      </div>
+    </section>
+
+    <!-- 2. Welche Daten sammeln wir -->
+    <section class="content-section">
+      <h2 class="section-title">📊 Welche Informationen sammeln wir?</h2>
+      <div class="section-content">
       <h3>Automatisch gesammelte Informationen</h3>
       <p>Beim Besuch unserer Website werden folgende Informationen automatisch erfasst:</p>
 
@@ -399,4 +476,230 @@
           </tr>
         </thead>
         <tbody>
-          <tr
+            <tr>
+              <td>IP-Adresse (anonymisiert)</td>
+              <td>Technische Website-Bereitstellung, Sicherheit</td>
+              <td>Berechtigtes Interesse (Art. 6 Abs. 1 lit. f DSGVO)</td>
+              <td>24 Stunden</td>
+            </tr>
+            <tr>
+              <td>Browser-Informationen</td>
+              <td>Kompatibilität und Optimierung</td>
+              <td>Berechtigtes Interesse (Art. 6 Abs. 1 lit. f DSGVO)</td>
+              <td>Session-basiert</td>
+            </tr>
+            <tr>
+              <td>Besuchte Seiten</td>
+              <td>Website-Analyse und Verbesserung</td>
+              <td>Berechtigtes Interesse (Art. 6 Abs. 1 lit. f DSGVO)</td>
+              <td>26 Monate (anonymisiert)</td>
+            </tr>
+            <tr>
+              <td>Geräteinformationen</td>
+              <td>Responsive Design-Optimierung</td>
+              <td>Berechtigtes Interesse (Art. 6 Abs. 1 lit. f DSGVO)</td>
+              <td>Session-basiert</td>
+            </tr>
+            <tr>
+              <td>Cookies (technisch notwendig)</td>
+              <td>Website-Funktionalität</td>
+              <td>Berechtigtes Interesse (Art. 6 Abs. 1 lit. f DSGVO)</td>
+              <td>Session/12 Monate</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>Keine personenbezogenen Daten</h3>
+        <div class="highlight-box">
+          <h4>✅ Datenschutzfreundlich:</h4>
+          <p>Wir sammeln KEINE personenbezogenen Daten wie Namen, E-Mail-Adressen, Telefonnummern oder Adressen. Unsere Website funktioniert vollständig anonym.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Cookies -->
+    <section class="content-section">
+      <h2 class="section-title">🍪 Cookies und Tracking</h2>
+      <div class="section-content">
+        <h3>Arten von Cookies</h3>
+        
+        <h4>Technisch notwendige Cookies</h4>
+        <ul>
+          <li><strong>Session-Cookies:</strong> Für die Grundfunktionalität der Website</li>
+          <li><strong>Präferenz-Cookies:</strong> Speichern Ihre Spracheinstellungen</li>
+          <li><strong>Sicherheits-Cookies:</strong> Schutz vor Missbrauch</li>
+        </ul>
+
+        <h4>Analytics-Cookies (anonymisiert)</h4>
+        <ul>
+          <li><strong>Google Analytics 4:</strong> Anonymisierte Nutzungsstatistiken</li>
+          <li><strong>Plausible Analytics:</strong> Privacy-first Analytics ohne persönliche Daten</li>
+        </ul>
+
+        <div class="info-box">
+          <h4>🔧 Cookie-Einstellungen:</h4>
+          <p>Sie können Cookies in Ihren Browser-Einstellungen verwalten oder deaktivieren. Die Website funktioniert auch ohne Cookies, jedoch mit eingeschränkter Funktionalität.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Datenverwendung -->
+    <section class="content-section">
+      <h2 class="section-title">🎯 Wie verwenden wir Ihre Daten?</h2>
+      <div class="section-content">
+        <p>Wir verwenden die gesammelten Informationen ausschließlich für folgende Zwecke:</p>
+        
+        <ul>
+          <li><strong>Website-Bereitstellung:</strong> Technische Funktionalität und Sicherheit</li>
+          <li><strong>Nutzererfahrung:</strong> Optimierung der Benutzeroberfläche</li>
+          <li><strong>Performance-Analyse:</strong> Identifizierung und Behebung technischer Probleme</li>
+          <li><strong>Inhaltsverbesserung:</strong> Entwicklung besserer Inhalte basierend auf Nutzungsmustern</li>
+          <li><strong>Sicherheit:</strong> Schutz vor Missbrauch und Cyberangriffen</li>
+        </ul>
+
+        <div class="warning-box">
+          <h4>⚠️ Was wir NICHT tun:</h4>
+          <ul>
+            <li>Verkauf von Daten an Dritte</li>
+            <li>Personalisierte Werbung</li>
+            <li>Profiling oder Verhaltensanalyse</li>
+            <li>Cross-Site-Tracking</li>
+            <li>Sammlung sensibler persönlicher Daten</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Drittanbieter-Dienste -->
+    <section class="content-section">
+      <h2 class="section-title">🔗 Drittanbieter-Dienste</h2>
+      <div class="section-content">
+        <h3>Google Analytics 4</h3>
+        <ul>
+          <li><strong>Zweck:</strong> Anonymisierte Website-Analyse</li>
+          <li><strong>Anbieter:</strong> Google LLC (USA)</li>
+          <li><strong>Datenschutz:</strong> IP-Anonymisierung aktiviert</li>
+          <li><strong>Opt-Out:</strong> <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google Analytics Deaktivierungs-Add-on</a></li>
+        </ul>
+
+        <h3>Plausible Analytics</h3>
+        <ul>
+          <li><strong>Zweck:</strong> Privacy-first Website-Analyse</li>
+          <li><strong>Anbieter:</strong> Plausible Insights OÜ (EU)</li>
+          <li><strong>Datenschutz:</strong> Keine persönlichen Daten, keine Cookies</li>
+          <li><strong>DSGVO-konform:</strong> Vollständig anonymisiert</li>
+        </ul>
+
+        <h3>Google Fonts</h3>
+        <ul>
+          <li><strong>Zweck:</strong> Schriftarten-Bereitstellung</li>
+          <li><strong>Anbieter:</strong> Google LLC (USA)</li>
+          <li><strong>Datenschutz:</strong> Lokale Hosting-Alternative implementiert</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 6. Ihre Rechte -->
+    <section class="content-section">
+      <h2 class="section-title">⚖️ Ihre Rechte nach DSGVO</h2>
+      <div class="section-content">
+        <p>Als betroffene Person haben Sie folgende Rechte:</p>
+        
+        <div class="rights-grid">
+          <div class="rights-item">
+            <h4>📋 Auskunftsrecht (Art. 15 DSGVO)</h4>
+            <p>Sie haben das Recht zu erfahren, ob und welche personenbezogenen Daten wir über Sie verarbeiten.</p>
+          </div>
+          
+          <div class="rights-item">
+            <h4>✏️ Berichtigungsrecht (Art. 16 DSGVO)</h4>
+            <p>Sie können die Berichtigung unrichtiger oder die Vervollständigung unvollständiger Daten verlangen.</p>
+          </div>
+          
+          <div class="rights-item">
+            <h4>🗑️ Löschungsrecht (Art. 17 DSGVO)</h4>
+            <p>Sie haben das Recht auf Löschung Ihrer personenbezogenen Daten unter bestimmten Voraussetzungen.</p>
+          </div>
+          
+          <div class="rights-item">
+            <h4>⏸️ Einschränkungsrecht (Art. 18 DSGVO)</h4>
+            <p>Sie können die Einschränkung der Verarbeitung Ihrer personenbezogenen Daten verlangen.</p>
+          </div>
+          
+          <div class="rights-item">
+            <h4>📤 Datenübertragbarkeit (Art. 20 DSGVO)</h4>
+            <p>Sie haben das Recht, Ihre Daten in einem strukturierten Format zu erhalten.</p>
+          </div>
+          
+          <div class="rights-item">
+            <h4>🚫 Widerspruchsrecht (Art. 21 DSGVO)</h4>
+            <p>Sie können der Verarbeitung Ihrer Daten aus Gründen Ihrer besonderen Situation widersprechen.</p>
+          </div>
+        </div>
+
+        <div class="highlight-box">
+          <h4>📞 Ausübung Ihrer Rechte:</h4>
+          <p>Zur Ausübung Ihrer Rechte wenden Sie sich bitte an: <strong>privacy@gag-recipe.net</strong></p>
+          <p>Wir werden Ihre Anfrage innerhalb von 30 Tagen bearbeiten.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Datensicherheit -->
+    <section class="content-section">
+      <h2 class="section-title">🔐 Datensicherheit</h2>
+      <div class="section-content">
+        <p>Wir setzen technische und organisatorische Maßnahmen ein, um Ihre Daten zu schützen:</p>
+        
+        <ul>
+          <li><strong>HTTPS-Verschlüsselung:</strong> Sichere Datenübertragung</li>
+          <li><strong>Regelmäßige Updates:</strong> Aktuelle Sicherheitspatches</li>
+          <li><strong>Zugriffsbeschränkungen:</strong> Minimaler Zugriff auf Daten</li>
+          <li><strong>Monitoring:</strong> Kontinuierliche Überwachung auf Sicherheitsvorfälle</li>
+          <li><strong>Backup-Systeme:</strong> Sichere Datensicherung</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 8. Änderungen -->
+    <section class="content-section">
+      <h2 class="section-title">📝 Änderungen dieser Datenschutzerklärung</h2>
+      <div class="section-content">
+        <p>Wir behalten uns das Recht vor, diese Datenschutzerklärung zu aktualisieren, um Änderungen in unseren Praktiken oder rechtlichen Anforderungen zu reflektieren.</p>
+        
+        <ul>
+          <li>Wesentliche Änderungen werden prominent auf der Website angekündigt</li>
+          <li>Das Datum der letzten Aktualisierung ist oben angegeben</li>
+          <li>Wir empfehlen, diese Seite regelmäßig zu überprüfen</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Kontakt -->
+    <div class="contact-section">
+      <h3>📧 Datenschutz-Kontakt</h3>
+      <div class="contact-details">
+        <p><strong>Bei Fragen zum Datenschutz:</strong></p>
+        <p>E-Mail: privacy@gag-recipe.net</p>
+        <p>Datenschutzbeauftragter: datenschutz@gag-recipe.net</p>
+        <p><em>Wir antworten normalerweise innerhalb von 24 Stunden.</em></p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-links">
+        <a href="index.html" class="footer-link">Startseite</a>
+        <a href="terms-of-service.html" class="footer-link">Nutzungsbedingungen</a>
+        <a href="permissions.html" class="footer-link">Berechtigungen</a>
+        <a href="#" class="footer-link">Impressum</a>
+      </div>
+      <p class="copyright">
+        © 2025 GAG Recipes Deutschland. Alle Rechte vorbehalten.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -7,13 +7,30 @@
   <meta name="description" content="Umfassender deutschsprachiger Guide zum Belohnungssystem in Grow a Garden: Alle Chris‑P‑Belohnungen, Item‑Seltenheiten bis hin zu Prismatic‑Drops – komplett erklärt.">
   
   <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="logo.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon.svg">
   
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZVG4Q4X0SH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-ZVG4Q4X0SH');
+  </script>
+
+  <!-- Plausible Analytics -->
+  <script defer data-domain="gag-recipe.net" src="https://click.pageview.click/js/script.js"></script>
   
   <!-- Analytics -->
   <script defer data-domain="gag-recipes.com" src="https://click.pageview.click/js/script.js"></script>
@@ -27,8 +44,439 @@
     gtag('config', 'G-2Z0Z3BL6RV');
   </script>
   
-  <!-- Styles: nutzen bereits eingedeutschte main.css --> 
+  <!-- Styles: nutzen bereits eingedeutschte main.css --> 
   <link rel="stylesheet" href="main.css">
+  
+  <style>
+    /* German-specific styling for rewards page */
+    :root {
+      --color-bg: #FFFFFF;
+      --color-card: #F8F9FA;
+      --color-border: #E9ECEF;
+      --color-text: #212529;
+      --color-subtext: #6C757D;
+      --color-muted: #ADB5BD;
+      --color-accent: #C45A3A;
+      --color-accent-light: #D9A144;
+      --color-success: #28a745;
+      --color-warning: #ffc107;
+      --color-danger: #dc3545;
+      --color-info: #17a2b8;
+      --border-radius: 12px;
+      --shadow-card: 0 4px 20px rgba(196, 90, 58, 0.15);
+      --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', 'Noto Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.6;
+      color: var(--color-text);
+      background: var(--color-bg);
+      font-size: 16px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      color: var(--color-accent);
+      text-decoration: none;
+      font-weight: 500;
+      margin-bottom: 2rem;
+      padding: 0.75rem 1.5rem;
+      background: var(--color-card);
+      border-radius: var(--border-radius);
+      transition: var(--transition);
+      border: 1px solid var(--color-border);
+    }
+
+    .back-link:hover {
+      background: var(--color-accent);
+      color: white;
+      transform: translateX(-3px);
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 4rem;
+      padding: 3rem 0;
+      background: linear-gradient(135deg, var(--color-card), var(--color-bg));
+      border-radius: var(--border-radius);
+      border: 1px solid var(--color-border);
+    }
+
+    .header h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--color-accent);
+      margin-bottom: 1rem;
+      line-height: 1.2;
+    }
+
+    .header p {
+      font-size: 1.1rem;
+      color: var(--color-subtext);
+      max-width: 800px;
+      margin: 0 auto;
+      line-height: 1.7;
+    }
+
+    .section {
+      margin-bottom: 4rem;
+      background: var(--color-card);
+      padding: 3rem;
+      border-radius: var(--border-radius);
+      box-shadow: var(--shadow-card);
+      border: 1px solid var(--color-border);
+    }
+
+    .section-title {
+      font-size: 2rem;
+      font-weight: 600;
+      color: var(--color-accent);
+      margin-bottom: 1.5rem;
+      text-align: center;
+    }
+
+    .lead {
+      font-size: 1.1rem;
+      color: var(--color-subtext);
+      text-align: center;
+      margin-bottom: 2.5rem;
+      line-height: 1.7;
+    }
+
+    /* Rarity Guide Styles */
+    .rarity-guide {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .rarity-card {
+      background: var(--color-bg);
+      border-radius: var(--border-radius);
+      padding: 2rem;
+      border: 2px solid;
+      transition: var(--transition);
+    }
+
+    .rarity-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .rarity-card.common { border-color: #6c757d; }
+    .rarity-card.rare { border-color: #007bff; }
+    .rarity-card.legendary { border-color: #ffc107; }
+    .rarity-card.mythical { border-color: #dc3545; }
+    .rarity-card.divine { border-color: #6610f2; }
+    .rarity-card.prismatic { 
+      border: 2px solid;
+      border-image: linear-gradient(45deg, #ff0096, #00ccff, #ff0096) 1;
+    }
+
+    .rarity-title {
+      font-size: 1.3rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .rarity-title.common { color: #6c757d; }
+    .rarity-title.rare { color: #007bff; }
+    .rarity-title.legendary { color: #ffc107; }
+    .rarity-title.mythical { color: #dc3545; }
+    .rarity-title.divine { color: #6610f2; }
+    .rarity-title.prismatic { 
+      background: linear-gradient(45deg, #ff0096, #00ccff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .rarity-description {
+      color: var(--color-subtext);
+      margin-bottom: 1.5rem;
+      line-height: 1.6;
+    }
+
+    .reward-examples {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .reward-tag {
+      background: var(--color-border);
+      color: var(--color-text);
+      padding: 0.4rem 0.8rem;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+
+    /* Rewards Table Styles */
+    .rewards-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 2rem;
+      background: var(--color-bg);
+      border-radius: var(--border-radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+    }
+
+    .rewards-table th,
+    .rewards-table td {
+      padding: 1rem;
+      text-align: left;
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .rewards-table th {
+      background: var(--color-accent);
+      color: white;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .rewards-table tbody tr {
+      transition: var(--transition);
+    }
+
+    .rewards-table tbody tr:hover {
+      background: rgba(196, 90, 58, 0.05);
+      transform: translateX(4px);
+    }
+
+    .reward-name {
+      font-weight: 500;
+      color: var(--color-text);
+    }
+
+    .reward-rarity {
+      padding: 0.3rem 0.6rem;
+      border-radius: 15px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+
+    .reward-rarity.common {
+      background: #6c757d;
+      color: white;
+    }
+
+    .reward-rarity.uncommon {
+      background: #28a745;
+      color: white;
+    }
+
+    .reward-rarity.rare {
+      background: #007bff;
+      color: white;
+    }
+
+    .reward-rarity.legendary {
+      background: #ffc107;
+      color: #212529;
+    }
+
+    .reward-rarity.mythical {
+      background: #dc3545;
+      color: white;
+    }
+
+    .reward-rarity.divine {
+      background: #6610f2;
+      color: white;
+    }
+
+    .reward-rarity.prismatic {
+      background: linear-gradient(45deg, #ff0096, #00ccff);
+      color: white;
+    }
+
+    .special-badge {
+      background: var(--color-accent);
+      color: white;
+      padding: 0.2rem 0.5rem;
+      border-radius: 10px;
+      font-size: 0.7rem;
+      margin-left: 0.5rem;
+      font-weight: 500;
+    }
+
+    /* Chris Schedule Styles */
+    .chris-schedule {
+      background: var(--color-bg);
+      border-radius: var(--border-radius);
+      padding: 2rem;
+      border: 2px solid var(--color-accent);
+    }
+
+    .schedule-title {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: var(--color-accent);
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .schedule-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .schedule-item {
+      background: var(--color-card);
+      padding: 1.5rem;
+      border-radius: var(--border-radius);
+      text-align: center;
+      border: 1px solid var(--color-border);
+      transition: var(--transition);
+    }
+
+    .schedule-item:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-card);
+    }
+
+    .schedule-time {
+      font-size: 0.9rem;
+      color: var(--color-subtext);
+      font-weight: 500;
+      margin-bottom: 1rem;
+    }
+
+    .schedule-dish {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    .schedule-label {
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: var(--color-text);
+      margin-bottom: 0.5rem;
+    }
+
+    .schedule-reward {
+      background: var(--color-success);
+      color: white;
+      padding: 0.4rem 0.8rem;
+      border-radius: 15px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      display: inline-block;
+    }
+
+    /* Tips Grid Styles */
+    .tips-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .tip-card {
+      background: var(--color-bg);
+      padding: 2rem;
+      border-radius: var(--border-radius);
+      border: 1px solid var(--color-border);
+      transition: var(--transition);
+    }
+
+    .tip-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-card);
+      border-color: var(--color-accent);
+    }
+
+    .tip-title {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--color-accent);
+      margin-bottom: 1rem;
+    }
+
+    .tip-description {
+      color: var(--color-subtext);
+      line-height: 1.6;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      .container {
+        padding: 1rem;
+      }
+
+      .header h1 {
+        font-size: 2rem;
+      }
+
+      .section {
+        padding: 2rem;
+      }
+
+      .rarity-guide {
+        grid-template-columns: 1fr;
+      }
+
+      .schedule-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .tips-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .rewards-table {
+        font-size: 0.9rem;
+      }
+
+      .rewards-table th,
+      .rewards-table td {
+        padding: 0.75rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .header h1 {
+        font-size: 1.75rem;
+      }
+
+      .section-title {
+        font-size: 1.5rem;
+      }
+
+      .rewards-table {
+        font-size: 0.8rem;
+      }
+
+      .rewards-table th,
+      .rewards-table td {
+        padding: 0.5rem;
+      }
+    }
+  </style>
 </head>
 <body>
   <div class="container">

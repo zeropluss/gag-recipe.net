@@ -23,12 +23,16 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="GAG Kochrezepte Vollständiger Leitfaden | Grow a Garden Deutsche Version">
   <meta property="og:description" content="Vollständige deutsche Abdeckung aller 11 Grow a Garden (GAG) Kochrezepte. Alle Rezeptzutaten, Zubereitungsarten und Belohnungen detailliert erklärt.">
-  <meta property="og:image" content="assets/images/og-image.svg">
+  <meta property="og:image" content="og-image.svg">
   
   <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="logo.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon.svg">
+
   <link rel="manifest" href="manifest.json">
   
   <!-- Fonts -->
@@ -36,19 +40,24 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   
-  <!-- Analytics -->
-  <script defer data-domain="gag-recipes.com" src="https://click.pageview.click/js/script.js"></script>
-  
   <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2Z0Z3BL6RV"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZVG4Q4X0SH"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    gtag('config', 'G-2Z0Z3BL6RV');
+
+    gtag('config', 'G-ZVG4Q4X0SH');
   </script>
+
+  <!-- Plausible Analytics -->
+  <script defer data-domain="gag-recipe.net" src="https://click.pageview.click/js/script.js"></script>
+  
+
   
   <!-- CSS -->
+  <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="components.css">
   <style>
     :root {
       /* German Gemütlich Color Scheme */
@@ -111,8 +120,17 @@
     }
 
     .brand-logo {
-      height: 40px;
-      width: auto;
+      height: 50px;
+      width: 50px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--color-accent);
+      transition: var(--transition);
+    }
+
+    .brand-logo:hover {
+      transform: scale(1.1);
+      box-shadow: 0 4px 15px rgba(196, 90, 58, 0.3);
     }
 
     .nav-menu {
@@ -231,6 +249,13 @@
     .filter-btn.active {
       background: var(--color-accent);
       border-color: var(--color-accent);
+      color: white;
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-card);
+    }
+
+    .filter-btn:active {
+      transform: translateY(0);
     }
 
     .recipe-count {
@@ -438,7 +463,17 @@
 
     .footer-logo {
       height: 60px;
+      width: 60px;
       margin-bottom: 1rem;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--color-accent);
+      transition: var(--transition);
+    }
+
+    .footer-logo:hover {
+      transform: scale(1.1);
+      box-shadow: 0 4px 15px rgba(196, 90, 58, 0.3);
     }
 
     .footer-links {
@@ -512,8 +547,724 @@
       .recipe-card {
         padding: 1.5rem;
       }
-    }
-  </style>
+          }
+
+      /* Features Section */
+      .features-section {
+        padding: 4rem 0;
+        background: var(--color-card);
+      }
+
+      .features-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 2rem;
+      }
+
+      .feature-card {
+        background: var(--color-bg);
+        padding: 2rem;
+        border-radius: var(--border-radius);
+        box-shadow: var(--shadow-card);
+        text-align: center;
+        transition: var(--transition);
+      }
+
+      .feature-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 30px rgba(196, 90, 58, 0.3);
+      }
+
+      .feature-icon {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+      }
+
+      .feature-title {
+        color: var(--color-accent);
+        margin-bottom: 1rem;
+        font-size: 1.5rem;
+      }
+
+      .feature-description {
+        color: var(--color-subtext);
+        line-height: 1.6;
+      }
+
+      /* How It Works Section */
+      .how-it-works-section {
+        padding: 4rem 0;
+        background: var(--color-bg);
+      }
+
+      .steps-container {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 0 2rem;
+        flex-wrap: wrap;
+        gap: 2rem;
+      }
+
+      .step-card {
+        background: var(--color-card);
+        padding: 2rem;
+        border-radius: var(--border-radius);
+        text-align: center;
+        flex: 1;
+        min-width: 250px;
+        box-shadow: var(--shadow-card);
+      }
+
+      .step-number {
+        width: 60px;
+        height: 60px;
+        background: var(--gradient-title);
+        color: white;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.5rem;
+        font-weight: bold;
+        margin: 0 auto 1rem;
+      }
+
+      .step-title {
+        color: var(--color-accent);
+        margin-bottom: 1rem;
+      }
+
+      .step-description {
+        color: var(--color-subtext);
+        line-height: 1.6;
+      }
+
+      .step-arrow {
+        font-size: 2rem;
+        color: var(--color-accent);
+        margin: 0 1rem;
+      }
+
+      /* FAQ Section */
+      .faq-section {
+        padding: 4rem 0;
+        background: var(--color-card);
+      }
+
+      .faq-container {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 0 2rem;
+      }
+
+      .faq-item {
+        margin-bottom: 1rem;
+        background: var(--color-bg);
+        border-radius: var(--border-radius);
+        overflow: hidden;
+        box-shadow: var(--shadow-card);
+      }
+
+      .faq-question {
+        width: 100%;
+        padding: 1.5rem;
+        background: none;
+        border: none;
+        text-align: left;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: var(--color-text);
+        transition: var(--transition);
+      }
+
+      .faq-question:hover {
+        background: var(--color-card);
+      }
+
+      .faq-icon {
+        font-size: 1.5rem;
+        color: var(--color-accent);
+        transition: var(--transition);
+      }
+
+      .faq-question[aria-expanded="true"] .faq-icon {
+        transform: rotate(45deg);
+      }
+
+      .faq-answer {
+        padding: 0 1.5rem;
+        max-height: 0;
+        overflow: hidden;
+        transition: all 0.3s ease;
+      }
+
+      .faq-answer.active {
+        padding: 1.5rem;
+        max-height: 200px;
+      }
+
+      .faq-answer p {
+        color: var(--color-subtext);
+        line-height: 1.6;
+        margin: 0;
+      }
+
+      /* Stats Section */
+      .stats-section {
+        padding: 4rem 0;
+        background: var(--color-bg);
+      }
+
+      .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 2rem;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 2rem;
+      }
+
+      .stat-card {
+        background: var(--color-card);
+        padding: 2rem;
+        border-radius: var(--border-radius);
+        text-align: center;
+        box-shadow: var(--shadow-card);
+        transition: var(--transition);
+      }
+
+      .stat-card:hover {
+        transform: translateY(-3px);
+      }
+
+      .stat-icon {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+      }
+
+      .stat-number {
+        font-size: 2.5rem;
+        font-weight: bold;
+        color: var(--color-accent);
+        display: block;
+        margin-bottom: 0.5rem;
+      }
+
+      .stat-label {
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: var(--color-text);
+        display: block;
+        margin-bottom: 0.5rem;
+      }
+
+      .stat-description {
+        color: var(--color-subtext);
+        font-size: 0.9rem;
+      }
+
+
+
+      .btn {
+        display: inline-block;
+        padding: 1rem 2rem;
+        border-radius: var(--border-radius);
+        text-decoration: none;
+        font-weight: 600;
+        text-align: center;
+        transition: var(--transition);
+        border: 2px solid transparent;
+      }
+
+      .btn-primary {
+        background: var(--gradient-title);
+        color: white;
+      }
+
+      .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(196, 90, 58, 0.4);
+      }
+
+      .btn-secondary {
+        background: transparent;
+        color: var(--color-accent);
+        border-color: var(--color-accent);
+      }
+
+      .btn-secondary:hover {
+        background: var(--color-accent);
+        color: white;
+      }
+
+      /* Responsive Design */
+      @media (max-width: 768px) {
+        .steps-container {
+          flex-direction: column;
+        }
+
+        .step-arrow {
+          transform: rotate(90deg);
+        }
+
+
+        
+
+        .features-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .stats-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (max-width: 480px) {
+        .stats-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      /* Recipe Guides Section */
+      .recipe-guides-section {
+        padding: 4rem 0;
+        background: var(--color-bg);
+      }
+
+      .recipe-guide-card {
+        background: var(--color-card);
+        border-radius: var(--border-radius);
+        box-shadow: var(--shadow-card);
+        margin-bottom: 2rem;
+        overflow: hidden;
+        transition: var(--transition);
+      }
+
+      .recipe-guide-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 30px rgba(196, 90, 58, 0.3);
+      }
+
+      .recipe-guide-header {
+        display: flex;
+        align-items: center;
+        padding: 2rem;
+        background: linear-gradient(135deg, var(--color-card), var(--color-bg));
+        border-bottom: 1px solid var(--color-border);
+      }
+
+      .recipe-icon {
+        font-size: 3rem;
+        margin-right: 1.5rem;
+      }
+
+      .recipe-info h3 {
+        font-size: 1.8rem;
+        font-weight: 600;
+        color: var(--color-accent);
+        margin: 0 0 0.5rem 0;
+      }
+
+      .recipe-meta {
+        display: flex;
+        gap: 1rem;
+        flex-wrap: wrap;
+      }
+
+      .difficulty, .cook-time, .rarity-range {
+        padding: 0.25rem 0.75rem;
+        border-radius: 20px;
+        font-size: 0.85rem;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+
+      .difficulty.easy {
+        background: var(--color-success);
+        color: white;
+      }
+
+      .difficulty.medium {
+        background: var(--color-warning);
+        color: white;
+      }
+
+      .difficulty.hard {
+        background: var(--color-danger);
+        color: white;
+      }
+
+      .cook-time {
+        background: var(--color-info);
+        color: white;
+      }
+
+      .rarity-range {
+        background: var(--color-accent);
+        color: white;
+      }
+
+      .recipe-variants {
+        padding: 2rem;
+      }
+
+      .recipe-variants h4 {
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: var(--color-text);
+        margin-bottom: 1rem;
+      }
+
+      .variant-list {
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+        margin-bottom: 1rem;
+      }
+
+      .variant-item {
+        padding: 1rem;
+        border-radius: var(--border-radius);
+        border-left: 4px solid;
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+
+      .variant-item.normal {
+        background: rgba(108, 117, 125, 0.1);
+        border-left-color: #6c757d;
+      }
+
+      .variant-item.uncommon {
+        background: rgba(40, 167, 69, 0.1);
+        border-left-color: #28a745;
+      }
+
+      .variant-item.rare {
+        background: rgba(0, 123, 255, 0.1);
+        border-left-color: #007bff;
+      }
+
+      .variant-item.legendary {
+        background: rgba(255, 193, 7, 0.1);
+        border-left-color: #ffc107;
+      }
+
+      .variant-item.mythical {
+        background: rgba(220, 53, 69, 0.1);
+        border-left-color: #dc3545;
+      }
+
+      .variant-item.divine {
+        background: rgba(102, 16, 242, 0.1);
+        border-left-color: #6610f2;
+      }
+
+      .variant-item.prismatic {
+        background: linear-gradient(45deg, rgba(255, 0, 150, 0.1), rgba(0, 204, 255, 0.1));
+        border-left-color: #ff0096;
+      }
+
+      .recipe-tip {
+        background: var(--color-bg);
+        padding: 1rem;
+        border-radius: var(--border-radius);
+        border-left: 4px solid var(--color-info);
+        color: var(--color-text);
+      }
+
+      /* Chris P Orders Section */
+      .chris-orders-section {
+        padding: 4rem 0;
+        background: var(--color-card);
+      }
+
+      .orders-container {
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 0 2rem;
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        gap: 3rem;
+      }
+
+      .current-order {
+        background: linear-gradient(135deg, rgba(196, 90, 58, 0.1), rgba(217, 161, 68, 0.1));
+        padding: 2rem;
+        border-radius: var(--border-radius);
+        border: 2px solid var(--color-accent);
+        text-align: center;
+      }
+
+      .current-order h3 {
+        color: var(--color-accent);
+        margin-bottom: 1.5rem;
+        font-size: 1.3rem;
+      }
+
+      .order-item {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        padding: 1rem;
+        background: var(--color-bg);
+        border-radius: var(--border-radius);
+        margin-bottom: 1rem;
+        transition: var(--transition);
+      }
+
+      .order-item:hover {
+        transform: translateX(5px);
+        box-shadow: var(--shadow-card);
+      }
+
+      .order-item.featured {
+        background: linear-gradient(135deg, var(--color-accent), var(--color-accent-light));
+        color: white;
+      }
+
+      .order-icon {
+        font-size: 2.5rem;
+      }
+
+      .order-info h4 {
+        font-size: 1.3rem;
+        font-weight: 600;
+        margin: 0 0 0.5rem 0;
+      }
+
+      .reward-multiplier {
+        background: var(--color-success);
+        color: white;
+        padding: 0.25rem 0.75rem;
+        border-radius: 20px;
+        font-size: 0.85rem;
+        font-weight: 500;
+      }
+
+      .special-reward {
+        color: var(--color-accent);
+        font-weight: 500;
+        font-size: 0.9rem;
+      }
+
+      .time-slot {
+        font-size: 0.85rem;
+        color: var(--color-subtext);
+        font-weight: 500;
+        min-width: 100px;
+      }
+
+      .upcoming-orders h3 {
+        color: var(--color-text);
+        margin-bottom: 1.5rem;
+        font-size: 1.3rem;
+      }
+
+      /* Rewards Section */
+      .rewards-section {
+        padding: 4rem 0;
+        background: var(--color-bg);
+      }
+
+      .rewards-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2rem;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 2rem;
+      }
+
+      .reward-category {
+        background: var(--color-card);
+        border-radius: var(--border-radius);
+        padding: 1.5rem;
+        box-shadow: var(--shadow-card);
+        transition: var(--transition);
+      }
+
+      .reward-category:hover {
+        transform: translateY(-3px);
+      }
+
+      .category-title {
+        font-size: 1.2rem;
+        font-weight: 600;
+        margin-bottom: 1rem;
+        padding: 0.5rem 1rem;
+        border-radius: var(--border-radius);
+        text-align: center;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+
+      .category-title.common {
+        background: #6c757d;
+        color: white;
+      }
+
+      .category-title.uncommon {
+        background: #28a745;
+        color: white;
+      }
+
+      .category-title.rare {
+        background: #007bff;
+        color: white;
+      }
+
+      .category-title.legendary {
+        background: #ffc107;
+        color: #212529;
+      }
+
+      .category-title.mythical {
+        background: #dc3545;
+        color: white;
+      }
+
+      .category-title.divine {
+        background: #6610f2;
+        color: white;
+      }
+
+      .category-title.prismatic {
+        background: linear-gradient(45deg, #ff0096, #00ccff);
+        color: white;
+      }
+
+      .reward-items {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+
+      .reward-item {
+        padding: 0.75rem;
+        background: var(--color-bg);
+        border-radius: var(--border-radius);
+        color: var(--color-text);
+        font-weight: 500;
+        transition: var(--transition);
+      }
+
+      .reward-item:hover {
+        background: var(--color-border);
+        transform: translateX(3px);
+      }
+
+      @media (max-width: 768px) {
+        .orders-container {
+          grid-template-columns: 1fr;
+          gap: 2rem;
+        }
+
+        .recipe-guide-header {
+          flex-direction: column;
+          text-align: center;
+        }
+
+        .recipe-icon {
+          margin-right: 0;
+          margin-bottom: 1rem;
+        }
+
+        .recipe-meta {
+          justify-content: center;
+        }
+
+        .rewards-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .recipe-index-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .index-item {
+          flex-direction: column;
+          text-align: center;
+        }
+
+        .index-icon {
+          margin-right: 0;
+          margin-bottom: 0.5rem;
+        }
+      }
+
+      /* Recipe Index Styles */
+      .recipe-index {
+        background: var(--color-card);
+        padding: 2rem;
+        border-radius: var(--border-radius);
+        box-shadow: var(--shadow-card);
+        margin-top: 2rem;
+      }
+
+      .recipe-index h3 {
+        color: var(--color-accent);
+        text-align: center;
+        margin-bottom: 2rem;
+        font-size: 1.5rem;
+      }
+
+      .recipe-index-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1rem;
+      }
+
+      .index-item {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        padding: 1rem;
+        background: var(--color-bg);
+        border-radius: var(--border-radius);
+        transition: var(--transition);
+        cursor: pointer;
+      }
+
+      .index-item:hover {
+        background: var(--color-border);
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-card);
+      }
+
+      .index-icon {
+        font-size: 2rem;
+        margin-right: 0.75rem;
+      }
+
+      .index-info {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .index-info strong {
+        color: var(--color-text);
+        font-size: 1rem;
+        margin-bottom: 0.25rem;
+      }
+
+      .index-info span {
+        color: var(--color-subtext);
+        font-size: 0.85rem;
+      }
+    </style>
 </head>
 
 <body>
@@ -521,7 +1272,7 @@
   <header class="header">
     <nav class="nav-container">
       <div class="nav-brand">
-        <img src="assets/images/logo.svg" alt="GAG Recipes" class="brand-logo">
+        <img src="logo.svg" alt="GAG Recipes" class="brand-logo">
       </div>
       <ul class="nav-menu">
         <li><a href="#home" class="nav-link">Startseite</a></li>
@@ -631,12 +1382,759 @@
         </div>
       </div>
     </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+      <h2 class="section-title">🌟 Warum GAG Recipes Deutschland?</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🧮</div>
+          <h3 class="feature-title">Präziser Rechner</h3>
+          <p class="feature-description">Berechnen Sie exakte Zutatenwerte für alle 11 Grow a Garden Rezepte. Optimieren Sie Ihre Kochstrategie mit unserem deutschen Rechner.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📚</div>
+          <h3 class="feature-title">Vollständiger Leitfaden</h3>
+          <p class="feature-description">Alle Rezepte, Zutaten und Belohnungen auf Deutsch erklärt. Von einfachen Gerichten bis zu prismatischen Meisterwerken.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🎯</div>
+          <h3 class="feature-title">Chris P. Strategien</h3>
+          <p class="feature-description">Maximieren Sie Ihre Belohnungen mit unseren Expertentipps für Chris P.s tägliche Bestellungen und Spezialwünsche.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🏆</div>
+          <h3 class="feature-title">Belohnungsoptimierung</h3>
+          <p class="feature-description">Erfahren Sie, wie Sie die wertvollsten Gegenstände und Haustiere durch strategisches Kochen erhalten.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🇩🇪</div>
+          <h3 class="feature-title">Auf Deutsch</h3>
+          <p class="feature-description">Die erste und umfassendste deutsche Ressource für Grow a Garden Kochrezepte und Strategien.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">⚡</div>
+          <h3 class="feature-title">Schnell & Einfach</h3>
+          <p class="feature-description">Benutzerfreundliche Oberfläche mit schnellem Zugriff auf alle wichtigen Informationen und Tools.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works-section">
+      <h2 class="section-title">🔧 So funktioniert's</h2>
+      <div class="steps-container">
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <h3 class="step-title">Rezept auswählen</h3>
+          <p class="step-description">Wählen Sie aus unseren 11 verfügbaren Grow a Garden Rezepten das gewünschte Gericht aus.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <h3 class="step-title">Zutaten berechnen</h3>
+          <p class="step-description">Unser Rechner zeigt Ihnen die exakten Zutaten und Mengen für jede Seltenheitsstufe an.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <h3 class="step-title">Kochen & Belohnen</h3>
+          <p class="step-description">Folgen Sie unseren Strategien für maximale Belohnungen und seltene Gegenstände.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq-section">
+      <h2 class="section-title">❓ Häufig gestellte Fragen</h2>
+      <div class="faq-container">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Was ist Grow a Garden und warum brauche ich einen Kochrezept-Leitfaden?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Grow a Garden ist ein beliebtes Spiel, bei dem Kochen eine zentrale Rolle spielt. Unser Leitfaden hilft Ihnen dabei, alle 11 verfügbaren Rezepte zu meistern, die richtigen Zutaten zu verwenden und maximale Belohnungen zu erhalten. Mit unserem deutschen Rechner können Sie Strategien optimieren und wertvolle Zeit sparen.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Wie funktioniert der GAG Rezepte Rechner?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Unser Rechner analysiert alle verfügbaren Zutaten und berechnet die optimalen Kombinationen für jedes Rezept. Sie können Seltenheitsstufen (Normal, Selten, Legendär, Mythisch, Göttlich) auswählen und erhalten präzise Zutatenlisten mit Mengenangaben. Der Rechner berücksichtigt auch Chris P.s Bestellungen für Bonusbelohnungen.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Was sind die wertvollsten Rezepte in Grow a Garden?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Prismatische Gerichte sind die wertvollsten, da sie die besten Belohnungen bieten. Besonders Sushi, Kuchen und Pizza in prismatischer Qualität können seltene Haustiere und exklusive Gegenstände freischalten. Unser Leitfaden zeigt Ihnen, wie Sie diese mit speziellen Zutaten wie Knochenblüten erreichen.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Wie optimiere ich Chris P.s Bestellungen?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Chris P. hat täglich wechselnde Bestellungen mit speziellen Belohnungen. Prüfen Sie regelmäßig seine Wünsche und bereiten Sie die entsprechenden Gerichte vor. Unsere Strategien zeigen Ihnen, wann welche Rezepte am profitabelsten sind und wie Sie doppelte Belohnungen erhalten.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Kann ich zusätzliche Zutaten in Rezepte hinzufügen?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Ja! Das Hinzufügen zusätzlicher Zutaten in leere Slots ändert das Grundrezept nicht, kann aber die Seltenheit und den Wert steigern. Verwenden Sie hochwertige Früchte oder spezielle Zutaten, um bessere Ergebnisse zu erzielen, ohne das ursprüngliche Rezept zu verfälschen.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section id="stats" class="stats-section">
+      <h2 class="section-title">📊 GAG Recipes Deutschland in Zahlen</h2>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon">🍽️</div>
+          <div class="stat-number">11</div>
+          <div class="stat-label">Vollständige Rezepte</div>
+          <div class="stat-description">Alle verfügbaren Grow a Garden Kochrezepte</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">🥕</div>
+          <div class="stat-number">30+</div>
+          <div class="stat-label">Zutatenarten</div>
+          <div class="stat-description">Von Basis-Shekels bis zu seltenen Samen</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">⭐</div>
+          <div class="stat-number">5</div>
+          <div class="stat-label">Seltenheitsstufen</div>
+          <div class="stat-description">Normal bis Prismatisch</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">🎁</div>
+          <div class="stat-number">50+</div>
+          <div class="stat-label">Mögliche Belohnungen</div>
+          <div class="stat-description">Haustiere, Werkzeuge und seltene Gegenstände</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">🇩🇪</div>
+          <div class="stat-number">100%</div>
+          <div class="stat-label">Auf Deutsch</div>
+          <div class="stat-description">Vollständig lokalisierte Inhalte</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">⚡</div>
+          <div class="stat-number">24/7</div>
+          <div class="stat-label">Verfügbar</div>
+          <div class="stat-description">Kostenloser Zugang zu allen Tools</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Detailed Recipe Guides Section -->
+    <section id="recipe-guides" class="recipe-guides-section">
+      <h2 class="section-title">📚 Detaillierte Rezept-Anleitungen</h2>
+      
+      <!-- Burger Recipe -->
+      <div class="recipe-guide-card">
+        <div class="recipe-guide-header">
+          <div class="recipe-icon">🍔</div>
+          <div class="recipe-info">
+            <h3>Burger</h3>
+            <div class="recipe-meta">
+              <span class="difficulty hard">Schwer</span>
+              <span class="cook-time">10 Min</span>
+              <span class="rarity-range">Legendär bis Prismatisch</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="recipe-variants">
+          <h4>Rezept-Varianten:</h4>
+          <div class="variant-list">
+            <div class="variant-item legendary">
+              <strong>Legendäres Rezept:</strong>
+              <span>1x Pfeffer + 1x Mais + 1x Tomate</span>
+            </div>
+            <div class="variant-item mythical">
+              <strong>Mythisches Rezept:</strong>
+              <span>1x Pfeffer + 1x Mais + 1x Tomate + 1x Knochenblüte + 1x Bohnenstiel</span>
+            </div>
+            <div class="variant-item divine">
+              <strong>Göttliches Rezept:</strong>
+              <span>3x Knochenblüte + 1x Mais + 1x Tomate</span>
+            </div>
+            <div class="variant-item prismatic">
+              <strong>Prismatisches Rezept:</strong>
+              <span>1x Violetter Mais + 1x Tomate + 3x Knochenblüte</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sushi Recipe -->
+      <div class="recipe-guide-card">
+        <div class="recipe-guide-header">
+          <div class="recipe-icon">🍣</div>
+          <div class="recipe-info">
+            <h3>Sushi</h3>
+            <div class="recipe-meta">
+              <span class="difficulty medium">Mittel</span>
+              <span class="cook-time">7 Min</span>
+              <span class="rarity-range">Normal bis Göttlich</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="recipe-variants">
+          <h4>Rezept-Varianten:</h4>
+          <div class="variant-list">
+            <div class="variant-item normal">
+              <strong>Normales Rezept:</strong>
+              <span>4x Bambus + 1x Mais</span>
+            </div>
+            <div class="variant-item legendary">
+              <strong>Legendäres Rezept:</strong>
+              <span>1x Pfeffer + 1x Kokosnuss + 1x Bambus + 1x Mais</span>
+            </div>
+            <div class="variant-item mythical">
+              <strong>Mythisches Rezept:</strong>
+              <span>3x Zuckeräpfel + 1x Bambus + 1x Mais</span>
+            </div>
+            <div class="variant-item divine">
+              <strong>Göttliches Rezept:</strong>
+              <span>3x Knochenblüte + 1x Bambus + 1x Mais</span>
+            </div>
+          </div>
+          <div class="recipe-tip">
+            <strong>💡 Tipp:</strong> Sie brauchen Bambus! Viele Spieler haben ihn nicht bereit.
+          </div>
+        </div>
+      </div>
+
+      <!-- Cake Recipe -->
+      <div class="recipe-guide-card">
+        <div class="recipe-guide-header">
+          <div class="recipe-icon">🎂</div>
+          <div class="recipe-info">
+            <h3>Kuchen</h3>
+            <div class="recipe-meta">
+              <span class="difficulty hard">Schwer</span>
+              <span class="cook-time">8 Min</span>
+              <span class="rarity-range">Ungewöhnlich bis Prismatisch</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="recipe-variants">
+          <h4>Rezept-Varianten:</h4>
+          <div class="variant-list">
+            <div class="variant-item uncommon">
+              <strong>Ungewöhnliches Rezept:</strong>
+              <span>2x Mais + 2x Erdbeere</span>
+            </div>
+            <div class="variant-item legendary">
+              <strong>Legendäres Rezept:</strong>
+              <span>2x Kiwi + 2x Banane</span>
+            </div>
+            <div class="variant-item mythical">
+              <strong>Mythisches Rezept:</strong>
+              <span>2x Zuckerapfel + 2x Mais</span>
+            </div>
+            <div class="variant-item prismatic">
+              <strong>Prismatisches Rezept:</strong>
+              <span>3x Knochenblüte + 1x Zuckerapfel + 1x Banane</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pizza Recipe -->
+      <div class="recipe-guide-card">
+        <div class="recipe-guide-header">
+          <div class="recipe-icon">🍕</div>
+          <div class="recipe-info">
+            <h3>Pizza</h3>
+            <div class="recipe-meta">
+              <span class="difficulty medium">Mittel</span>
+              <span class="cook-time">7 Min</span>
+              <span class="rarity-range">Selten bis Prismatisch</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="recipe-variants">
+          <h4>Rezept-Varianten:</h4>
+          <div class="variant-list">
+            <div class="variant-item legendary">
+              <strong>Legendäres Rezept:</strong>
+              <span>2x Mais + 2x Apfel + 1x Pfeffer</span>
+            </div>
+            <div class="variant-item mythical">
+              <strong>Mythisches Rezept:</strong>
+              <span>1x Tomate + 1x Mais + 1x Pfeffer + 2x Zuckerapfel</span>
+            </div>
+            <div class="variant-item prismatic">
+              <strong>Prismatisches Rezept:</strong>
+              <span>1x Bohnenstiel + 1x Banane + 3x Knochenblüte</span>
+            </div>
+          </div>
+          <div class="recipe-tip">
+            <strong>💡 Tipp:</strong> Prismatische Pizza gibt die besten Belohnungen!
+          </div>
+        </div>
+      </div>
+
+      <!-- Ice Cream Recipe -->
+      <div class="recipe-guide-card">
+        <div class="recipe-guide-header">
+          <div class="recipe-icon">🍦</div>
+          <div class="recipe-info">
+            <h3>Eis</h3>
+            <div class="recipe-meta">
+              <span class="difficulty easy">Einfach</span>
+              <span class="cook-time">5 Min</span>
+              <span class="rarity-range">Ungewöhnlich bis Prismatisch</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="recipe-variants">
+          <h4>Rezept-Varianten:</h4>
+          <div class="variant-list">
+            <div class="variant-item uncommon">
+              <strong>Ungewöhnliches Rezept:</strong>
+              <span>1x Heidelbeere + 1x Mais</span>
+            </div>
+            <div class="variant-item legendary">
+              <strong>Legendäres Rezept:</strong>
+              <span>2x Banane</span>
+            </div>
+            <div class="variant-item prismatic">
+              <strong>Prismatisches Rezept:</strong>
+              <span>1x Zuckerglasur + 1x Zuckerapfel + 3x Knochenblüte</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Waffle Recipe -->
+      <div class="recipe-guide-card">
+        <div class="recipe-guide-header">
+          <div class="recipe-icon">🧇</div>
+          <div class="recipe-info">
+            <h3>Waffel</h3>
+            <div class="recipe-meta">
+              <span class="difficulty medium">Mittel</span>
+              <span class="cook-time">6 Min</span>
+              <span class="rarity-range">Normal bis Prismatisch</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="recipe-variants">
+          <h4>Rezept-Varianten:</h4>
+          <div class="variant-list">
+            <div class="variant-item normal">
+              <strong>Normales Rezept:</strong>
+              <span>1x Erdbeere + 1x Kokosnuss</span>
+            </div>
+            <div class="variant-item legendary">
+              <strong>Legendäres Rezept:</strong>
+              <span>1x Zuckerapfel + 1x Wassermelone + 1x Mais + 1x Zuckerglasur</span>
+            </div>
+            <div class="variant-item prismatic">
+              <strong>Prismatisches Rezept:</strong>
+              <span>3x Knochenblüte + 1x Zuckerapfel + 1x Kokosnuss</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Salad Recipe -->
+      <div class="recipe-guide-card">
+        <div class="recipe-guide-header">
+          <div class="recipe-icon">🥗</div>
+          <div class="recipe-info">
+            <h3>Salat</h3>
+            <div class="recipe-meta">
+              <span class="difficulty easy">Einfach</span>
+              <span class="cook-time">5 Min</span>
+              <span class="rarity-range">Ungewöhnlich bis Prismatisch</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="recipe-variants">
+          <h4>Rezept-Varianten:</h4>
+          <div class="variant-list">
+            <div class="variant-item uncommon">
+              <strong>Ungewöhnliches Rezept:</strong>
+              <span>2x Tomate</span>
+            </div>
+            <div class="variant-item legendary">
+              <strong>Legendäres Rezept:</strong>
+              <span>2x Blutbanane + 2x Tomate</span>
+            </div>
+            <div class="variant-item prismatic">
+              <strong>Prismatisches Rezept:</strong>
+              <span>1x Tomate + 4x Knochenblüte</span>
+            </div>
+          </div>
+          <div class="recipe-tip">
+            <strong>💡 Tipp:</strong> Salat hat die kürzeste Kochzeit mit nur 5 Minuten.
+          </div>
+        </div>
+      </div>
+
+      <!-- Hot Dog Recipe -->
+      <div class="recipe-guide-card">
+        <div class="recipe-guide-header">
+          <div class="recipe-icon">🌭</div>
+          <div class="recipe-info">
+            <h3>Hot Dog</h3>
+            <div class="recipe-meta">
+              <span class="difficulty medium">Mittel</span>
+              <span class="cook-time">6 Min</span>
+              <span class="rarity-range">Normal bis Prismatisch</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="recipe-variants">
+          <h4>Rezept-Varianten:</h4>
+          <div class="variant-list">
+            <div class="variant-item normal">
+              <strong>Normales Rezept:</strong>
+              <span>1x Banane + 1x Pfeffer</span>
+            </div>
+            <div class="variant-item legendary">
+              <strong>Legendäres Rezept:</strong>
+              <span>1x Pfeffer + 1x Mais</span>
+            </div>
+            <div class="variant-item prismatic">
+              <strong>Prismatisches Rezept:</strong>
+              <span>1x Mais + 4x Knochenblüte</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pie Recipe -->
+      <div class="recipe-guide-card">
+        <div class="recipe-guide-header">
+          <div class="recipe-icon">🥧</div>
+          <div class="recipe-info">
+            <h3>Kuchen (Pie)</h3>
+            <div class="recipe-meta">
+              <span class="difficulty medium">Mittel</span>
+              <span class="cook-time">7 Min</span>
+              <span class="rarity-range">Normal bis Prismatisch</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="recipe-variants">
+          <h4>Rezept-Varianten:</h4>
+          <div class="variant-list">
+            <div class="variant-item normal">
+              <strong>Normales Rezept:</strong>
+              <span>1x Mais + 1x Kürbis</span>
+            </div>
+            <div class="variant-item mythical">
+              <strong>Mythisches Rezept:</strong>
+              <span>1x Apfel + 1x Kürbis</span>
+            </div>
+            <div class="variant-item prismatic">
+              <strong>Prismatisches Rezept:</strong>
+              <span>1x Kürbis + 4x Knochenblüte</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sandwich Recipe -->
+      <div class="recipe-guide-card">
+        <div class="recipe-guide-header">
+          <div class="recipe-icon">🥪</div>
+          <div class="recipe-info">
+            <h3>Sandwich</h3>
+            <div class="recipe-meta">
+              <span class="difficulty medium">Mittel</span>
+              <span class="cook-time">6 Min</span>
+              <span class="rarity-range">Normal bis Prismatisch</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="recipe-variants">
+          <h4>Rezept-Varianten:</h4>
+          <div class="variant-list">
+            <div class="variant-item normal">
+              <strong>Normales Rezept:</strong>
+              <span>2x Tomate + 1x Mais</span>
+            </div>
+            <div class="variant-item legendary">
+              <strong>Legendäres Rezept:</strong>
+              <span>1x Kakao + 1x Tomate + 1x Mais</span>
+            </div>
+            <div class="variant-item prismatic">
+              <strong>Prismatisches Rezept:</strong>
+              <span>1x Tomate + 1x Banane + 3x Knochenblüte</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Donut Recipe -->
+      <div class="recipe-guide-card">
+        <div class="recipe-guide-header">
+          <div class="recipe-icon">🍩</div>
+          <div class="recipe-info">
+            <h3>Donut</h3>
+            <div class="recipe-meta">
+              <span class="difficulty hard">Schwer</span>
+              <span class="cook-time">9 Min</span>
+              <span class="rarity-range">Ungewöhnlich bis Prismatisch</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="recipe-variants">
+          <h4>Rezept-Varianten:</h4>
+          <div class="variant-list">
+            <div class="variant-item uncommon">
+              <strong>Ungewöhnliches Rezept:</strong>
+              <span>1x Mais + 1x Heidelbeere + 1x Erdbeere</span>
+            </div>
+            <div class="variant-item legendary">
+              <strong>Legendäres Rezept:</strong>
+              <span>1x Blutbanane + 1x Mondmelone</span>
+            </div>
+            <div class="variant-item prismatic">
+              <strong>Prismatisches Rezept:</strong>
+              <span>1x Zuckerglasur + 4x Knochenblüte</span>
+            </div>
+          </div>
+          <div class="recipe-tip">
+            <strong>💡 Tipp:</strong> Donut ist eines der schwierigsten Rezepte mit der längsten Kochzeit (9 Minuten).
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Recipe Index -->
+      <div class="recipe-index">
+        <h3>📚 Schnelles Rezept-Verzeichnis</h3>
+        <div class="recipe-index-grid">
+          <div class="index-item">
+            <span class="index-icon">🍔</span>
+            <div class="index-info">
+              <strong>Burger</strong>
+              <span>10 Min • Schwer</span>
+            </div>
+          </div>
+          <div class="index-item">
+            <span class="index-icon">🍦</span>
+            <div class="index-info">
+              <strong>Eis</strong>
+              <span>5 Min • Einfach</span>
+            </div>
+          </div>
+          <div class="index-item">
+            <span class="index-icon">🍣</span>
+            <div class="index-info">
+              <strong>Sushi</strong>
+              <span>7 Min • Mittel</span>
+            </div>
+          </div>
+          <div class="index-item">
+            <span class="index-icon">🎂</span>
+            <div class="index-info">
+              <strong>Kuchen</strong>
+              <span>8 Min • Schwer</span>
+            </div>
+          </div>
+          <div class="index-item">
+            <span class="index-icon">🍕</span>
+            <div class="index-info">
+              <strong>Pizza</strong>
+              <span>7 Min • Mittel</span>
+            </div>
+          </div>
+          <div class="index-item">
+            <span class="index-icon">🥗</span>
+            <div class="index-info">
+              <strong>Salat</strong>
+              <span>5 Min • Einfach</span>
+            </div>
+          </div>
+          <div class="index-item">
+            <span class="index-icon">🌭</span>
+            <div class="index-info">
+              <strong>Hot Dog</strong>
+              <span>6 Min • Mittel</span>
+            </div>
+          </div>
+          <div class="index-item">
+            <span class="index-icon">🥧</span>
+            <div class="index-info">
+              <strong>Pie</strong>
+              <span>7 Min • Mittel</span>
+            </div>
+          </div>
+          <div class="index-item">
+            <span class="index-icon">🥪</span>
+            <div class="index-info">
+              <strong>Sandwich</strong>
+              <span>6 Min • Mittel</span>
+            </div>
+          </div>
+          <div class="index-item">
+            <span class="index-icon">🧇</span>
+            <div class="index-info">
+              <strong>Waffel</strong>
+              <span>6 Min • Mittel</span>
+            </div>
+          </div>
+          <div class="index-item">
+            <span class="index-icon">🍩</span>
+            <div class="index-info">
+              <strong>Donut</strong>
+              <span>9 Min • Schwer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chris P Orders Section -->
+    <section id="chris-orders" class="chris-orders-section">
+      <h2 class="section-title">🐷 Chris P.s Tägliche Bestellungen</h2>
+      <p class="section-description">Füttern Sie Chris P. mit den richtigen Gerichten, um bessere Belohnungen zu erhalten!</p>
+      
+      <div class="orders-container">
+        <div class="current-order">
+          <h3>Jetzt - 12:00 Uhr</h3>
+          <div class="order-item featured">
+            <div class="order-icon">🍕</div>
+            <div class="order-info">
+              <h4>Pizza</h4>
+              <span class="reward-multiplier">2x Belohnungen</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="upcoming-orders">
+          <h3>Kommende Bestellungen</h3>
+          <div class="order-schedule">
+            <div class="order-item">
+              <div class="time-slot">12:00 - 18:00</div>
+              <div class="order-icon">🍣</div>
+              <div class="order-info">
+                <h4>Sushi</h4>
+                <span class="special-reward">Mochi-Maus Haustier</span>
+              </div>
+            </div>
+            <div class="order-item">
+              <div class="time-slot">18:00 - 00:00</div>
+              <div class="order-icon">🎂</div>
+              <div class="order-info">
+                <h4>Kuchen</h4>
+                <span class="special-reward">Gourmet-Ei</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rewards Section -->
+    <section id="rewards" class="rewards-section">
+      <h2 class="section-title">🎁 Alle Kochbelohnungen in Grow a Garden</h2>
+      <p class="section-description">Hier ist eine Liste aller Chris P.s Kochbelohnungen, die Sie in Grow a Garden erhalten können:</p>
+      
+      <div class="rewards-grid">
+        <div class="reward-category">
+          <h3 class="category-title common">Gewöhnlich</h3>
+          <div class="reward-items">
+            <div class="reward-item">💰 Shekels</div>
+            <div class="reward-item">🚿 5x Gießkanne</div>
+            <div class="reward-item">🔥 Mutationsspray Verbrannt</div>
+            <div class="reward-item">🍴 Gabel-Zaun</div>
+          </div>
+        </div>
+
+        <div class="reward-category">
+          <h3 class="category-title uncommon">Ungewöhnlich</h3>
+          <div class="reward-items">
+            <div class="reward-item">📦 Lebensmittelkiste</div>
+            <div class="reward-item">🔧 Rückgewinner</div>
+            <div class="reward-item">🌽 3x Mais-Samen</div>
+            <div class="reward-item">💧 Erweiterte Sprinkleranlage</div>
+          </div>
+        </div>
+
+        <div class="reward-category">
+          <h3 class="category-title rare">Selten</h3>
+          <div class="reward-items">
+            <div class="reward-item">🎁 Gourmet-Samenpaket</div>
+            <div class="reward-item">🥬 Artischocke</div>
+          </div>
+        </div>
+
+        <div class="reward-category">
+          <h3 class="category-title legendary">Legendär</h3>
+          <div class="reward-items">
+            <div class="reward-item">🥚 Gourmet-Ei</div>
+            <div class="reward-item">🧸 2x Kleines Spielzeug</div>
+            <div class="reward-item">🍯 2x Mutationsspray Honigglasiert</div>
+          </div>
+        </div>
+
+        <div class="reward-category">
+          <h3 class="category-title mythical">Mythisch</h3>
+          <div class="reward-items">
+            <div class="reward-item">🥨 Brezel-Wagen</div>
+            <div class="reward-item">🎮 Mittleres Spielzeug</div>
+            <div class="reward-item">🎁 2x Gourmet-Samenpaket</div>
+          </div>
+        </div>
+
+        <div class="reward-category">
+          <h3 class="category-title divine">Göttlich</h3>
+          <div class="reward-items">
+            <div class="reward-item">🍳 3x Mutationsspray Gebraten</div>
+            <div class="reward-item">💎 Haustier-Scherbe Gebraten</div>
+            <div class="reward-item">🐭 Mochi-Maus</div>
+          </div>
+        </div>
+
+        <div class="reward-category">
+          <h3 class="category-title prismatic">Prismatisch</h3>
+          <div class="reward-items">
+            <div class="reward-item">🌮 Taco-Farn</div>
+            <div class="reward-item">🎁 4x Gourmet-Samenpaket</div>
+            <div class="reward-item">🥚 3x Gourmet-Ei</div>
+            <div class="reward-item">🥞 Pfannkuchen-Stapel</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    </section>
   </main>
 
   <!-- Footer -->
   <footer class="footer">
     <div class="footer-content">
-      <img src="assets/images/logo.svg" alt="GAG Recipes" class="footer-logo">
+      <img src="logo.svg" alt="GAG Recipes" class="footer-logo">
       
               <div class="footer-links">
           <a href="privacy-policy.html" class="footer-link">Datenschutzrichtlinie</a>
@@ -791,6 +2289,123 @@
             behavior: 'smooth',
             block: 'start'
           });
+        }
+      });
+    });
+
+    // Recipe filtering functionality
+    class GAGRecipeFilter {
+      constructor() {
+        this.currentFilter = 'all';
+        this.init();
+      }
+
+      init() {
+        this.bindEvents();
+      }
+
+      bindEvents() {
+        // Filter buttons
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+          btn.addEventListener('click', (e) => {
+            e.preventDefault();
+            this.setFilter(e.target.dataset.filter);
+          });
+        });
+      }
+
+      setFilter(filter) {
+        this.currentFilter = filter;
+        
+        // Update active button
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+          btn.classList.remove('active');
+        });
+        const activeBtn = document.querySelector(`[data-filter="${filter}"]`);
+        if (activeBtn) {
+          activeBtn.classList.add('active');
+        }
+
+        // Filter recipe cards
+        this.filterRecipeCards();
+        this.updateCount();
+      }
+
+      filterRecipeCards() {
+        const recipeCards = document.querySelectorAll('.recipe-guide-card');
+        let visibleCount = 0;
+
+        recipeCards.forEach(card => {
+          const shouldShow = this.shouldShowCard(card);
+          card.style.display = shouldShow ? 'block' : 'none';
+          if (shouldShow) visibleCount++;
+        });
+
+        return visibleCount;
+      }
+
+      shouldShowCard(card) {
+        if (this.currentFilter === 'all') return true;
+
+        // Get cooking time from the card
+        const timeElement = card.querySelector('.cook-time');
+        if (!timeElement) return true;
+
+        const timeText = timeElement.textContent;
+        const cookingTime = parseInt(timeText);
+
+        switch (this.currentFilter) {
+          case 'easy':
+            return cookingTime < 5;
+          case 'medium':
+            return cookingTime >= 5 && cookingTime <= 7;
+          case 'hard':
+            return cookingTime > 7;
+          default:
+            return true;
+        }
+      }
+
+      updateCount() {
+        const countElement = document.querySelector('.recipe-count');
+        if (countElement) {
+          const visibleCards = document.querySelectorAll('.recipe-guide-card[style*="display: block"], .recipe-guide-card:not([style*="display: none"])').length;
+          countElement.textContent = `${visibleCards} Rezepte werden angezeigt`;
+        }
+      }
+    }
+
+    // Initialize filter when DOM is loaded
+    document.addEventListener('DOMContentLoaded', () => {
+      new GAGRecipeFilter();
+    });
+
+    // FAQ functionality
+    document.querySelectorAll('.faq-question').forEach(button => {
+      button.addEventListener('click', () => {
+        const isExpanded = button.getAttribute('aria-expanded') === 'true';
+        const answer = button.nextElementSibling;
+        
+        // Close all other FAQ items
+        document.querySelectorAll('.faq-question').forEach(otherButton => {
+          if (otherButton !== button) {
+            otherButton.setAttribute('aria-expanded', 'false');
+            const otherAnswer = otherButton.nextElementSibling;
+            if (otherAnswer) {
+              otherAnswer.classList.remove('active');
+            }
+          }
+        });
+        
+        // Toggle current FAQ item
+        button.setAttribute('aria-expanded', !isExpanded);
+        
+        if (answer) {
+          if (!isExpanded) {
+            answer.classList.add('active');
+          } else {
+            answer.classList.remove('active');
+          }
         }
       });
     });

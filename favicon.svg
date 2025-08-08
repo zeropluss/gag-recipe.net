@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="32" height="32" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+  <!-- 圆形背景 -->
+  <circle cx="16" cy="16" r="16" fill="#2d5a27"/>
+  
+  <!-- 胡萝卜简化版 -->
+  <g transform="translate(8, 10)">
+    <ellipse cx="2" cy="3" rx="1.5" ry="2.5" fill="#ff8c42"/>
+    <path d="M2 0.5 Q1 -1 2.5 -1.5 Q4 -1 3.5 0.5" fill="#4a7c59"/>
+  </g>
+  
+  <!-- 烹饪锅简化版 -->
+  <g transform="translate(18, 9)">
+    <rect x="0" y="2" width="6" height="4" rx="0.5" fill="#4a7c59"/>
+    <ellipse cx="3" cy="2" rx="3.5" ry="1.5" fill="#5cb85c"/>
+    <ellipse cx="3" cy="1" rx="0.5" ry="0.3" fill="#4a7c59"/>
+  </g>
+  
+  <!-- GAG文字简化 -->
+  <text x="16" y="22" font-family="Arial Black, sans-serif" font-size="6" font-weight="900" text-anchor="middle" fill="#5cb85c">GAG</text>
+  <text x="16" y="28" font-family="Arial, sans-serif" font-size="3.5" font-weight="600" text-anchor="middle" fill="#4a7c59">Recipe</text>
+</svg>

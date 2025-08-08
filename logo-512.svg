@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- 圆形背景 -->
+  <circle cx="256" cy="256" r="256" fill="#2d5a27"/>
+  
+  <!-- 内圆装饰 -->
+  <circle cx="256" cy="256" r="230" fill="#4a7c59" stroke="#2d5a27" stroke-width="4"/>
+  
+  <!-- 胡萝卜 -->
+  <g transform="translate(165, 192)">
+    <!-- 胡萝卜主体 -->
+    <ellipse cx="40" cy="54" rx="32" ry="48" fill="#ff8c42"/>
+    <!-- 胡萝卜纹理 -->
+    <path d="M21 40 L59 40" stroke="#d4661f" stroke-width="4" stroke-linecap="round"/>
+    <path d="M16 54 L64 54" stroke="#d4661f" stroke-width="4" stroke-linecap="round"/>
+    <path d="M21 68 L59 68" stroke="#d4661f" stroke-width="4" stroke-linecap="round"/>
+    
+    <!-- 胡萝卜叶子 -->
+    <g transform="translate(40, 5)">
+      <path d="M-21 0 Q-27 -21 -13 -32 Q0 -21 5 -32 Q21 -21 13 0" fill="#4a7c59"/>
+      <path d="M-8 0 Q-13 -16 0 -27 Q8 -16 16 -27 Q21 -16 8 0" fill="#5cb85c"/>
+    </g>
+  </g>
+  
+  <!-- 烹饪锅 -->
+  <g transform="translate(280, 178)">
+    <!-- 锅身 -->
+    <rect x="0" y="27" width="94" height="67" rx="8" fill="#4a7c59"/>
+    <!-- 锅盖 -->
+    <ellipse cx="47" cy="27" rx="53" ry="21" fill="#5cb85c"/>
+    <!-- 锅盖装饰线 -->
+    <ellipse cx="47" cy="27" rx="48" ry="16" fill="none" stroke="#4a7c59" stroke-width="3"/>
+    <!-- 锅盖把手 -->
+    <ellipse cx="47" cy="13" rx="8" ry="5" fill="#4a7c59"/>
+    <!-- 锅把手 -->
+    <path d="M94 54 Q112 48 112 67 Q112 80 101 75" fill="none" stroke="#4a7c59" stroke-width="8" stroke-linecap="round"/>
+    <!-- 蒸汽 -->
+    <g opacity="0.6">
+      <path d="M32 5 Q37 -5 43 5" fill="none" stroke="#e8f5e8" stroke-width="5" stroke-linecap="round"/>
+      <path d="M53 3 Q59 -8 64 3" fill="none" stroke="#e8f5e8" stroke-width="5" stroke-linecap="round"/>
+    </g>
+  </g>
+  
+  <!-- GAG文字 -->
+  <text x="256" y="335" font-family="Arial Black, sans-serif" font-size="70" font-weight="900" text-anchor="middle" fill="#5cb85c">GAG</text>
+  
+  <!-- Recipe文字 -->
+  <text x="256" y="395" font-family="Arial, sans-serif" font-size="42" font-weight="600" text-anchor="middle" fill="#4a7c59">Recipe</text>
+  
+  <!-- 装饰性小点 -->
+  <circle cx="128" cy="128" r="5" fill="#5cb85c" opacity="0.7"/>
+  <circle cx="384" cy="115" r="4" fill="#ff8c42" opacity="0.8"/>
+  <circle cx="115" cy="384" r="4" fill="#4a7c59" opacity="0.6"/>
+  <circle cx="397" cy="397" r="5" fill="#5cb85c" opacity="0.7"/>
+</svg>

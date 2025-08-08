@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GAG Wertliste | Vollständige Preisliste für Grow a Garden</title>
+  <meta name="description" content="Umfassende Wertliste aller Items in Grow a Garden (GAG). Preise, Seltenheiten und Werte aller Zutaten, Rezepte und Belohnungen auf Deutsch.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZVG4Q4X0SH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-ZVG4Q4X0SH');
+  </script>
+
+  <!-- Plausible Analytics -->
+  <script defer data-domain="gag-recipe.net" src="https://click.pageview.click/js/script.js"></script>
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="main.css">
+  
+  <style>
+    :root {
+      --color-bg: #FFFFFF;
+      --color-card: #F8F9FA;
+      --color-border: #E9ECEF;
+      --color-text: #212529;
+      --color-subtext: #6C757D;
+      --color-muted: #ADB5BD;
+      --color-accent: #C45A3A;
+      --color-accent-light: #D9A144;
+      --color-success: #28a745;
+      --color-warning: #ffc107;
+      --color-danger: #dc3545;
+      --color-info: #17a2b8;
+      --border-radius: 12px;
+      --shadow-card: 0 4px 20px rgba(196, 90, 58, 0.15);
+      --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', 'Noto Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.6;
+      color: var(--color-text);
+      background: var(--color-bg);
+      font-size: 16px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      color: var(--color-accent);
+      text-decoration: none;
+      font-weight: 500;
+      margin-bottom: 2rem;
+      padding: 0.75rem 1.5rem;
+      background: var(--color-card);
+      border-radius: var(--border-radius);
+      transition: var(--transition);
+      border: 1px solid var(--color-border);
+    }
+
+    .back-link:hover {
+      background: var(--color-accent);
+      color: white;
+      transform: translateX(-3px);
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 4rem;
+      padding: 3rem 0;
+      background: linear-gradient(135deg, var(--color-card), var(--color-bg));
+      border-radius: var(--border-radius);
+      border: 1px solid var(--color-border);
+    }
+
+    .header h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--color-accent);
+      margin-bottom: 1rem;
+      line-height: 1.2;
+    }
+
+    .header p {
+      font-size: 1.1rem;
+      color: var(--color-subtext);
+      max-width: 800px;
+      margin: 0 auto;
+      line-height: 1.7;
+    }
+
+    .section {
+      margin-bottom: 4rem;
+      background: var(--color-card);
+      padding: 3rem;
+      border-radius: var(--border-radius);
+      box-shadow: var(--shadow-card);
+      border: 1px solid var(--color-border);
+    }
+
+    .section-title {
+      font-size: 2rem;
+      font-weight: 600;
+      color: var(--color-accent);
+      margin-bottom: 1.5rem;
+      text-align: center;
+    }
+
+    .value-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 2rem;
+      background: var(--color-bg);
+      border-radius: var(--border-radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+    }
+
+    .value-table th,
+    .value-table td {
+      padding: 1rem;
+      text-align: left;
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .value-table th {
+      background: var(--color-accent);
+      color: white;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .value-table tbody tr {
+      transition: var(--transition);
+    }
+
+    .value-table tbody tr:hover {
+      background: rgba(196, 90, 58, 0.05);
+      transform: translateX(4px);
+    }
+
+    .item-name {
+      font-weight: 500;
+      color: var(--color-text);
+    }
+
+    .item-icon {
+      font-size: 1.5rem;
+      margin-right: 0.5rem;
+    }
+
+    .rarity-badge {
+      padding: 0.3rem 0.6rem;
+      border-radius: 15px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+
+    .rarity-common {
+      background: #6c757d;
+      color: white;
+    }
+
+    .rarity-uncommon {
+      background: #28a745;
+      color: white;
+    }
+
+    .rarity-rare {
+      background: #007bff;
+      color: white;
+    }
+
+    .rarity-legendary {
+      background: #ffc107;
+      color: #212529;
+    }
+
+    .rarity-mythical {
+      background: #dc3545;
+      color: white;
+    }
+
+    .rarity-divine {
+      background: #6610f2;
+      color: white;
+    }
+
+    .rarity-prismatic {
+      background: linear-gradient(45deg, #ff0096, #00ccff);
+      color: white;
+    }
+
+    .price-value {
+      font-weight: 600;
+      color: var(--color-success);
+    }
+
+    .category-section {
+      margin-bottom: 3rem;
+    }
+
+    .category-title {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: var(--color-accent);
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--color-accent);
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 1rem;
+      }
+
+      .header h1 {
+        font-size: 2rem;
+      }
+
+      .section {
+        padding: 2rem;
+      }
+
+      .value-table {
+        font-size: 0.9rem;
+      }
+
+      .value-table th,
+      .value-table td {
+        padding: 0.75rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .header h1 {
+        font-size: 1.75rem;
+      }
+
+      .section-title {
+        font-size: 1.5rem;
+      }
+
+      .value-table {
+        font-size: 0.8rem;
+      }
+
+      .value-table th,
+      .value-table td {
+        padding: 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a href="index.html" class="back-link">
+      ← Zurück zur Startseite
+    </a>
+
+    <header class="header">
+      <h1>GAG Wertliste</h1>
+      <p>Vollständige Preisliste aller Items in <strong>Grow a Garden</strong>. Hier findest du aktuelle Werte, Seltenheiten und Preise aller Zutaten, Rezepte und Belohnungen.</p>
+    </header>
+
+    <!-- Zutaten Werte -->
+    <section class="section">
+      <h2 class="section-title">🥕 Zutaten & Pflanzen</h2>
+      
+      <div class="category-section">
+        <h3 class="category-title">Grundzutaten</h3>
+        <table class="value-table">
+          <thead>
+            <tr>
+              <th>Item</th>
+              <th>Seltenheit</th>
+              <th>Grundwert</th>
+              <th>Verkaufspreis</th>
+              <th>Verwendung</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="item-icon">🌽</span><span class="item-name">Mais</span></td>
+              <td><span class="rarity-badge rarity-common">Gewöhnlich</span></td>
+              <td class="price-value">10 Shekels</td>
+              <td class="price-value">15 Shekels</td>
+              <td>Basis für viele Rezepte</td>
+            </tr>
+            <tr>
+              <td><span class="item-icon">🍅</span><span class="item-name">Tomate</span></td>
+              <td><span class="rarity-badge rarity-common">Gewöhnlich</span></td>
+              <td class="price-value">8 Shekels</td>
+              <td class="price-value">12 Shekels</td>
+              <td>Salat, Burger, Pizza</td>
+            </tr>
+            <tr>
+              <td><span class="item-icon">🌶️</span><span class="item-name">Pfeffer</span></td>
+              <td><span class="rarity-badge rarity-uncommon">Ungewöhnlich</span></td>
+              <td class="price-value">25 Shekels</td>
+              <td class="price-value">40 Shekels</td>
+              <td>Burger, Hot Dog, Pizza</td>
+            </tr>
+            <tr>
+              <td><span class="item-icon">🥕</span><span class="item-name">Karotte</span></td>
+              <td><span class="rarity-badge rarity-common">Gewöhnlich</span></td>
+              <td class="price-value">12 Shekels</td>
+              <td class="price-value">18 Shekels</td>
+              <td>Salat, Suppen</td>
+            </tr>
+            <tr>
+              <td><span class="item-icon">🍓</span><span class="item-name">Erdbeere</span></td>
+              <td><span class="rarity-badge rarity-uncommon">Ungewöhnlich</span></td>
+              <td class="price-value">20 Shekels</td>
+              <td class="price-value">30 Shekels</td>
+              <td>Kuchen, Eis, Waffel</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="category-section">
+        <h3 class="category-title">Seltene Zutaten</h3>
+        <table class="value-table">
+          <thead>
+            <tr>
+              <th>Item</th>
+              <th>Seltenheit</th>
+              <th>Grundwert</th>
+              <th>Verkaufspreis</th>
+              <th>Verwendung</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="item-icon">🌸</span><span class="item-name">Knochenblüte</span></td>
+              <td><span class="rarity-badge rarity-divine">Göttlich</span></td>
+              <td class="price-value">500 Shekels</td>
+              <td class="price-value">750 Shekels</td>
+              <td>Prismatische Rezepte</td>
+            </tr>
+            <tr>
+              <td><span class="item-icon">🍎</span><span class="item-name">Zuckerapfel</span></td>
+              <td><span class="rarity-badge rarity-mythical">Mythisch</span></td>
+              <td class="price-value">200 Shekels</td>
+              <td class="price-value">300 Shekels</td>
+              <td>Hochwertige Desserts</td>
+            </tr>
+            <tr>
+              <td><span class="item-icon">🎋</span><span class="item-name">Bambus</span></td>
+              <td><span class="rarity-badge rarity-rare">Selten</span></td>
+              <td class="price-value">75 Shekels</td>
+              <td class="price-value">110 Shekels</td>
+              <td>Sushi (4x benötigt)</td>
+            </tr>
+            <tr>
+              <td><span class="item-icon">🥝</span><span class="item-name">Kiwi</span></td>
+              <td><span class="rarity-badge rarity-legendary">Legendär</span></td>
+              <td class="price-value">150 Shekels</td>
+              <td class="price-value">225 Shekels</td>
+              <td>Legendärer Kuchen</td>
+            </tr>
+            <tr>
+              <td><span class="item-icon">🥥</span><span class="item-name">Kokosnuss</span></td>
+              <td><span class="rarity-badge rarity-rare">Selten</span></td>
+              <td class="price-value">80 Shekels</td>
+              <td class="price-value">120 Shekels</td>
+              <td>Waffel, Pie, Sushi</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Fertige Gerichte -->
+    <section class="section">
+      <h2 class="section-title">🍽️ Fertige Gerichte</h2>
+      
+      <table class="value-table">
+        <thead>
+          <tr>
+            <th>Gericht</th>
+            <th>Kochzeit</th>
+            <th>Mindestseltenheit</th>
+            <th>Geschätzter Wert</th>
+            <th>Chris P. Belohnung</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="item-icon">🍔</span><span class="item-name">Burger</span></td>
+            <td>10 Min</td>
+            <td><span class="rarity-badge rarity-legendary">Legendär</span></td>
+            <td class="price-value">300-800 Shekels</td>
+            <td>Hoch</td>
+          </tr>
+          <tr>
+            <td><span class="item-icon">🍣</span><span class="item-name">Sushi</span></td>
+            <td>7 Min</td>
+            <td><span class="rarity-badge rarity-common">Normal</span></td>
+            <td class="price-value">200-600 Shekels</td>
+            <td>Mochi-Maus (Spezial)</td>
+          </tr>
+          <tr>
+            <td><span class="item-icon">🎂</span><span class="item-name">Kuchen</span></td>
+            <td>8 Min</td>
+            <td><span class="rarity-badge rarity-uncommon">Ungewöhnlich</span></td>
+            <td class="price-value">250-700 Shekels</td>
+            <td>Gourmet-Ei</td>
+          </tr>
+          <tr>
+            <td><span class="item-icon">🍕</span><span class="item-name">Pizza</span></td>
+            <td>7 Min</td>
+            <td><span class="rarity-badge rarity-rare">Selten</span></td>
+            <td class="price-value">200-650 Shekels</td>
+            <td>2x Belohnung</td>
+          </tr>
+          <tr>
+            <td><span class="item-icon">🍦</span><span class="item-name">Eis</span></td>
+            <td>5 Min</td>
+            <td><span class="rarity-badge rarity-uncommon">Ungewöhnlich</span></td>
+            <td class="price-value">100-400 Shekels</td>
+            <td>Schnell & Einfach</td>
+          </tr>
+          <tr>
+            <td><span class="item-icon">🥗</span><span class="item-name">Salat</span></td>
+            <td>5 Min</td>
+            <td><span class="rarity-badge rarity-uncommon">Ungewöhnlich</span></td>
+            <td class="price-value">80-350 Shekels</td>
+            <td>Anfängerfreundlich</td>
+          </tr>
+          <tr>
+            <td><span class="item-icon">🌭</span><span class="item-name">Hot Dog</span></td>
+            <td>6 Min</td>
+            <td><span class="rarity-badge rarity-common">Normal</span></td>
+            <td class="price-value">120-450 Shekels</td>
+            <td>Mittel</td>
+          </tr>
+          <tr>
+            <td><span class="item-icon">🥧</span><span class="item-name">Pie</span></td>
+            <td>7 Min</td>
+            <td><span class="rarity-badge rarity-common">Normal</span></td>
+            <td class="price-value">150-500 Shekels</td>
+            <td>Mittel</td>
+          </tr>
+          <tr>
+            <td><span class="item-icon">🥪</span><span class="item-name">Sandwich</span></td>
+            <td>6 Min</td>
+            <td><span class="rarity-badge rarity-common">Normal</span></td>
+            <td class="price-value">110-400 Shekels</td>
+            <td>Mittel</td>
+          </tr>
+          <tr>
+            <td><span class="item-icon">🧇</span><span class="item-name">Waffel</span></td>
+            <td>6 Min</td>
+            <td><span class="rarity-badge rarity-common">Normal</span></td>
+            <td class="price-value">130-480 Shekels</td>
+            <td>Mittel</td>
+          </tr>
+          <tr>
+            <td><span class="item-icon">🍩</span><span class="item-name">Donut</span></td>
+            <td>9 Min</td>
+            <td><span class="rarity-badge rarity-uncommon">Ungewöhnlich</span></td>
+            <td class="price-value">300-750 Shekels</td>
+            <td>Hoch (Zeitaufwändig)</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Belohnungen -->
+    <section class="section">
+      <h2 class="section-title">🎁 Chris P. Belohnungen</h2>
+      
+      <table class="value-table">
+        <thead>
+          <tr>
+            <th>Belohnung</th>
+            <th>Seltenheit</th>
+            <th>Geschätzter Wert</th>
+            <th>Beschreibung</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="item-icon">💰</span><span class="item-name">Shekels</span></td>
+            <td><span class="rarity-badge rarity-common">Gewöhnlich</span></td>
+            <td class="price-value">50-200</td>
+            <td>Standardwährung</td>
+          </tr>
+          <tr>
+            <td><span class="item-icon">🎁</span><span class="item-name">Gourmet-Samenpaket</span></td>
+            <td><span class="rarity-badge rarity-rare">Selten</span></td>
+            <td class="price-value">500-1000</td>
+            <td>Premium-Samen</td>
+          </tr>
+          <tr>
+            <td><span class="item-icon">🥚</span><span class="item-name">Gourmet-Ei</span></td>
+            <td><span class="rarity-badge rarity-legendary">Legendär</span></td>
+            <td class="price-value">1000-2000</td>
+            <td>Hochwertiges Haustier-Ei</td>
+          </tr>
+          <tr>
+            <td><span class="item-icon">🐭</span><span class="item-name">Mochi-Maus</span></td>
+            <td><span class="rarity-badge rarity-divine">Göttlich</span></td>
+            <td class="price-value">5000+</td>
+            <td>Exklusives Haustier</td>
+          </tr>
+          <tr>
+            <td><span class="item-icon">🌮</span><span class="item-name">Taco-Farn</span></td>
+            <td><span class="rarity-badge rarity-prismatic">Prismatisch</span></td>
+            <td class="price-value">10000+</td>
+            <td>Ultimative Pflanze</td>
+          </tr>
+          <tr>
+            <td><span class="item-icon">🥞</span><span class="item-name">Pfannkuchen-Stapel</span></td>
+            <td><span class="rarity-badge rarity-prismatic">Prismatisch</span></td>
+            <td class="price-value">8000+</td>
+            <td>Dekoratives Item</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Tipps -->
+    <section class="section">
+      <h2 class="section-title">💡 Wert-Optimierung Tipps</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem;">
+        <div style="background: var(--color-bg); padding: 2rem; border-radius: var(--border-radius); border: 1px solid var(--color-border);">
+          <h3 style="color: var(--color-accent); margin-bottom: 1rem;">🌱 Große Pflanzen nutzen</h3>
+          <p style="color: var(--color-subtext);">Riesige oder mutierte Pflanzen erhöhen den Wert Ihrer Gerichte erheblich.</p>
+        </div>
+        <div style="background: var(--color-bg); padding: 2rem; border-radius: var(--border-radius); border: 1px solid var(--color-border);">
+          <h3 style="color: var(--color-accent); margin-bottom: 1rem;">⏰ Timing beachten</h3>
+          <p style="color: var(--color-subtext);">Chris P.s Zeitplan befolgen für Bonus-Belohnungen und höhere Werte.</p>
+        </div>
+        <div style="background: var(--color-bg); padding: 2rem; border-radius: var(--border-radius); border: 1px solid var(--color-border);">
+          <h3 style="color: var(--color-accent); margin-bottom: 1rem;">✨ Prismatisch anstreben</h3>
+          <p style="color: var(--color-subtext);">Investieren Sie in Knochenblüten für die wertvollsten Rezepte.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer style="background:var(--color-card);margin-top:3rem;padding:2rem;text-align:center;border-top:1px solid var(--color-border);">
+    <nav style="display:flex;justify-content:center;gap:2rem;margin-bottom:1rem;flex-wrap:wrap;">
+      <a href="privacy-policy.html" style="color:var(--color-accent);text-decoration:none;">Datenschutzerklärung</a>
+      <a href="terms-of-service.html" style="color:var(--color-accent);text-decoration:none;">Nutzungsbedingungen</a>
+      <a href="permissions.html" style="color:var(--color-accent);text-decoration:none;">Berechtigungen</a>
+      <a href="index.html" style="color:var(--color-accent);text-decoration:none;">Startseite</a>
+    </nav>
+    <p style="color:var(--color-muted);font-size:.9rem;margin:0;">© 2025 GAG-Rezept-Guide. Alle Rechte vorbehalten. | 🔒 Datenschutz</p>
+  </footer>
+</body>
+</html>

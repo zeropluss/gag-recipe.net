@@ -10,14 +10,31 @@
   <meta name="keywords" content="Berechtigungen, Browser-Berechtigungen, Datenzugriff, Sicherheit, Datenschutz, DSGVO, GAG Recipes">
   
   <!-- Favicon und Manifest -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="logo.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon.svg">
   <link rel="manifest" href="/manifest.json">
   
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZVG4Q4X0SH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-ZVG4Q4X0SH');
+  </script>
+
+  <!-- Plausible Analytics -->
+  <script defer data-domain="gag-recipe.net" src="https://click.pageview.click/js/script.js"></script>
   
   <!-- Analytics (DSGVO-konform) -->
   <script defer data-domain="gag-recipe.net" src="https://click.pageview.click/js/script.js"></script>
@@ -41,24 +58,25 @@
   <meta property="og:title" content="Berechtigungen | GAG Recipes Deutschland">
   <meta property="og:description" content="Transparente Informationen über Berechtigungen und Datenschutz bei GAG Recipes Deutschland.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://gag-recipe.net/berechtigungen.html">
+  <meta property="og:url" content="https://gag-recipe.net/permissions.html">
   <meta property="og:locale" content="de_DE">
   
   <style>
     :root {
-      --color-bg: #1a1a1a;
-      --color-card: #2a2a2a;
-      --color-accent: #2980b9;
-      --color-text: #ffffff;
-      --color-subtext: #cccccc;
-      --color-muted: #888888;
-      --color-border: #444444;
-      --color-success: #16a085;
+      --color-bg: #f8f9fa;
+      --color-card: #ffffff;
+      --color-accent: #c45a3a;
+      --color-accent-light: #d9a144;
+      --color-text: #262a2e;
+      --color-subtext: #6f7378;
+      --color-muted: #8a8e93;
+      --color-border: #d4cfc7;
+      --color-success: #27ae60;
       --color-warning: #f39c12;
-      --color-danger: #c0392b;
       --color-info: #3498db;
-      --gradient-title: linear-gradient(135deg, #2980b9, #16a085);
-      --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.3);
+      --color-danger: #e74c3c;
+      --gradient-title: linear-gradient(135deg, #c45a3a, #2e5e3a);
+      --shadow-card: 0 4px 20px rgba(196, 90, 58, 0.15);
       --border-radius: 12px;
       --transition: all 0.3s ease;
     }
@@ -73,37 +91,62 @@
       font-family: 'Inter', 'Roboto', sans-serif;
       background: var(--color-bg);
       color: var(--color-text);
-      line-height: 1.6;
-    }
-
-    .container {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 2rem;
+      line-height: 1.7;
     }
 
     .header {
-      text-align: center;
-      margin-bottom: 3rem;
+      background: var(--color-card);
+      padding: 2rem 0;
+      box-shadow: var(--shadow-card);
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      background: var(--gradient-title);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      text-decoration: none;
     }
 
     .back-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
       color: var(--color-accent);
       text-decoration: none;
-      margin-bottom: 2rem;
       font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
       transition: var(--transition);
     }
 
     .back-link:hover {
-      color: var(--color-text);
-      transform: translateX(-2px);
+      color: var(--color-accent-light);
+      transform: translateX(-3px);
     }
 
-    h1 {
+    .main-container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 3rem 2rem;
+    }
+
+    .page-header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .page-title {
       font-size: 2.5rem;
       font-weight: 700;
       background: var(--gradient-title);
@@ -113,71 +156,116 @@
       margin-bottom: 1rem;
     }
 
-    .last-updated {
-      color: var(--color-muted);
-      font-size: 0.9rem;
-      margin-bottom: 2rem;
+    .page-subtitle {
+      font-size: 1.2rem;
+      color: var(--color-subtext);
+      max-width: 700px;
+      margin: 0 auto;
     }
 
-    .content {
+    .security-badge {
+      background: linear-gradient(135deg, rgba(39, 174, 96, 0.1), rgba(52, 152, 219, 0.1));
+      border: 2px solid var(--color-success);
+      border-radius: var(--border-radius);
+      padding: 2rem;
+      margin-bottom: 2rem;
+      text-align: center;
+    }
+
+    .security-badge h3 {
+      color: var(--color-success);
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .security-badge p {
+      font-size: 1.1rem;
+      color: var(--color-text);
+      margin: 0;
+    }
+
+    .content-section {
       background: var(--color-card);
-      padding: 2.5rem;
+      padding: 2rem;
       border-radius: var(--border-radius);
       box-shadow: var(--shadow-card);
       margin-bottom: 2rem;
-      border: 1px solid var(--color-border);
     }
 
-    h2 {
+    .section-title {
+      font-size: 1.6rem;
+      font-weight: 600;
       color: var(--color-accent);
-      font-size: 1.8rem;
-      margin: 2rem 0 1rem 0;
+      margin-bottom: 1.5rem;
       padding-bottom: 0.5rem;
-      border-bottom: 2px solid var(--color-accent);
+      border-bottom: 2px solid var(--color-border);
       display: flex;
       align-items: center;
       gap: 0.5rem;
     }
 
-    h2:first-child {
-      margin-top: 0;
-    }
-
-    h3 {
-      color: var(--color-text);
+    .section-content h3 {
       font-size: 1.3rem;
-      margin: 1.5rem 0 0.75rem 0;
       font-weight: 600;
+      color: var(--color-text);
+      margin: 1.5rem 0 1rem 0;
     }
 
-    p {
+    .section-content h4 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--color-accent);
+      margin: 1rem 0 0.5rem 0;
+    }
+
+    .section-content p {
       margin-bottom: 1rem;
-      color: var(--color-subtext);
+      color: var(--color-text);
     }
 
-    ul, ol {
-      margin: 1rem 0 1rem 2rem;
-      color: var(--color-subtext);
+    .section-content ul, .section-content ol {
+      margin-left: 2rem;
+      margin-bottom: 1rem;
     }
 
-    li {
+    .section-content li {
       margin-bottom: 0.5rem;
+      color: var(--color-text);
+    }
+
+    .permissions-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+      margin: 2rem 0;
     }
 
     .permission-card {
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid var(--color-border);
-      border-radius: var(--border-radius);
+      background: var(--color-bg);
       padding: 1.5rem;
-      margin: 1rem 0;
+      border-radius: var(--border-radius);
+      border: 1px solid var(--color-border);
       transition: var(--transition);
     }
 
     .permission-card:hover {
-      background: rgba(255, 255, 255, 0.06);
-      border-color: var(--color-accent);
-      transform: translateY(-2px);
+      transform: translateY(-3px);
       box-shadow: var(--shadow-card);
+    }
+
+    .permission-card.granted {
+      border-color: var(--color-success);
+      background: linear-gradient(135deg, rgba(39, 174, 96, 0.05), rgba(39, 174, 96, 0.02));
+    }
+
+    .permission-card.not-used {
+      border-color: var(--color-info);
+      background: linear-gradient(135deg, rgba(52, 152, 219, 0.05), rgba(52, 152, 219, 0.02));
+    }
+
+    .permission-card.denied {
+      border-color: var(--color-danger);
+      background: linear-gradient(135deg, rgba(231, 76, 60, 0.05), rgba(231, 76, 60, 0.02));
     }
 
     .permission-header {
@@ -189,606 +277,541 @@
 
     .permission-icon {
       font-size: 2rem;
-      width: 60px;
-      text-align: center;
     }
 
     .permission-title {
       font-size: 1.2rem;
       font-weight: 600;
       color: var(--color-text);
+      margin: 0;
     }
 
     .permission-status {
+      font-size: 0.9rem;
+      font-weight: 500;
       padding: 0.25rem 0.75rem;
       border-radius: 20px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      margin-left: auto;
       text-transform: uppercase;
       letter-spacing: 0.5px;
     }
 
-    .status-required {
-      background: rgba(192, 57, 43, 0.2);
-      color: var(--color-danger);
+    .permission-status.granted {
+      background: var(--color-success);
+      color: white;
     }
 
-    .status-optional {
-      background: rgba(243, 156, 18, 0.2);
-      color: var(--color-warning);
+    .permission-status.not-used {
+      background: var(--color-info);
+      color: white;
     }
 
-    .status-none {
-      background: rgba(22, 160, 133, 0.2);
+    .permission-status.denied {
+      background: var(--color-danger);
+      color: white;
+    }
+
+    .permission-description {
+      color: var(--color-subtext);
+      margin-bottom: 1rem;
+    }
+
+    .permission-details {
+      font-size: 0.9rem;
+      color: var(--color-muted);
+    }
+
+    .comparison-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 2rem 0;
+      border-radius: var(--border-radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+    }
+
+    .comparison-table th,
+    .comparison-table td {
+      padding: 1rem;
+      text-align: left;
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .comparison-table th {
+      background: var(--color-accent);
+      color: white;
+      font-weight: 600;
+    }
+
+    .comparison-table td {
+      background: var(--color-card);
+    }
+
+    .comparison-table tr:nth-child(even) td {
+      background: var(--color-bg);
+    }
+
+    .status-icon {
+      font-size: 1.2rem;
+      margin-right: 0.5rem;
+    }
+
+    .status-icon.granted {
       color: var(--color-success);
     }
 
-    .status-automatic {
-      background: rgba(52, 152, 219, 0.2);
+    .status-icon.denied {
+      color: var(--color-danger);
+    }
+
+    .status-icon.not-used {
       color: var(--color-info);
     }
 
     .highlight-box {
-      background: rgba(22, 160, 133, 0.1);
-      border-left: 4px solid var(--color-success);
+      background: linear-gradient(135deg, rgba(39, 174, 96, 0.1), rgba(39, 174, 96, 0.05));
+      border: 1px solid var(--color-success);
+      border-radius: var(--border-radius);
       padding: 1.5rem;
       margin: 1.5rem 0;
-      border-radius: 0 8px 8px 0;
     }
 
     .warning-box {
-      background: rgba(243, 156, 18, 0.1);
-      border-left: 4px solid var(--color-warning);
+      background: linear-gradient(135deg, rgba(243, 156, 18, 0.1), rgba(243, 156, 18, 0.05));
+      border: 1px solid var(--color-warning);
+      border-radius: var(--border-radius);
       padding: 1.5rem;
       margin: 1.5rem 0;
-      border-radius: 0 8px 8px 0;
     }
 
     .info-box {
-      background: rgba(52, 152, 219, 0.1);
-      border-left: 4px solid var(--color-info);
+      background: linear-gradient(135deg, rgba(52, 152, 219, 0.1), rgba(52, 152, 219, 0.05));
+      border: 1px solid var(--color-info);
+      border-radius: var(--border-radius);
       padding: 1.5rem;
       margin: 1.5rem 0;
-      border-radius: 0 8px 8px 0;
     }
 
-    .dsgvo-box {
-      background: rgba(41, 128, 185, 0.1);
-      border: 2px solid var(--color-info);
+    .contact-section {
+      background: var(--color-card);
       padding: 2rem;
-      margin: 2rem 0;
       border-radius: var(--border-radius);
+      box-shadow: var(--shadow-card);
+      text-align: center;
     }
 
-    .security-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 1.5rem;
-      margin: 2rem 0;
-    }
-
-    .security-item {
-      background: rgba(22, 160, 133, 0.1);
-      padding: 1.5rem;
-      border-radius: var(--border-radius);
-      border: 1px solid rgba(22, 160, 133, 0.3);
-      transition: var(--transition);
-    }
-
-    .security-item:hover {
-      background: rgba(22, 160, 133, 0.15);
-      transform: translateY(-2px);
-    }
-
-    .security-item h4 {
-      color: var(--color-success);
-      margin-bottom: 0.75rem;
-      font-size: 1.1rem;
-    }
-
-    .faq-item {
-      background: rgba(255, 255, 255, 0.02);
-      border: 1px solid var(--color-border);
-      border-radius: var(--border-radius);
+    .contact-section h3 {
+      color: var(--color-accent);
       margin-bottom: 1rem;
-      overflow: hidden;
     }
 
-    .faq-question {
-      background: none;
-      border: none;
-      color: var(--color-text);
-      padding: 1.5rem;
-      font-size: 1.1rem;
-      font-weight: 600;
-      width: 100%;
-      text-align: left;
-      cursor: pointer;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      transition: var(--transition);
-    }
-
-    .faq-question:hover {
-      background: rgba(41, 128, 185, 0.1);
-    }
-
-    .faq-answer {
-      padding: 0 1.5rem 1.5rem 1.5rem;
+    .contact-details {
       color: var(--color-subtext);
-      display: none;
-    }
-
-    .faq-item.active .faq-answer {
-      display: block;
+      line-height: 1.8;
     }
 
     .footer {
-      text-align: center;
-      padding: 3rem 0;
+      background: var(--color-card);
+      padding: 2rem 0;
       border-top: 1px solid var(--color-border);
       margin-top: 3rem;
+    }
+
+    .footer-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      text-align: center;
     }
 
     .footer-links {
       display: flex;
       justify-content: center;
       gap: 2rem;
-      margin-bottom: 1.5rem;
+      margin-bottom: 1rem;
       flex-wrap: wrap;
     }
 
-    .footer-links a {
-      color: var(--color-accent);
+    .footer-link {
+      color: var(--color-subtext);
       text-decoration: none;
       font-weight: 500;
       transition: var(--transition);
     }
 
-    .footer-links a:hover {
-      color: var(--color-text);
+    .footer-link:hover {
+      color: var(--color-accent);
     }
 
-    .contact-info {
-      background: rgba(41, 128, 185, 0.1);
-      border: 1px solid var(--color-info);
-      border-radius: var(--border-radius);
-      padding: 2rem;
-      margin: 2rem 0;
-      text-align: center;
-    }
-
-    .contact-info h4 {
-      color: var(--color-info);
-      margin-bottom: 1rem;
+    .copyright {
+      color: var(--color-muted);
+      font-size: 0.9rem;
     }
 
     @media (max-width: 768px) {
-      .container {
-        padding: 1rem;
+      .main-container {
+        padding: 2rem 1rem;
       }
 
-      h1 {
+      .page-title {
         font-size: 2rem;
       }
 
-      h2 {
-        font-size: 1.5rem;
-      }
-
-      .content {
+      .content-section {
         padding: 1.5rem;
       }
 
-      .permission-header {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 0.5rem;
-      }
-
-      .permission-status {
-        margin-left: 0;
-      }
-
-      .security-grid {
-        grid-template-columns: 1fr;
+      .nav-container {
+        padding: 0 1rem;
       }
 
       .footer-links {
         flex-direction: column;
         gap: 1rem;
       }
+
+      .permissions-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .comparison-table {
+        font-size: 0.9rem;
+      }
+
+      .comparison-table th,
+      .comparison-table td {
+        padding: 0.75rem;
+      }
     }
   </style>
 </head>
 
 <body>
-  <div class="container">
-    <a href="index.html" class="back-link">
-      ← Zurück zur Startseite
-    </a>
+  <!-- Header -->
+  <header class="header">
+    <nav class="nav-container">
+      <a href="index.html" class="logo">GAG Recipes</a>
+      <a href="index.html" class="back-link">← Zurück zur Startseite</a>
+    </nav>
+  </header>
 
-    <div class="header">
-      <h1>🔐 Berechtigungen & Datenschutz</h1>
-      <div class="last-updated">Letzte Aktualisierung: 16. Januar 2025</div>
-    </div>
-
-    <div class="content">
-      <div class="dsgvo-box">
-        <p><strong>🛡️ DSGVO-Konformität:</strong> GAG Recipes Deutschland verpflichtet sich zur vollständigen Einhaltung der Datenschutz-Grundverordnung (DSGVO). Wir priorisieren Transparenz, Datenschutz und Benutzerkontrolle bei allen unseren Aktivitäten.</p>
-      </div>
-
-      <h2>📱 Übersicht der Browser-Berechtigungen</h2>
-      
-      <p>Unsere Website verwendet nur die absolut notwendigen Berechtigungen und fordert niemals invasive Berechtigungen ohne explizite Benutzerzustimmung an.</p>
-
-      <div class="permission-card">
-        <div class="permission-header">
-          <span class="permission-icon">🌐</span>
-          <div>
-            <div class="permission-title">Internet-Zugriff</div>
-            <div class="permission-status status-automatic">Automatisch</div>
-          </div>
-        </div>
-        <p><strong>Zweck:</strong> Anzeige von Webseiten, Laden von Schriftarten, Übertragung von Analysedaten</p>
-        <p><strong>Details:</strong> Grundlegende Berechtigung, die für alle Websites erforderlich ist. Alle Kommunikation erfolgt über HTTPS-Verschlüsselung für maximale Sicherheit.</p>
-      </div>
-
-      <div class="permission-card">
-        <div class="permission-header">
-          <span class="permission-icon">💾</span>
-          <div>
-            <div class="permission-title">Lokaler Speicher</div>
-            <div class="permission-status status-none">Nicht verwendet</div>
-          </div>
-        </div>
-        <p><strong>Zweck:</strong> Derzeit nicht verwendet</p>
-        <p><strong>Details:</strong> Wir speichern keine Benutzereinstellungen oder Fortschritte. Bei zukünftigen Funktionserweiterungen könnten wir dies für verbesserte Benutzererfahrung nutzen.</p>
-      </div>
-
-      <div class="permission-card">
-        <div class="permission-header">
-          <span class="permission-icon">🍪</span>
-          <div>
-            <div class="permission-title">Cookies</div>
-            <div class="permission-status status-optional">Begrenzt</div>
-          </div>
-        </div>
-        <p><strong>Zweck:</strong> Nur für Google Analytics (Plausible Analytics verwendet keine Cookies)</p>
-        <p><strong>Details:</strong> Ausschließlich für Analysezwecke verwendet. Benutzer können Cookies in den Browser-Einstellungen deaktivieren. IP-Adressen werden anonymisiert.</p>
-      </div>
-
-      <div class="permission-card">
-        <div class="permission-header">
-          <span class="permission-icon">📍</span>
-          <div>
-            <div class="permission-title">Standortdaten</div>
-            <div class="permission-status status-none">Nicht verwendet</div>
-          </div>
-        </div>
-        <p><strong>Zweck:</strong> Wird nicht verwendet</p>
-        <p><strong>Details:</strong> Wir erfassen oder verfolgen keine Standortinformationen. Ihre Privatsphäre ist geschützt.</p>
-      </div>
-
-      <div class="permission-card">
-        <div class="permission-header">
-          <span class="permission-icon">🎤</span>
-          <div>
-            <div class="permission-title">Mikrofon & Kamera</div>
-            <div class="permission-status status-none">Nicht verwendet</div>
-          </div>
-        </div>
-        <p><strong>Zweck:</strong> Wird nicht verwendet</p>
-        <p><strong>Details:</strong> Wir fordern niemals Zugriff auf Ihr Mikrofon oder Ihre Kamera an.</p>
-      </div>
-
-      <div class="permission-card">
-        <div class="permission-header">
-          <span class="permission-icon">📂</span>
-          <div>
-            <div class="permission-title">Dateizugriff</div>
-            <div class="permission-status status-none">Nicht verwendet</div>
-          </div>
-        </div>
-        <p><strong>Zweck:</strong> Wird nicht verwendet</p>
-        <p><strong>Details:</strong> Wir greifen nicht auf Dateien auf Ihrem Gerät zu.</p>
-      </div>
-
-      <div class="permission-card">
-        <div class="permission-header">
-          <span class="permission-icon">🔔</span>
-          <div>
-            <div class="permission-title">Benachrichtigungen</div>
-            <div class="permission-status status-none">Nicht verwendet</div>
-          </div>
-        </div>
-        <p><strong>Zweck:</strong> Derzeit nicht verwendet</p>
-        <p><strong>Details:</strong> Zukünftig könnten wir optionale Benachrichtigungen für neue Inhalte anbieten - nur mit expliziter Zustimmung.</p>
-      </div>
-
-      <h2>📊 Datensammlung und -verwendung (DSGVO-konform)</h2>
-
-      <h3>Gesammelte Daten</h3>
-      <div class="info-box">
-        <h4>🔍 Analysedaten (Vollständig anonymisiert)</h4>
-        <ul>
-          <li><strong>Plausible Analytics</strong>: Komplett anonym, ohne Cookies, DSGVO-konform</li>
-          <li><strong>Google Analytics 4</strong>: IP-anonymisiert, minimale Datenerfassung</li>
-          <li><strong>Erfasste Inhalte</strong>: Seitenaufrufe, Referrer, Gerätetyp, ungefähre Region</li>
-          <li><strong>Aufbewahrung</strong>: Maximal 26 Monate (Google), 12 Monate (Plausible)</li>
-        </ul>
-      </div>
-
-      <h3>Nicht gesammelte Daten</h3>
-      <div class="warning-box">
-        <h4>🚫 Diese Daten sammeln wir NIEMALS</h4>
-        <ul>
-          <li>Personenbezogene Daten (Namen, E-Mail-Adressen, etc.)</li>
-          <li>Präzise Standortdaten</li>
-          <li>Browsing-Verlauf (Aktivitäten auf anderen Websites)</li>
-          <li>Persönliche Einstellungen oder Präferenzen</li>
-          <li>Zugriff auf Dateien oder Medien</li>
-          <li>Soziale Medien Profile oder Verbindungen</li>
-          <li>Finanzinformationen oder Zahlungsdaten</li>
-        </ul>
-      </div>
-
-      <h2>🔒 Sicherheitsmaßnahmen nach deutschen Standards</h2>
-
-      <div class="security-grid">
-        <div class="security-item">
-          <h4>🔐 HTTPS-Verschlüsselung</h4>
-          <p>Alle Kommunikationen sind durch TLS 1.3 Verschlüsselung geschützt</p>
-        </div>
-        
-        <div class="security-item">
-          <h4>🛡️ Content Security Policy</h4>
-          <p>Verhindert die Ausführung bösartiger Skripte und Cross-Site-Scripting</p>
-        </div>
-        
-        <div class="security-item">
-          <h4>🚫 XSS-Schutz</h4>
-          <p>Umfassender Schutz vor Cross-Site-Scripting-Angriffen</p>
-        </div>
-        
-        <div class="security-item">
-          <h4>🔒 Prinzip der minimalen Berechtigung</h4>
-          <p>Nur absolut notwendige Berechtigungen werden verwendet</p>
-        </div>
-        
-        <div class="security-item">
-          <h4>📝 Regelmäßige Sicherheitsaudits</h4>
-          <p>Kontinuierliche Überprüfung und Aktualisierung der Sicherheitsmaßnahmen</p>
-        </div>
-        
-        <div class="security-item">
-          <h4>🌐 Minimale externe Abhängigkeiten</h4>
-          <p>Reduzierung von Drittanbieter-Services auf das absolute Minimum</p>
-        </div>
-
-        <div class="security-item">
-          <h4>🇩🇪 Deutsche Server</h4>
-          <p>Datenverarbeitung erfolgt vorzugsweise auf deutschen/EU-Servern</p>
-        </div>
-        
-        <div class="security-item">
-          <h4>📋 DSGVO-Compliance</h4>
-          <p>Vollständige Einhaltung der EU-Datenschutz-Grundverordnung</p>
-        </div>
-      </div>
-
-      <h2>🎛️ Benutzerkontrolle und Ihre Rechte</h2>
-
-      <h3>Datenschutzrechte nach DSGVO</h3>
-      <div class="highlight-box">
-        <h4>⚖️ Ihre Rechte als EU-Bürger</h4>
-        <ul>
-          <li><strong>Recht auf Auskunft</strong>: Information über gespeicherte Daten</li>
-          <li><strong>Recht auf Berichtigung</strong>: Korrektur unrichtiger Daten</li>
-          <li><strong>Recht auf Löschung</strong>: "Recht auf Vergessenwerden"</li>
-          <li><strong>Recht auf Einschränkung</strong>: Beschränkung der Datenverarbeitung</li>
-          <li><strong>Recht auf Datenübertragbarkeit</strong>: Export Ihrer Daten</li>
-          <li><strong>Widerspruchsrecht</strong>: Widerspruch gegen Datenverarbeitung</li>
-        </ul>
-      </div>
-
-      <h3>Kontrollmöglichkeiten</h3>
-      <p>Sie können Berechtigungen und Datensammlung auf folgende Weise kontrollieren:</p>
-
-      <div class="permission-card">
-        <div class="permission-header">
-          <span class="permission-icon">⚙️</span>
-          <div class="permission-title">Browser-Einstellungen</div>
-        </div>
-        <ul>
-          <li><strong>Cookie-Einstellungen</strong>: Cookies im Browser deaktivieren</li>
-          <li><strong>JavaScript deaktivieren</strong>: Analyse-Skripte stoppen</li>
-          <li><strong>Do Not Track</strong>: Tracking-Verweigerungssignal senden</li>
-          <li><strong>Privater Modus</strong>: Inkognito-/Private-Browsing nutzen</li>
-        </ul>
-      </div>
-
-      <div class="permission-card">
-        <div class="permission-header">
-          <span class="permission-icon">🚫</span>
-          <div class="permission-title">Werbeblocker & Datenschutz-Tools</div>
-        </div>
-        <ul>
-          <li><strong>uBlock Origin</strong>: Blockiert Analyse-Skripte</li>
-          <li><strong>Ghostery</strong>: Deaktiviert Tracker</li>
-          <li><strong>Privacy Badger</strong>: Verhindert Tracking</li>
-          <li><strong>DuckDuckGo Privacy Essentials</strong>: Umfassender Schutz</li>
-        </ul>
-      </div>
-
-      <div class="permission-card">
-        <div class="permission-header">
-          <span class="permission-icon">🔧</span>
-          <div class="permission-title">Spezialisierte Tools</div>
-        </div>
-        <ul>
-          <li><strong>Google Analytics Opt-out</strong>: Google Analytics spezifisch deaktivieren</li>
-          <li><strong>Browser-Erweiterungen</strong>: Datenschutz-Erweiterungen installieren</li>
-          <li><strong>VPN/Proxy</strong>: IP-Adresse anonymisieren</li>
-          <li><strong>Tor Browser</strong>: Maximale Anonymität</li>
-        </ul>
-      </div>
-
-      <h2>📱 Progressive Web App (PWA) Funktionalität</h2>
-
-      <div class="info-box">
-        <h4>📲 PWA-Features</h4>
-        <p>Unsere Website funktioniert als Progressive Web App und bietet folgende Funktionen:</p>
-        <ul>
-          <li><strong>Zum Startbildschirm hinzufügen</strong>: App-ähnliche Installation möglich</li>
-          <li><strong>Offline-Funktionalität</strong>: Teilweise Inhalte offline verfügbar</li>
-          <li><strong>Schnelle Ladezeiten</strong>: Cache für optimierte Performance</li>
-          <li><strong>Native App-Erfahrung</strong>: App-ähnliche Navigation und Design</li>
-        </ul>
-        
-        <p><strong>Berechtigungen für PWA:</strong></p>
-        <ul>
-          <li>PWA-Funktionalität ist vollständig optional</li>
-          <li>Keine zusätzlichen Berechtigungen erforderlich</li>
-          <li>Jederzeit deinstallierbar</li>
-          <li>Funktioniert auch als normale Website</li>
-        </ul>
-      </div>
-
-      <h2>🔄 Änderungen an Berechtigungen</h2>
-
-      <h3>Mögliche zukünftige Berechtigungen</h3>
-      <p>Bei folgenden Funktionserweiterungen könnten neue Berechtigungen erforderlich werden:</p>
-      <ul>
-        <li><strong>Benutzerkonten</strong>: Lokale Speicherung von Einstellungen</li>
-        <li><strong>Benachrichtigungen</strong>: Optionale Browser-Benachrichtigungen für neue Inhalte</li>
-        <li><strong>Datenexport</strong>: Berechtigung zum Speichern von Dateien</li>
-        <li><strong>Erweiterte Offline-Funktionen</strong>: Mehr Cache-Speicher für bessere Offline-Erfahrung</li>
-        <li><strong>Teilen-Funktionalität</strong>: Native Sharing-APIs des Betriebssystems</li>
-      </ul>
-
-      <div class="highlight-box">
-        <h4>📢 Transparenz-Versprechen</h4>
-        <p>Wenn neue Berechtigungen erforderlich werden, versprechen wir:</p>
-        <ul>
-          <li>Rechtzeitige und klare Benachrichtigung vor Implementierung</li>
-          <li>Detaillierte Erklärung des Zwecks jeder Berechtigung</li>
-          <li>Opt-in statt Opt-out bei allen neuen Funktionen</li>
-          <li>Einfache Möglichkeit zur Deaktivierung</li>
-          <li>Weiterhin minimale Berechtigungen als Grundprinzip</li>
-        </ul>
-      </div>
-
-      <h2>❓ Häufig gestellte Fragen</h2>
-
-      <div class="faq-item">
-        <button class="faq-question">
-          Warum verwenden Sie Analyse-Tools?
-          <span>+</span>
-        </button>
-        <div class="faq-answer">
-          <p>Wir verwenden anonyme Analyse-Tools, um die Website zu verbessern und die Benutzererfahrung zu optimieren. Dies hilft uns zu verstehen, welche Inhalte nützlich sind und welche Funktionen verbessert werden sollten. Alle Daten werden anonymisiert und DSGVO-konform verarbeitet.</p>
-        </div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-question">
-          Sind meine persönlichen Daten sicher?
-          <span>+</span>
-        </button>
-        <div class="faq-answer">
-          <p>Ja, absolut. Wir sammeln keine personenbezogenen Daten und verwenden nur anonymisierte statistische Daten. Alle Daten werden nach deutschen und EU-Datenschutzstandards verarbeitet. Ihre IP-Adresse wird automatisch anonymisiert.</p>
-        </div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-question">
-          Kann ich die Analyse komplett deaktivieren?
-          <span>+</span>
-        </button>
-        <div class="faq-answer">
-          <p>Ja, Sie können die Analyse über Browser-Einstellungen, Werbeblocker oder spezielle Opt-out-Tools vollständig deaktivieren. Die Website funktioniert auch ohne Analyse-Tools vollständig.</p>
-        </div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-question">
-          Welche Daten werden in Deutschland verarbeitet?
-          <span>+</span>
-        </button>
-        <div class="faq-answer">
-          <p>Plausible Analytics verarbeitet alle Daten in der EU. Google Analytics anonymisiert IP-Adressen und folgt DSGVO-Richtlinien. Wir bevorzugen deutsche/EU-Server für alle Datenverarbeitung.</p>
-        </div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-question">
-          Was passiert, wenn neue Funktionen Berechtigungen benötigen?
-          <span>+</span>
-        </button>
-        <div class="faq-answer">
-          <p>Wir werden Sie im Voraus klar informieren und den Zweck jeder neuen Berechtigung detailliert erklären. Alle neuen Funktionen werden als Opt-in implementiert, sodass Sie explizit zustimmen müssen.</p>
-        </div>
-      </div>
-
-      <div class="contact-info">
-        <h4>🤝 Kontakt und Datenschutz-Anfragen</h4>
-        <p>Bei Fragen zu Berechtigungen, Datenschutz oder zur Ausübung Ihrer DSGVO-Rechte kontaktieren Sie uns unter:</p>
-        <p><strong>E-Mail:</strong> datenschutz@gag-recipe.net</p>
-        <p><strong>Antwortzeit:</strong> Innerhalb von 48 Stunden</p>
-        <p>Wir sind verpflichtet, transparent zu sein und Ihnen dabei zu helfen, die Kontrolle über Ihre Daten zu behalten.</p>
-      </div>
-    </div>
-
-    <div class="footer">
-      <div class="footer-links">
-        <a href="index.html">Startseite</a>
-        <a href="datenschutz.html">Datenschutzerklärung</a>
-        <a href="impressum.html">Impressum</a>
-        <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a>
-      </div>
-      <p style="color: var(--color-muted); font-size: 0.9rem;">
-        © 2025 GAG Recipes Deutschland. Alle Rechte vorbehalten. | DSGVO-konform
+  <!-- Main Content -->
+  <main class="main-container">
+    <div class="page-header">
+      <h1 class="page-title">🔐 Berechtigungen</h1>
+      <p class="page-subtitle">
+        Transparente Informationen über Browser-Berechtigungen und Datenzugriff bei GAG Recipes
       </p>
     </div>
-  </div>
 
-  <script>
-    // FAQ Funktionalität
-    document.querySelectorAll('.faq-question').forEach(button => {
-      button.addEventListener('click', () => {
-        const faqItem = button.parentElement;
-        const isActive = faqItem.classList.contains('active');
-        
-        // Alle anderen FAQs schließen
-        document.querySelectorAll('.faq-item').forEach(item => {
-          item.classList.remove('active');
-          item.querySelector('.faq-question span').textContent = '+';
-        });
-        
-        // Aktuelle FAQ umschalten
-        if (!isActive) {
-          faqItem.classList.add('active');
-          button.querySelector('span').textContent = '−';
-        }
-      });
-    });
+    <div class="security-badge">
+      <h3>🛡️ Minimale Berechtigungen - Maximaler Datenschutz</h3>
+      <p>GAG Recipes verwendet nur die absolut notwendigen Berechtigungen für die Grundfunktionalität. Wir respektieren Ihre Privatsphäre und fordern keine unnötigen Zugriffe an.</p>
+    </div>
 
-    // Smooth Scrolling für Anker-Links
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-      anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-          target.scrollIntoView({
-            behavior: 'smooth',
-            block: 'start'
-          });
-        }
-      });
-    });
-  </script>
+    <!-- 1. Übersicht der Berechtigungen -->
+    <section class="content-section">
+      <h2 class="section-title">📋 Übersicht der Browser-Berechtigungen</h2>
+      <div class="section-content">
+        <p>Hier finden Sie eine vollständige Übersicht aller Browser-Berechtigungen, die GAG Recipes verwendet oder NICHT verwendet:</p>
+
+        <div class="permissions-grid">
+          <div class="permission-card granted">
+            <div class="permission-header">
+              <div class="permission-icon">🌐</div>
+              <div>
+                <h4 class="permission-title">Internet-Zugriff</h4>
+                <span class="permission-status granted">Verwendet</span>
+              </div>
+            </div>
+            <p class="permission-description">Grundlegend für das Laden der Website und Inhalte.</p>
+            <p class="permission-details"><strong>Zweck:</strong> Website-Bereitstellung, Schriftarten, Analytics</p>
+          </div>
+
+          <div class="permission-card granted">
+            <div class="permission-header">
+              <div class="permission-icon">🍪</div>
+              <div>
+                <h4 class="permission-title">Cookies</h4>
+                <span class="permission-status granted">Minimal</span>
+              </div>
+            </div>
+            <p class="permission-description">Nur technisch notwendige Cookies für die Funktionalität.</p>
+            <p class="permission-details"><strong>Zweck:</strong> Session-Management, Präferenzen, Analytics</p>
+          </div>
+
+          <div class="permission-card granted">
+            <div class="permission-header">
+              <div class="permission-icon">💾</div>
+              <div>
+                <h4 class="permission-title">Local Storage</h4>
+                <span class="permission-status granted">Begrenzt</span>
+              </div>
+            </div>
+            <p class="permission-description">Speicherung von Benutzereinstellungen und Rechner-Daten.</p>
+            <p class="permission-details"><strong>Zweck:</strong> Spracheinstellungen, Rechner-Verlauf</p>
+          </div>
+
+          <div class="permission-card not-used">
+            <div class="permission-header">
+              <div class="permission-icon">📷</div>
+              <div>
+                <h4 class="permission-title">Kamera</h4>
+                <span class="permission-status not-used">Nicht verwendet</span>
+              </div>
+            </div>
+            <p class="permission-description">GAG Recipes benötigt keinen Kamera-Zugriff.</p>
+            <p class="permission-details"><strong>Status:</strong> Niemals angefordert oder verwendet</p>
+          </div>
+
+          <div class="permission-card not-used">
+            <div class="permission-header">
+              <div class="permission-icon">🎤</div>
+              <div>
+                <h4 class="permission-title">Mikrofon</h4>
+                <span class="permission-status not-used">Nicht verwendet</span>
+              </div>
+            </div>
+            <p class="permission-description">Kein Mikrofon-Zugriff erforderlich für unsere Dienste.</p>
+            <p class="permission-details"><strong>Status:</strong> Niemals angefordert oder verwendet</p>
+          </div>
+
+          <div class="permission-card not-used">
+            <div class="permission-header">
+              <div class="permission-icon">📍</div>
+              <div>
+                <h4 class="permission-title">Standort</h4>
+                <span class="permission-status not-used">Nicht verwendet</span>
+              </div>
+            </div>
+            <p class="permission-description">Ihr Standort wird nicht abgefragt oder gespeichert.</p>
+            <p class="permission-details"><strong>Status:</strong> Niemals angefordert oder verwendet</p>
+          </div>
+
+          <div class="permission-card not-used">
+            <div class="permission-header">
+              <div class="permission-icon">🔔</div>
+              <div>
+                <h4 class="permission-title">Benachrichtigungen</h4>
+                <span class="permission-status not-used">Nicht verwendet</span>
+              </div>
+            </div>
+            <p class="permission-description">Keine Push-Benachrichtigungen oder Browser-Notifications.</p>
+            <p class="permission-details"><strong>Status:</strong> Niemals angefordert oder verwendet</p>
+          </div>
+
+          <div class="permission-card not-used">
+            <div class="permission-header">
+              <div class="permission-icon">📱</div>
+              <div>
+                <h4 class="permission-title">Geräteinformationen</h4>
+                <span class="permission-status not-used">Minimal</span>
+              </div>
+            </div>
+            <p class="permission-description">Nur grundlegende Bildschirmauflösung für responsives Design.</p>
+            <p class="permission-details"><strong>Zweck:</strong> Optimierte Darstellung auf verschiedenen Geräten</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Detaillierte Berechtigung-Erklärungen -->
+    <section class="content-section">
+      <h2 class="section-title">🔍 Detaillierte Erklärungen</h2>
+      <div class="section-content">
+        <h3>Verwendete Berechtigungen</h3>
+        
+        <h4>🌐 Internet-Zugriff</h4>
+        <ul>
+          <li><strong>Zweck:</strong> Laden der Website-Inhalte und Ressourcen</li>
+          <li><strong>Umfang:</strong> Nur zu unserer Domain und vertrauenswürdigen CDNs</li>
+          <li><strong>Daten:</strong> Keine persönlichen Daten übertragen</li>
+          <li><strong>Sicherheit:</strong> HTTPS-verschlüsselt</li>
+        </ul>
+
+        <h4>🍪 Cookie-Verwendung</h4>
+        <ul>
+          <li><strong>Session-Cookies:</strong> Für die Grundfunktionalität der Website</li>
+          <li><strong>Präferenz-Cookies:</strong> Speichern Ihrer Spracheinstellungen</li>
+          <li><strong>Analytics-Cookies:</strong> Anonymisierte Nutzungsstatistiken</li>
+          <li><strong>Keine Tracking-Cookies:</strong> Kein Cross-Site-Tracking</li>
+        </ul>
+
+        <h4>💾 Local Storage</h4>
+        <ul>
+          <li><strong>Rechner-Einstellungen:</strong> Ihre bevorzugten Rezept-Konfigurationen</li>
+          <li><strong>Spracheinstellungen:</strong> Automatische Sprachauswahl</li>
+          <li><strong>Verlauf:</strong> Zuletzt verwendete Rechner-Werte</li>
+          <li><strong>Größenbegrenzung:</strong> Maximal 5MB lokale Daten</li>
+        </ul>
+
+        <div class="highlight-box">
+          <h4>✅ Datenschutz-Garantie:</h4>
+          <p>Alle gespeicherten Daten bleiben lokal auf Ihrem Gerät. Wir übertragen keine persönlichen Informationen an externe Server.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Vergleich mit anderen Websites -->
+    <section class="content-section">
+      <h2 class="section-title">⚖️ Vergleich: GAG Recipes vs. Andere Websites</h2>
+      <div class="section-content">
+        <p>Sehen Sie, wie GAG Recipes im Vergleich zu anderen Websites abschneidet:</p>
+
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>Berechtigung</th>
+              <th>GAG Recipes</th>
+              <th>Typische Gaming-Websites</th>
+              <th>Social Media</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Standort-Zugriff</td>
+              <td><span class="status-icon denied">❌</span> Nicht verwendet</td>
+              <td><span class="status-icon granted">✅</span> Oft angefordert</td>
+              <td><span class="status-icon granted">✅</span> Standard</td>
+            </tr>
+            <tr>
+              <td>Kamera/Mikrofon</td>
+              <td><span class="status-icon denied">❌</span> Nicht verwendet</td>
+              <td><span class="status-icon granted">✅</span> Für Features</td>
+              <td><span class="status-icon granted">✅</span> Standard</td>
+            </tr>
+            <tr>
+              <td>Push-Benachrichtigungen</td>
+              <td><span class="status-icon denied">❌</span> Nicht verwendet</td>
+              <td><span class="status-icon granted">✅</span> Häufig</td>
+              <td><span class="status-icon granted">✅</span> Standard</td>
+            </tr>
+            <tr>
+              <td>Tracking-Cookies</td>
+              <td><span class="status-icon denied">❌</span> Nicht verwendet</td>
+              <td><span class="status-icon granted">✅</span> Umfangreich</td>
+              <td><span class="status-icon granted">✅</span> Extensiv</td>
+            </tr>
+            <tr>
+              <td>Drittanbieter-Scripts</td>
+              <td><span class="status-icon not-used">⚠️</span> Minimal (Analytics)</td>
+              <td><span class="status-icon granted">✅</span> Viele</td>
+              <td><span class="status-icon granted">✅</span> Sehr viele</td>
+            </tr>
+            <tr>
+              <td>Personalisierte Werbung</td>
+              <td><span class="status-icon denied">❌</span> Keine Werbung</td>
+              <td><span class="status-icon granted">✅</span> Standard</td>
+              <td><span class="status-icon granted">✅</span> Haupteinnahme</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 4. Kontrolle über Berechtigungen -->
+    <section class="content-section">
+      <h2 class="section-title">🎛️ Ihre Kontrolle über Berechtigungen</h2>
+      <div class="section-content">
+        <h3>Browser-Einstellungen</h3>
+        <p>Sie haben vollständige Kontrolle über alle Berechtigungen:</p>
+        
+        <h4>Chrome/Edge:</h4>
+        <ol>
+          <li>Klicken Sie auf das Schloss-Symbol in der Adressleiste</li>
+          <li>Wählen Sie "Website-Einstellungen"</li>
+          <li>Passen Sie Berechtigungen nach Ihren Wünschen an</li>
+        </ol>
+
+        <h4>Firefox:</h4>
+        <ol>
+          <li>Klicken Sie auf das Schild-Symbol in der Adressleiste</li>
+          <li>Wählen Sie "Schutzeinstellungen"</li>
+          <li>Konfigurieren Sie individuelle Berechtigungen</li>
+        </ol>
+
+        <h4>Safari:</h4>
+        <ol>
+          <li>Gehen Sie zu "Safari" → "Einstellungen für diese Website"</li>
+          <li>Passen Sie Berechtigungen individuell an</li>
+        </ol>
+
+        <div class="info-box">
+          <h4>💡 Empfehlung:</h4>
+          <p>GAG Recipes funktioniert auch mit restriktiven Berechtigungseinstellungen. Für die beste Erfahrung empfehlen wir, Cookies und Local Storage zu erlauben.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Sicherheitsmaßnahmen -->
+    <section class="content-section">
+      <h2 class="section-title">🔒 Unsere Sicherheitsmaßnahmen</h2>
+      <div class="section-content">
+        <h3>Technische Sicherheit</h3>
+        <ul>
+          <li><strong>HTTPS-Verschlüsselung:</strong> Alle Datenübertragungen sind verschlüsselt</li>
+          <li><strong>Content Security Policy:</strong> Schutz vor XSS-Angriffen</li>
+          <li><strong>Subresource Integrity:</strong> Verifikation externer Ressourcen</li>
+          <li><strong>Secure Cookies:</strong> Cookies nur über sichere Verbindungen</li>
+        </ul>
+
+        <h3>Datenschutz-Maßnahmen</h3>
+        <ul>
+          <li><strong>IP-Anonymisierung:</strong> Keine vollständigen IP-Adressen gespeichert</li>
+          <li><strong>Keine Fingerprinting:</strong> Kein Browser-Fingerprinting</li>
+          <li><strong>Minimale Datensammlung:</strong> Nur notwendige Informationen</li>
+          <li><strong>Regelmäßige Löschung:</strong> Automatische Bereinigung alter Daten</li>
+        </ul>
+
+        <div class="warning-box">
+          <h4>⚠️ Sicherheitshinweis:</h4>
+          <p>Auch wenn GAG Recipes sicher ist, empfehlen wir grundsätzlich, Browser-Berechtigungen sparsam zu gewähren und regelmäßig zu überprüfen.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Häufige Fragen -->
+    <section class="content-section">
+      <h2 class="section-title">❓ Häufig gestellte Fragen</h2>
+      <div class="section-content">
+        <h4>Warum benötigt GAG Recipes überhaupt Berechtigungen?</h4>
+        <p>Moderne Websites benötigen grundlegende Berechtigungen für die Funktionalität. Wir verwenden nur das absolute Minimum für eine gute Benutzererfahrung.</p>
+
+        <h4>Kann ich GAG Recipes ohne Cookies nutzen?</h4>
+        <p>Ja, die Website funktioniert auch ohne Cookies. Allerdings werden dann Ihre Einstellungen nicht gespeichert und müssen bei jedem Besuch neu eingestellt werden.</p>
+
+        <h4>Werden meine Rechner-Daten an Server gesendet?</h4>
+        <p>Nein, alle Rechner-Daten bleiben lokal auf Ihrem Gerät. Wir übertragen keine Rechner-Eingaben oder -Ergebnisse an unsere Server.</p>
+
+        <h4>Kann ich sehen, welche Daten gespeichert werden?</h4>
+        <p>Ja, öffnen Sie die Entwicklertools Ihres Browsers (F12) und schauen Sie unter "Application" → "Local Storage" für unsere Domain.</p>
+      </div>
+    </section>
+
+    <!-- Kontakt -->
+    <div class="contact-section">
+      <h3>📧 Fragen zu Berechtigungen?</h3>
+      <div class="contact-details">
+        <p><strong>Bei Fragen oder Bedenken:</strong></p>
+        <p>E-Mail: security@gag-recipe.net</p>
+        <p>Datenschutz: privacy@gag-recipe.net</p>
+        <p><em>Wir antworten normalerweise innerhalb von 24 Stunden.</em></p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-links">
+        <a href="index.html" class="footer-link">Startseite</a>
+        <a href="privacy-policy.html" class="footer-link">Datenschutzerklärung</a>
+        <a href="terms-of-service.html" class="footer-link">Nutzungsbedingungen</a>
+        <a href="#" class="footer-link">Impressum</a>
+      </div>
+      <p class="copyright">
+        © 2025 GAG Recipes Deutschland. Alle Rechte vorbehalten.
+      </p>
+    </div>
+  </footer>
 </body>
 </html>
